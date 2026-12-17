@@ -1,0 +1,2255 @@
+{
+    "family": {
+        "family_id": "F001",
+        "name": "Conductivity Sensor",
+        "category": "conductivity_sensor"
+    },
+    "models": [
+        {
+            "model_id": "M001",
+            "model_name": "LFS1K0.1505",
+            "aliases": [
+                "LFS 1505",
+                "LFS1505"
+            ],
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,200]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.68",
+                    "unit": "cm^-1",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,10]",
+                    "unit": "kHz",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Temperature Sensor Resistance",
+                    "sub_parameter": null,
+                    "value": "1000",
+                    "unit": "Ω",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Temperature Coefficient",
+                    "sub_parameter": null,
+                    "value": "3850",
+                    "unit": "ppm/K",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Measuring Current",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "mA",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,100]",
+                    "unit": "°C",
+                    "source_document": "DOC003"
+                },
+                {
+                    "parameter": "Chemical Resistance",
+                    "sub_parameter": null,
+                    "value": "Resistance to various chemicals; application testing required",
+                    "unit": null,
+                    "source_document": "DOC003"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "I2",
+                    "description": "applied current",
+                    "source_document": "DOC003"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "V2",
+                    "description": "measured voltage",
+                    "source_document": "DOC003"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "T2",
+                    "description": "temperature sensor",
+                    "source_document": "DOC003"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "T1",
+                    "description": "temperature sensor",
+                    "source_document": "DOC003"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "V1",
+                    "description": "measured voltage",
+                    "source_document": "DOC003"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "I1",
+                    "description": "applied current",
+                    "source_document": "DOC003"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V001",
+                    "order_code": "103856",
+                    "product_name": "LFS1k0.1505.6w.B.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3 (class B)",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D006",
+                            "source_spec_id": "S026",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 14.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 27
+                        },
+                        {
+                            "dimension_id": "D007",
+                            "source_spec_id": "S027",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 28
+                        },
+                        {
+                            "dimension_id": "D008",
+                            "source_spec_id": "S028",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 29
+                        },
+                        {
+                            "dimension_id": "D009",
+                            "source_spec_id": "S029",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 30
+                        },
+                        {
+                            "dimension_id": "D010",
+                            "source_spec_id": "S030",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 31
+                        },
+                        {
+                            "dimension_id": "D011",
+                            "source_spec_id": "S034",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 35
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V002",
+                    "order_code": "103857",
+                    "product_name": "LFS1k0.1505.6w.C.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D012",
+                            "source_spec_id": "S036",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 14.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 37
+                        },
+                        {
+                            "dimension_id": "D013",
+                            "source_spec_id": "S037",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 38
+                        },
+                        {
+                            "dimension_id": "D014",
+                            "source_spec_id": "S038",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 39
+                        },
+                        {
+                            "dimension_id": "D015",
+                            "source_spec_id": "S039",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 40
+                        },
+                        {
+                            "dimension_id": "D016",
+                            "source_spec_id": "S040",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 41
+                        },
+                        {
+                            "dimension_id": "D017",
+                            "source_spec_id": "S044",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 45
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V003",
+                    "order_code": "103858",
+                    "product_name": "LFS1k0.1505.2I.B.070-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3 (class B)",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "2I",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D018",
+                            "source_spec_id": "S046",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 14.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 47
+                        },
+                        {
+                            "dimension_id": "D019",
+                            "source_spec_id": "S047",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 48
+                        },
+                        {
+                            "dimension_id": "D020",
+                            "source_spec_id": "S048",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 49
+                        },
+                        {
+                            "dimension_id": "D021",
+                            "source_spec_id": "S049",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 50
+                        },
+                        {
+                            "dimension_id": "D022",
+                            "source_spec_id": "S050",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 70.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 51
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V004",
+                    "order_code": "103859",
+                    "product_name": "LFS1k0.1505.2I.C.070-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "2I",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC003"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D023",
+                            "source_spec_id": "S055",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 14.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 56
+                        },
+                        {
+                            "dimension_id": "D024",
+                            "source_spec_id": "S056",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 57
+                        },
+                        {
+                            "dimension_id": "D025",
+                            "source_spec_id": "S057",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 58
+                        },
+                        {
+                            "dimension_id": "D026",
+                            "source_spec_id": "S058",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 59
+                        },
+                        {
+                            "dimension_id": "D027",
+                            "source_spec_id": "S059",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 70.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC003",
+                            "original_source_row": 60
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M002",
+            "model_name": "LFS.1505.2L.20-4",
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,100]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.68",
+                    "unit": "cm^-1",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,10]",
+                    "unit": "kHz",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,100]",
+                    "unit": "°C",
+                    "source_document": "DOC002"
+                },
+                {
+                    "parameter": "Chemical Resistance",
+                    "sub_parameter": null,
+                    "value": "Resistance to various chemicals; application testing required",
+                    "unit": null,
+                    "source_document": "DOC002"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "I1",
+                    "description": "applied current",
+                    "source_document": "DOC002"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "V1",
+                    "description": "measured voltage",
+                    "source_document": "DOC002"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "V2",
+                    "description": "measured voltage",
+                    "source_document": "DOC002"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "I2",
+                    "description": "applied current",
+                    "source_document": "DOC002"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V005",
+                    "order_code": "154008",
+                    "product_name": "LFS.1505.2L.20-4",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Stranded wires",
+                            "unit": null,
+                            "source_document": "DOC002"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag",
+                            "unit": null,
+                            "source_document": "DOC002"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D001",
+                            "source_spec_id": "S008",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 15.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC002",
+                            "original_source_row": 9
+                        },
+                        {
+                            "dimension_id": "D002",
+                            "source_spec_id": "S009",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC002",
+                            "original_source_row": 10
+                        },
+                        {
+                            "dimension_id": "D003",
+                            "source_spec_id": "S010",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC002",
+                            "original_source_row": 11
+                        },
+                        {
+                            "dimension_id": "D004",
+                            "source_spec_id": "S011",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC002",
+                            "original_source_row": 12
+                        },
+                        {
+                            "dimension_id": "D005",
+                            "source_spec_id": "S012",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 20.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC002",
+                            "original_source_row": 13
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M003",
+            "model_name": "LFS1K0.1305",
+            "aliases": [
+                "LFS 1305",
+                "LFS1305"
+            ],
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,200]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.86",
+                    "unit": "cm^-1",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,10]",
+                    "unit": "kHz",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Temperature Sensor Resistance",
+                    "sub_parameter": null,
+                    "value": "1000",
+                    "unit": "Ω",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Temperature Coefficient",
+                    "sub_parameter": null,
+                    "value": "3850",
+                    "unit": "ppm/K",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Measuring Current",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "mA",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,100]",
+                    "unit": "°C",
+                    "source_document": "DOC007"
+                },
+                {
+                    "parameter": "Chemical Resistance",
+                    "sub_parameter": null,
+                    "value": "Resistance to various chemicals; application testing required",
+                    "unit": null,
+                    "source_document": "DOC007"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "I2",
+                    "description": "applied current",
+                    "source_document": "DOC007"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "V2",
+                    "description": "measured voltage",
+                    "source_document": "DOC007"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "T2",
+                    "description": "temperature sensor",
+                    "source_document": "DOC007"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "T1",
+                    "description": "temperature sensor",
+                    "source_document": "DOC007"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "V1",
+                    "description": "measured voltage",
+                    "source_document": "DOC007"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "I1",
+                    "description": "applied current",
+                    "source_document": "DOC007"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V006",
+                    "order_code": "103850",
+                    "product_name": "LFS1K0.1305.6W.B.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3 (class B)",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D028",
+                            "source_spec_id": "S075",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 12.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 76
+                        },
+                        {
+                            "dimension_id": "D029",
+                            "source_spec_id": "S076",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 77
+                        },
+                        {
+                            "dimension_id": "D030",
+                            "source_spec_id": "S077",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 78
+                        },
+                        {
+                            "dimension_id": "D031",
+                            "source_spec_id": "S078",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 79
+                        },
+                        {
+                            "dimension_id": "D032",
+                            "source_spec_id": "S079",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 80
+                        },
+                        {
+                            "dimension_id": "D033",
+                            "source_spec_id": "S083",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 84
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V007",
+                    "order_code": "103851",
+                    "product_name": "LFS1K0.1305.6W.C.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D034",
+                            "source_spec_id": "S085",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 12.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 86
+                        },
+                        {
+                            "dimension_id": "D035",
+                            "source_spec_id": "S086",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 87
+                        },
+                        {
+                            "dimension_id": "D036",
+                            "source_spec_id": "S087",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 88
+                        },
+                        {
+                            "dimension_id": "D037",
+                            "source_spec_id": "S088",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 89
+                        },
+                        {
+                            "dimension_id": "D038",
+                            "source_spec_id": "S089",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 90
+                        },
+                        {
+                            "dimension_id": "D039",
+                            "source_spec_id": "S093",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 94
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V008",
+                    "order_code": "158044",
+                    "product_name": "LFS1K0.1305.2L.C.060-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "2L",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC007"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D040",
+                            "source_spec_id": "S095",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 12.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 96
+                        },
+                        {
+                            "dimension_id": "D041",
+                            "source_spec_id": "S096",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 97
+                        },
+                        {
+                            "dimension_id": "D042",
+                            "source_spec_id": "S097",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 98
+                        },
+                        {
+                            "dimension_id": "D043",
+                            "source_spec_id": "S098",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 99
+                        },
+                        {
+                            "dimension_id": "D044",
+                            "source_spec_id": "S099",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 60.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 100
+                        },
+                        {
+                            "dimension_id": "D045",
+                            "source_spec_id": "S103",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC007",
+                            "original_source_row": 104
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M004",
+            "model_name": "LFS1K0.1710",
+            "aliases": [
+                "LFS1710"
+            ],
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[0.2,200]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.44",
+                    "unit": "cm^-1",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[0.05,3]",
+                    "unit": "kHz",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Temperature Sensor Resistance",
+                    "sub_parameter": null,
+                    "value": "1000",
+                    "unit": "Ω",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Temperature Coefficient",
+                    "sub_parameter": null,
+                    "value": "3850",
+                    "unit": "ppm/K",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Measuring Current",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "mA",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,100]",
+                    "unit": "°C",
+                    "source_document": "DOC008"
+                },
+                {
+                    "parameter": "Chemical Resistance",
+                    "sub_parameter": null,
+                    "value": "Resistance to various chemicals; application testing required",
+                    "unit": null,
+                    "source_document": "DOC008"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "I2",
+                    "description": "applied current",
+                    "source_document": "DOC008"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "V2",
+                    "description": "measured voltage",
+                    "source_document": "DOC008"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "T2",
+                    "description": "temperature sensor",
+                    "source_document": "DOC008"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "T1",
+                    "description": "temperature sensor",
+                    "source_document": "DOC008"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "V1",
+                    "description": "measured voltage",
+                    "source_document": "DOC008"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "I1",
+                    "description": "applied current",
+                    "source_document": "DOC008"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V009",
+                    "order_code": "103852",
+                    "product_name": "LFS1K0.1710.6W.B.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3 (class B)",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D046",
+                            "source_spec_id": "S116",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 16.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 117
+                        },
+                        {
+                            "dimension_id": "D047",
+                            "source_spec_id": "S117",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 9.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 118
+                        },
+                        {
+                            "dimension_id": "D048",
+                            "source_spec_id": "S118",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 119
+                        },
+                        {
+                            "dimension_id": "D049",
+                            "source_spec_id": "S119",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 120
+                        },
+                        {
+                            "dimension_id": "D050",
+                            "source_spec_id": "S120",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 121
+                        },
+                        {
+                            "dimension_id": "D051",
+                            "source_spec_id": "S124",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 125
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V010",
+                    "order_code": "103853",
+                    "product_name": "LFS1K0.1710.6W.C.010-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6W",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Ni/Pt",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D052",
+                            "source_spec_id": "S126",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 16.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 127
+                        },
+                        {
+                            "dimension_id": "D053",
+                            "source_spec_id": "S127",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 9.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 128
+                        },
+                        {
+                            "dimension_id": "D054",
+                            "source_spec_id": "S128",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 129
+                        },
+                        {
+                            "dimension_id": "D055",
+                            "source_spec_id": "S129",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 130
+                        },
+                        {
+                            "dimension_id": "D056",
+                            "source_spec_id": "S130",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 131
+                        },
+                        {
+                            "dimension_id": "D057",
+                            "source_spec_id": "S134",
+                            "canonical_parameter": "Wire Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 135
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V011",
+                    "order_code": "103854",
+                    "product_name": "LFS1K0.1710.2I.B.070-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3 (class B)",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "2I",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D058",
+                            "source_spec_id": "S136",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 16.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 137
+                        },
+                        {
+                            "dimension_id": "D059",
+                            "source_spec_id": "S137",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 9.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 138
+                        },
+                        {
+                            "dimension_id": "D060",
+                            "source_spec_id": "S138",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 139
+                        },
+                        {
+                            "dimension_id": "D061",
+                            "source_spec_id": "S139",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 140
+                        },
+                        {
+                            "dimension_id": "D062",
+                            "source_spec_id": "S140",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 70.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 141
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "V012",
+                    "order_code": "103855",
+                    "product_name": "LFS1K0.1710.2I.C.070-6",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (class C)",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "2I",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        },
+                        {
+                            "parameter": "Alternative Construction",
+                            "sub_parameter": null,
+                            "value": "Customized over-mold; customer-specific alternatives available",
+                            "unit": null,
+                            "source_document": "DOC008"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D063",
+                            "source_spec_id": "S145",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 16.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 146
+                        },
+                        {
+                            "dimension_id": "D064",
+                            "source_spec_id": "S146",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 9.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 147
+                        },
+                        {
+                            "dimension_id": "D065",
+                            "source_spec_id": "S147",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.65,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 148
+                        },
+                        {
+                            "dimension_id": "D066",
+                            "source_spec_id": "S148",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 149
+                        },
+                        {
+                            "dimension_id": "D067",
+                            "source_spec_id": "S149",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 70.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC008",
+                            "original_source_row": 150
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M005",
+            "model_name": "LFS.4CO.1614.63A2.CON.P1K0.B",
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[2,20]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.66",
+                    "unit": "cm^-1",
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[0.13,1.3]",
+                    "unit": "kHz",
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC009"
+                },
+                {
+                    "parameter": "Measuring Current",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "mA",
+                    "source_document": "DOC009"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "I+",
+                    "description": "current electrode",
+                    "source_document": "DOC009"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "V-",
+                    "description": "voltage electrode",
+                    "source_document": "DOC009"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "T",
+                    "description": "temperature sensor",
+                    "source_document": "DOC009"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "T",
+                    "description": "temperature sensor",
+                    "source_document": "DOC009"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "V+",
+                    "description": "voltage electrode",
+                    "source_document": "DOC009"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "I-",
+                    "description": "current electrode",
+                    "source_document": "DOC009"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V013",
+                    "order_code": "158615",
+                    "product_name": "LFS.4CO.1614.63A2.CON.P1K0.B",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3",
+                            "unit": null,
+                            "source_document": "DOC009"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Connector JST BM06B-SRSS-TB on back-side",
+                            "unit": null,
+                            "source_document": "DOC009"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D068",
+                            "source_spec_id": "S161",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 16.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC009",
+                            "original_source_row": 162
+                        },
+                        {
+                            "dimension_id": "D069",
+                            "source_spec_id": "S162",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 14.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC009",
+                            "original_source_row": 163
+                        },
+                        {
+                            "dimension_id": "D070",
+                            "source_spec_id": "S163",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.63,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC009",
+                            "original_source_row": 164
+                        },
+                        {
+                            "dimension_id": "D071",
+                            "source_spec_id": "S164",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 5.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC009",
+                            "original_source_row": 165
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M006",
+            "model_name": "LFS.2ID.1212.63A2.4FC.P1K0.B",
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[1,15]",
+                    "unit": "µS/cm",
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.2",
+                    "unit": "cm^-1",
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[1,3]",
+                    "unit": "kHz",
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "<0.7",
+                    "unit": "Vpp",
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC010"
+                },
+                {
+                    "parameter": "Measuring Current",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "mA",
+                    "source_document": "DOC010"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "T1",
+                    "description": "temperature sensor",
+                    "source_document": "DOC010"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "T2",
+                    "description": "temperature sensor",
+                    "source_document": "DOC010"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "C1",
+                    "description": "conductivity sensor",
+                    "source_document": "DOC010"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "C2",
+                    "description": "conductivity sensor",
+                    "source_document": "DOC010"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "V014",
+                    "order_code": "158919",
+                    "product_name": "LFS.2ID.1212.63A2.4FC.P1K0.B",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.3",
+                            "unit": null,
+                            "source_document": "DOC010"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Solderable silver pads on back-side; suggested spring contacts",
+                            "unit": null,
+                            "source_document": "DOC010"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D072",
+                            "source_spec_id": "S174",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 11.85,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC010",
+                            "original_source_row": 175
+                        },
+                        {
+                            "dimension_id": "D073",
+                            "source_spec_id": "S175",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 11.85,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC010",
+                            "original_source_row": 176
+                        },
+                        {
+                            "dimension_id": "D074",
+                            "source_spec_id": "S176",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.63,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC010",
+                            "original_source_row": 177
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "M007",
+            "model_name": "LFS1K0.1107",
+            "aliases": [
+                "LFS 1107",
+                "LFS1107"
+            ],
+            "model_specifications": [
+                {
+                    "parameter": "Conductivity Range",
+                    "sub_parameter": null,
+                    "value": "[0.01,200]",
+                    "unit": "mS/cm",
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Cell Constant",
+                    "sub_parameter": null,
+                    "value": "0.42",
+                    "unit": "cm^-1",
+                    "condition": "typical",
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Electrode Configuration",
+                    "sub_parameter": null,
+                    "value": "4 electrodes",
+                    "unit": null,
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-30,100]",
+                    "unit": "°C",
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Temperature Sensor Resistance",
+                    "sub_parameter": null,
+                    "value": "1000",
+                    "unit": "Ω",
+                    "condition": "at 0°C",
+                    "source_document": "DOC011"
+                },
+                {
+                    "parameter": "Temperature Coefficient",
+                    "sub_parameter": null,
+                    "value": "3850",
+                    "unit": "ppm/K",
+                    "source_document": "DOC011"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "V015",
+                    "order_code": "103867",
+                    "product_name": "LFS1K0.1107.2I.C.070-6.S",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "IEC 60751 F0.6 (Class C)",
+                            "unit": null,
+                            "source_document": "DOC011"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "6 wires",
+                            "unit": null,
+                            "source_document": "DOC011"
+                        },
+                        {
+                            "parameter": "Wire Material",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag stranded wires",
+                            "unit": null,
+                            "source_document": "DOC011"
+                        },
+                        {
+                            "parameter": "Wire Gauge",
+                            "sub_parameter": null,
+                            "value": "AWG30",
+                            "unit": null,
+                            "source_document": "DOC011"
+                        },
+                        {
+                            "parameter": "Wire Insulation",
+                            "sub_parameter": null,
+                            "value": "PTFE",
+                            "unit": null,
+                            "source_document": "DOC011"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "D075",
+                            "source_spec_id": "S191",
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 11.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOC011",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "D076",
+                            "source_spec_id": "S192",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 7.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOC011",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "D077",
+                            "source_spec_id": "S193",
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOC011",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "D078",
+                            "source_spec_id": "S194",
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 70,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOC011",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,4051 @@
+{
+    "family": {
+        "family_id": "FH001",
+        "name": "Humidity Sensor",
+        "category": "humidity_sensor"
+    },
+    "models": [
+        {
+            "model_id": "MH001",
+            "model_name": "K5",
+            "model_specifications": [
+                {
+                    "parameter": "Capacitance",
+                    "sub_parameter": null,
+                    "value": "200 ±50 (at +23 °C and 30 % RH)",
+                    "unit": "pF",
+                    "source_document": "DOCH002"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH002"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,150]",
+                    "unit": "°C",
+                    "source_document": "DOCH002"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "< 5",
+                    "unit": "s",
+                    "source_document": "DOCH002"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "CuP-SIL",
+                    "unit": null,
+                    "source_document": "DOCH002"
+                },
+                {
+                    "parameter": "Measured medium",
+                    "sub_parameter": null,
+                    "value": "Air/Gas",
+                    "unit": null,
+                    "source_document": "DOCH002"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH001",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": "5.0",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH002",
+                    "original_source_row": "5.0 x 3.81 x 0.4 mm"
+                },
+                {
+                    "dimension_id": "DH002",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": "3.81",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH002",
+                    "original_source_row": "5.0 x 3.81 x 0.4 mm"
+                },
+                {
+                    "dimension_id": "DH003",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Height",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": "0.4",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH002",
+                    "original_source_row": "5.0 x 3.81 x 0.4 mm"
+                },
+                {
+                    "dimension_id": "DH004",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": "10",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH002",
+                    "original_source_row": "10mm long"
+                }
+            ],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH001",
+                    "order_code": 150464,
+                    "product_name": "K5(200 pF ±50 pF)",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH002",
+            "model_name": "MK33",
+            "model_specifications": [
+                {
+                    "parameter": "Capacitance",
+                    "sub_parameter": null,
+                    "value": "300  ± 40(at 30 % RH and +23 °C)",
+                    "unit": "pF",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,190]",
+                    "unit": "°C",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Typical sensitivity",
+                    "sub_parameter": null,
+                    "value": 0.45,
+                    "unit": "pF/% RH",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Linearity error",
+                    "sub_parameter": null,
+                    "value": "<2",
+                    "unit": "% RH",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "<2",
+                    "unit": "% RH",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Measurement frequency range",
+                    "sub_parameter": null,
+                    "value": "[1,100]",
+                    "unit": "kHz",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Maximal supply voltage",
+                    "sub_parameter": null,
+                    "value": "< 12",
+                    "unit": "Vpp AC",
+                    "source_document": "DOCH004"
+                },
+                {
+                    "parameter": "Signal form",
+                    "sub_parameter": null,
+                    "value": "alternating signal without DC bias",
+                    "unit": null,
+                    "source_document": "DOCH004"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH005",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 10.8,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH004",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH006",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": "3.81",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH004",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH007",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Height",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": "0.4",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH004",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH023",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": "10",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH006",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH002",
+                    "order_code": "150474",
+                    "product_name": "MK33 (300 pF ±40 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "CuP-SIL, post-plated with SN",
+                            "unit": null,
+                            "source_document": "DOCH004"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH008",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 1.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH009",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": "10",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH003",
+                    "order_code": "150468",
+                    "product_name": "MK33-W (300 pF ±40 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Au/Cu-wire",
+                            "unit": null,
+                            "source_document": "DOCH004"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Special environment, oils",
+                            "unit": null,
+                            "source_document": "DOCH006"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH010",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH011",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH012",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": "10",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH020",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": "10.2",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH021",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": "5.1",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH022",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": "1.8",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH006",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH004",
+                    "order_code": "151306",
+                    "product_name": "MK33-W HMN300-40.1138.W.012.S",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Au/Cu-wire, PTFE insulated, solder joints and pads covered with silicone \nglobtop",
+                            "unit": null,
+                            "source_document": "DOCH004"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH013",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH014",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH015",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 12,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH004",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH005",
+                    "order_code": 150138,
+                    "product_name": "MK33 mini (200pF ±40pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": null,
+                            "value": "200 ±40 (at +23 °C and 30 % RH)",
+                            "unit": "pF",
+                            "source_document": "DOCH003"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Special environment, oils",
+                            "unit": null,
+                            "source_document": "DOCH003"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH016",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH017",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": "3.81",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH018",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": "0.4",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH019",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": "10",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH024",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": "10",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH008",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH003",
+            "model_name": "P14 2FW Thermo",
+            "model_specifications": [
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-50,150]",
+                    "unit": "°C",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": "Heater / temperature sensor",
+                    "value": "Pt100",
+                    "unit": null,
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": null,
+                    "value": "IEC 60751 F0.3 (class B)",
+                    "unit": null,
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Temperature Sensor Resistance",
+                    "sub_parameter": null,
+                    "value": "100",
+                    "unit": "Ω at 0 °C",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Capacitance",
+                    "sub_parameter": "C30",
+                    "value": "150 ±50",
+                    "unit": "pF",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Typical sensitivity",
+                    "sub_parameter": "C30 = 150 pF",
+                    "value": "0.25",
+                    "unit": "pF/% RH",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Loss factor",
+                    "sub_parameter": null,
+                    "value": "< 0.01",
+                    "unit": "at 23 °C, 10 kHz, 90 % RH",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Linearity error",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "< 6",
+                    "unit": "s",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[1,100]",
+                    "unit": "kHz (recommended 10 kHz)",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "< 12",
+                    "unit": "Vpp AC",
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Signal form",
+                    "sub_parameter": null,
+                    "value": "alternating signal without DC bias",
+                    "unit": null,
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "Ni/Au flat wire",
+                    "unit": null,
+                    "source_document": "DOCH008"
+                },
+                {
+                    "parameter": "Measured medium",
+                    "sub_parameter": null,
+                    "value": "Air/Gas",
+                    "unit": null,
+                    "source_document": "DOCH007"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH025",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 5,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH008",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH026",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": 3.8,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH008",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH027",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Height",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": 0.4,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH008",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH028",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Total Height",
+                    "dimension_symbol": "H2",
+                    "sub_parameter": null,
+                    "value": 0.8,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH008",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH006",
+                    "order_code": "103590",
+                    "product_name": "P14 2FW Thermo (P0K1)",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH029",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH007",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH004",
+            "model_name": "P14 Rapid & P14 Rapid-2",
+            "model_specifications": [],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH007",
+                    "order_code": "104932",
+                    "product_name": "P14 Rapid-2 (650 pF ±150 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "[0,100]",
+                            "unit": "% RH",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-80,150]",
+                            "unit": "°C",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "650 ±150",
+                            "unit": "pF",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Typical sensitivity",
+                            "sub_parameter": "C30 = 650 pF",
+                            "value": "1.1",
+                            "unit": "pF/% RH",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Loss factor",
+                            "sub_parameter": null,
+                            "value": "< 0.01",
+                            "unit": "at 23 °C, 10 kHz, 90 % RH",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Linearity error",
+                            "sub_parameter": null,
+                            "value": "< 1.5",
+                            "unit": "% RH",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Hysteresis",
+                            "sub_parameter": null,
+                            "value": "< 1.5",
+                            "unit": "% RH",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": null,
+                            "value": "< 0.3",
+                            "unit": "s",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Measurement Frequency Range",
+                            "sub_parameter": null,
+                            "value": "[1,100]",
+                            "unit": "kHz (recommended 10 kHz)",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Maximum Excitation Voltage",
+                            "sub_parameter": null,
+                            "value": "< 12",
+                            "unit": "Vpp AC",
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Signal form",
+                            "sub_parameter": null,
+                            "value": "alternating signal without DC bias",
+                            "unit": null,
+                            "source_document": "DOCH010"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Au/Cu wire",
+                            "unit": "Ø 0.4 mm",
+                            "source_document": "DOCH010"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH030",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH031",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.81,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH032",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH033",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH034",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH035",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH009",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH008",
+                    "order_code": 103573,
+                    "product_name": "P14 Rapid-W (140 ±40pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "[0,100]",
+                            "unit": "% RH",
+                            "source_document": "DOCH011"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-80,150]",
+                            "unit": "°C",
+                            "source_document": "DOCH011"
+                        },
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "140 ±40",
+                            "unit": "pF",
+                            "source_document": "DOCH011"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": null,
+                            "value": "< 1.5",
+                            "unit": "s",
+                            "source_document": "DOCH011"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Au/Cu wire",
+                            "unit": "Ø 0.4 mm",
+                            "source_document": "DOCH011"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH036",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH037",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.81,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH038",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH039",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH005",
+            "model_name": "P14",
+            "model_specifications": [
+                {
+                    "parameter": "Loss factor",
+                    "sub_parameter": null,
+                    "value": "< 0.01",
+                    "unit": "at 23 °C, 10 kHz, 90 % RH",
+                    "source_document": "DOCH013"
+                },
+                {
+                    "parameter": "Linearity error",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH013"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH013"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "< 5",
+                    "unit": "s",
+                    "source_document": "DOCH013"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[1,100]",
+                    "unit": "kHz (recommended 10 kHz)",
+                    "source_document": "DOCH013"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH009",
+                    "order_code": "150473",
+                    "product_name": "P14 (150 pF ±50 pF) ",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "150 ±50",
+                            "unit": "pF",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Typical sensitivity",
+                            "sub_parameter": null,
+                            "value": "0.25",
+                            "unit": "pF/% RH",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "CuP-SIL wire post-plated with Sn",
+                            "unit": null,
+                            "source_document": "DOCH013"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH040",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH041",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.81,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH042",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH043",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH044",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH010",
+                    "order_code": "103562",
+                    "product_name": "P14 SMD-G (180 pF ±50 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "180 ±50",
+                            "unit": "pF",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Typical sensitivity",
+                            "sub_parameter": null,
+                            "value": "0.3",
+                            "unit": "pF/% RH",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SMD",
+                            "unit": null,
+                            "source_document": "DOCH013"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH045",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 6.35,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH046",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.54,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH047",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH011",
+                    "order_code": "150466",
+                    "product_name": "P14-W (150 pF ±50 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Gas",
+                            "unit": null,
+                            "source_document": "DOCH012"
+                        },
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "150 ±50",
+                            "unit": "pF",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Typical sensitivity",
+                            "sub_parameter": null,
+                            "value": "0.25",
+                            "unit": "pF/% RH",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Au/Cu wire",
+                            "unit": null,
+                            "source_document": "DOCH013"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH048",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH049",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.81,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH050",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH051",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Total Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH052",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH053",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH012",
+                    "order_code": "150470",
+                    "product_name": "P14.S-W (150 pF ±50 pF)",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Capacitance",
+                            "sub_parameter": "C30",
+                            "value": "150 ±50",
+                            "unit": "pF",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Typical sensitivity",
+                            "sub_parameter": null,
+                            "value": "0.25",
+                            "unit": "pF/% RH",
+                            "source_document": "DOCH013"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Cu/Ag wire, AWG26, PTFE insulated",
+                            "unit": null,
+                            "source_document": "DOCH013"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH054",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH055",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.81,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH056",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH057",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 18,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH013",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH006",
+            "model_name": "HYT module",
+            "model_specifications": [
+                {
+                    "parameter": "Reproducibility",
+                    "sub_parameter": "Humidity",
+                    "value": "±0.2",
+                    "unit": "% RH",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": "Temperature",
+                    "value": "±0.1",
+                    "unit": "°C",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Humidity",
+                    "value": "0.03",
+                    "unit": "% RH",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Temperature",
+                    "value": "0.015",
+                    "unit": "°C",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Long-term drift",
+                    "sub_parameter": "Humidity",
+                    "value": "< 0.5",
+                    "unit": "% RH/a",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Long-term drift",
+                    "sub_parameter": "Temperature",
+                    "value": "< 0.05",
+                    "unit": "°C/a",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Measurement principle",
+                    "sub_parameter": "Humidity",
+                    "value": "Capacitive polymer humidity sensor",
+                    "unit": null,
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "PTAT (integrated)",
+                    "unit": null,
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< ±1",
+                    "unit": "% RH at 25 °C",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Supply Voltage",
+                    "sub_parameter": null,
+                    "value": "[2.7,5.5]",
+                    "unit": "V",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": "Nominal",
+                    "value": "< 22 µA at 1 Hz; 850 µA max.",
+                    "unit": null,
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": "Sleep",
+                    "value": "< 1",
+                    "unit": "µA",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "measuring Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,50]",
+                    "unit": "°C",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "measuring humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,90]",
+                    "unit": "% RH",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": "Absolute limits",
+                    "value": "[-0.3,6]",
+                    "unit": "V",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,125]",
+                    "unit": "°C",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": "Humidity",
+                    "value": "±1.8",
+                    "unit": "% RH at 23 °C (0–90 % RH)",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": null,
+                    "value": "±0.2",
+                    "unit": "°C (0–60 °C)",
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Digital interface",
+                    "sub_parameter": null,
+                    "value": "I²C, address 0x28 or alternative address",
+                    "unit": null,
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Storage Conditions",
+                    "sub_parameter": null,
+                    "value": "[-5,30] °C; < 30 % RH",
+                    "unit": null,
+                    "source_document": "DOCH017"
+                },
+                {
+                    "parameter": "Operating Voltage Limits",
+                    "sub_parameter": null,
+                    "value": "[-0.3,6]",
+                    "unit": "V",
+                    "source_document": "DOCH017"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH013",
+                    "order_code": "153349",
+                    "product_name": "HYT 271 ",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 4",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 5",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH023"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "±1.8",
+                            "unit": "% RH at 23 °C ",
+                            "source_document": "DOCH023"
+                        },
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "±0.2",
+                            "unit": "°C ",
+                            "source_document": "DOCH023"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH058",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 10.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH059",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH060",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 1.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH061",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH062",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire diameter",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 0.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH017",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "VDD",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH014",
+                    "order_code": "153680",
+                    "product_name": "HYT 221 ",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH024"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH063",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 15.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH024",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH064",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 10.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH024",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH065",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 5.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH024",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH066",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH024",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH067",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire diameter",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 0.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH024",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "VDD",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH015",
+                    "order_code": "153658",
+                    "product_name": "HYT 939P ",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "TO-39, 4 wires",
+                            "unit": null,
+                            "source_document": "DOCH014"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH068",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH014",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH069",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 5.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH014",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH070",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 13.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH014",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH071",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 0.45,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH017",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "VCC",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH017"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH016",
+                    "order_code": "153385",
+                    "product_name": "HYT 271 low-humidity calibration",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "0–5 % RH",
+                            "value": "±0.5",
+                            "unit": "% RH at 23 °C",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "5–10 % RH",
+                            "value": "±1",
+                            "unit": "% RH at 23 °C",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Humidity",
+                            "sub_parameter": "Measuring range",
+                            "value": "[0,10]",
+                            "unit": "% RH",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "±0.2",
+                            "unit": "°C (0–60 °C)",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 4",
+                            "unit": "s",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 5",
+                            "unit": "s",
+                            "source_document": "DOCH016"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH072",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 10.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH073",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH074",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 1.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH023",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "VDD",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH017",
+                    "order_code": "153398",
+                    "product_name": "HYT 939 K5",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "0–5 % RH",
+                            "value": "±0.5",
+                            "unit": "% RH at 23 °C",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "5–10 % RH",
+                            "value": "±1",
+                            "unit": "% RH at 23 °C",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Humidity",
+                            "sub_parameter": "Measuring range",
+                            "value": "[0,10]",
+                            "unit": "% RH",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "TO-39, 4 wires",
+                            "unit": null,
+                            "source_document": "DOCH018"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH016"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH075",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH018",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH076",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 5.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH018",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "VCC",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH018",
+                    "order_code": "154417",
+                    "product_name": "HYT 939P module with PTFE filter",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Humidity",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH030"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": "Temperature",
+                            "value": "< 10",
+                            "unit": "s",
+                            "source_document": "DOCH030"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH077",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH031",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH078",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 5.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH031",
+                            "original_source_row": null
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH030"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "VCC",
+                            "description": null,
+                            "source_document": "DOCH030"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH030"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH030"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH031",
+                    "order_code": "ON REQUEST",
+                    "product_name": "HYT 221 low-humidity calibration",
+                    "variant_specifications": [],
+                    "variant_dimensions": [],
+                    "pin_assignment": [
+                        {
+                            "pin_number": 1,
+                            "function": "SDA",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 2,
+                            "function": "GND",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 3,
+                            "function": "VDD",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        },
+                        {
+                            "pin_number": 4,
+                            "function": "SCL",
+                            "description": null,
+                            "source_document": "DOCH016"
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH032",
+                    "order_code": 153382,
+                    "product_name": "HYT271 MK33",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-40,125]",
+                            "unit": "°C",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "[0,100]",
+                            "unit": "% RH",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "±1.8",
+                            "unit": "% RH at 23 °C ",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "±0.2",
+                            "unit": "°C ",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "I²C, default address 0x28",
+                            "unit": null,
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Supply Voltage",
+                            "sub_parameter": null,
+                            "value": "[2.7,5.5]",
+                            "unit": "V",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Current Consumption Nominal",
+                            "sub_parameter": null,
+                            "value": "< 22 µA at 1 Hz measuring rate;",
+                            "unit": null,
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Current Consumption Sleep",
+                            "sub_parameter": null,
+                            "value": "< 1",
+                            "unit": "µA",
+                            "source_document": "DOCH043"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH043"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH107",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 10.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH043",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH108",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 5.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH043",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH109",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 1.8,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH043",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH110",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": "LW",
+                            "sub_parameter": null,
+                            "value": 10.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH043",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH111",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire diameter",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 0.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH043",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH007",
+            "model_name": "HYT.R411",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-80,50]",
+                    "unit": "°C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "StorageTemperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,50]",
+                    "unit": "°C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": "Humidity",
+                    "value": "±2",
+                    "unit": "% RH at 23 °C (0–90 % RH)",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": "-80 to 0 °C",
+                    "value": "±0.5",
+                    "unit": "K",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": "0 to 50 °C",
+                    "value": "±0.2",
+                    "unit": "K",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Reproducibility",
+                    "sub_parameter": "Humidity",
+                    "value": "±0.2",
+                    "unit": "% RH",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": "Temperature",
+                    "value": "±0.1",
+                    "unit": "°C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Humidity",
+                    "value": "0.04",
+                    "unit": "% RH",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Temperature",
+                    "value": "0.015",
+                    "unit": "°C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Humidity",
+                    "value": "< 0.5",
+                    "unit": "s at 23 °C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Temperature",
+                    "value": "< 2",
+                    "unit": "s",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Current consumption",
+                    "sub_parameter": "Nominal",
+                    "value": "< 80",
+                    "unit": "µA at 10 Hz",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Operating Voltage",
+                    "sub_parameter": null,
+                    "value": "[2.1,3.6]",
+                    "unit": "V",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Temperature Sensor Type",
+                    "sub_parameter": null,
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Digital interface",
+                    "sub_parameter": null,
+                    "value": "I²C, address 0x28; 32-bit humidity and temperature",
+                    "unit": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Maximum Pin Voltage",
+                    "sub_parameter": "Any pin to GND",
+                    "value": "[-0.3,4]",
+                    "unit": "V",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Storage Conditions",
+                    "sub_parameter": null,
+                    "value": "[-20,50]",
+                    "unit": "°C",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Long-term Drift",
+                    "sub_parameter": "Humidity",
+                    "value": "< 0.5",
+                    "unit": "% RH/a",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Long-term Drift",
+                    "sub_parameter": "Temperature",
+                    "value": "< 0.05",
+                    "unit": "K/a",
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Measurement Principle",
+                    "sub_parameter": "Humidity",
+                    "value": "Capacitive polymer humidity sensor",
+                    "unit": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "parameter": "Measurement Principle",
+                    "sub_parameter": "Temperature",
+                    "value": "Pt1000",
+                    "unit": null,
+                    "source_document": "DOCH021"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH079",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 19.6,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH022",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH080",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": 6.1,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH022",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH081",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Height",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": 2,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH022",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH082",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": 8,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH021",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH083",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire diameter",
+                    "dimension_symbol": "Ø",
+                    "sub_parameter": null,
+                    "value": 0.5,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH021",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "SDA",
+                    "description": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "VDD",
+                    "description": null,
+                    "source_document": "DOCH021"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "SCL",
+                    "description": null,
+                    "source_document": "DOCH021"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VH019",
+                    "order_code": "153690",
+                    "product_name": "HYT.R411.P2032.0.KK.SA.S",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH022"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Gas",
+                            "unit": null,
+                            "source_document": "DOCH022"
+                        }
+                    ],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH008",
+            "model_name": "HYT 223",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,125]",
+                    "unit": "°C",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< ±1",
+                    "unit": "% RH",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Supply Voltage",
+                    "sub_parameter": "Humidity sensor",
+                    "value": "[2.7,5.5]",
+                    "unit": "V",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Supply Voltage",
+                    "sub_parameter": "Heater",
+                    "value": "[8,9]",
+                    "unit": "V",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Current consumption",
+                    "sub_parameter": "Humidity sensor",
+                    "value": "< 22 µA at 1 Hz",
+                    "unit": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": "Heater",
+                    "value": "< 720",
+                    "unit": "mW",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": "Humidity",
+                    "value": "±1.8 ([0,90]); ±3.0 ([90,100])",
+                    "unit": "% RH at 23 °C",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": null,
+                    "value": "±0.2",
+                    "unit": "°C (0–60 °C)",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Humidity",
+                    "value": "< 10",
+                    "unit": "s",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Temperature",
+                    "value": "< 10",
+                    "unit": "s",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Reproducibility",
+                    "sub_parameter": "Humidity",
+                    "value": "±0.2",
+                    "unit": "% RH",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": "Temperature",
+                    "value": "±0.1",
+                    "unit": "°C",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Digital interface",
+                    "sub_parameter": null,
+                    "value": "I²C, address 0x28",
+                    "unit": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Operating Voltage Limits",
+                    "sub_parameter": "Humidity sensor",
+                    "value": "[-0.3,6]",
+                    "unit": "V",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Operating Voltage Limits",
+                    "sub_parameter": "Heater",
+                    "value": "[0,9]",
+                    "unit": "V",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Humidity",
+                    "value": "0.03",
+                    "unit": "% RH",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Temperature",
+                    "value": "0.015",
+                    "unit": "°C",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Long-term Drift  Humidity",
+                    "sub_parameter": null,
+                    "value": "< 0.5",
+                    "unit": "% RH/a",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Long-term Drift",
+                    "sub_parameter": "Temperature",
+                    "value": "< 0.05",
+                    "unit": "°C/a",
+                    "source_document": "DOCH026"
+                },
+                {
+                    "parameter": "Measurement Principle",
+                    "sub_parameter": "Humidity",
+                    "value": "Capacitive polymer humidity sensor",
+                    "unit": null,
+                    "source_document": "DOCH026"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH084",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 11.75,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH026",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH085",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": 10.2,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH026",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH086",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": 10.5,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH026",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH087",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire diameter",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": 0.5,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH026",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "SDA",
+                    "description": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "Ground",
+                    "description": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "VDD",
+                    "description": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "SCL",
+                    "description": null,
+                    "source_document": "DOCH026"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "Heater",
+                    "description": null,
+                    "source_document": "DOCH026"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VH020",
+                    "order_code": "151331",
+                    "product_name": "Heated HYT 223",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH027"
+                        }
+                    ],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH009",
+            "model_name": "Humidity Probe",
+            "model_specifications": [
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": "Humidity",
+                    "value": "±1.8",
+                    "unit": "% RH at 23 °C (0–90 % RH)",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": null,
+                    "value": "±0.2",
+                    "unit": "°C (0–60 °C)",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Reproducibility",
+                    "sub_parameter": "Humidity",
+                    "value": "±0.2",
+                    "unit": "% RH",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": "Temperature",
+                    "value": "±0.1",
+                    "unit": "°C",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Humidity",
+                    "value": "0.03",
+                    "unit": "% RH",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Temperature",
+                    "value": "0.015",
+                    "unit": "°C",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Humidity",
+                    "value": "< 10",
+                    "unit": "s",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Temperature",
+                    "value": "< 10",
+                    "unit": "s",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< ±1",
+                    "unit": "% RH at 25 °C",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Supply Voltage",
+                    "sub_parameter": null,
+                    "value": "[2.7,5.5]",
+                    "unit": "V",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "4xAWG26 cable",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,80]",
+                    "unit": "°C",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "measuring Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,60]",
+                    "unit": "°C",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "measuring humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,90]",
+                    "unit": "% RH",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": "Housing",
+                    "value": "Stainless steel 1.4571",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Process connector",
+                    "sub_parameter": "Process connector",
+                    "value": "M14 x 1.5",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Digital interface",
+                    "sub_parameter": null,
+                    "value": "I²C, address 0x28 or alternative address",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Current Consumption Nominal",
+                    "sub_parameter": null,
+                    "value": "< 22 µA at 1 Hz measuring rate; 850 µA max.",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Current Consumption Sleep",
+                    "sub_parameter": null,
+                    "value": "< 1",
+                    "unit": "µA",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Operating Voltage Limits",
+                    "sub_parameter": null,
+                    "value": "[-0.3,6]",
+                    "unit": "V",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Long-term Drift  Humidity",
+                    "sub_parameter": null,
+                    "value": "< 0.5",
+                    "unit": "% RH/a",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Long-term Drift",
+                    "sub_parameter": "Temperature",
+                    "value": "< 0.05",
+                    "unit": "°C/a",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Measurement Principle",
+                    "sub_parameter": "Humidity",
+                    "value": "Capacitive polymer humidity sensor",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                },
+                {
+                    "parameter": "Storage Conditions",
+                    "sub_parameter": null,
+                    "value": "[5,30] °C; < 30 % RH",
+                    "unit": null,
+                    "source_document": "DOCH028"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH088",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": "12(28)",
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH029",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH089",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Diameter",
+                    "dimension_symbol": "Ø",
+                    "sub_parameter": null,
+                    "value": 18,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH029",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH090",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": 500,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH028",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "SDA",
+                    "description": "Black insulation",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "SCL",
+                    "description": "Orange insulation",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "GND",
+                    "description": "Brown insulation",
+                    "source_document": "DOCH028"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "VCC",
+                    "description": "Red insulation",
+                    "source_document": "DOCH028"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VH021",
+                    "order_code": "156389",
+                    "product_name": "HPM.HYT.939p.P.0.SK.SA.S",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Gas",
+                            "unit": null,
+                            "source_document": "DOCH029"
+                        }
+                    ],
+                    "variant_dimensions": []
+                },
+                {
+                    "variant_id": "VH022",
+                    "order_code": "156390",
+                    "product_name": "HPM.HYT.939p.P.0.SK.SA.S(with PTFE filter )",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                },
+                {
+                    "variant_id": "VH029",
+                    "order_code": 153326,
+                    "product_name": "HPM.HYT.939p.K.0.KK.SA.S",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH010",
+            "model_name": "HYT Evaluation",
+            "model_specifications": [],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH025",
+                    "order_code": 151429,
+                    "product_name": "HYT Evaluation Board",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "<95",
+                            "unit": "% RH",
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-20,50]",
+                            "unit": "°C ",
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "[0,10] V according to HYT calibration",
+                            "unit": null,
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[0,10] V according to HYT calibration",
+                            "unit": null,
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "Board to PC: USB Board to Sensor: I²C",
+                            "unit": null,
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Operating Voltage",
+                            "sub_parameter": null,
+                            "value": "5 V (USB); [4,15] V DC",
+                            "unit": null,
+                            "source_document": "DOCH036"
+                        },
+                        {
+                            "parameter": "Current consumption",
+                            "sub_parameter": null,
+                            "value": "[50,300]",
+                            "unit": "mA",
+                            "source_document": "DOCH036"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH096",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 84,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH036",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH097",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 29,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH036",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH026",
+                    "order_code": 154263,
+                    "product_name": "Humidity evaluation kit with user interface for Windows",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "<95",
+                            "unit": "% RH,non-condensing",
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-20,50]",
+                            "unit": "°C ",
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "[0,10] V according to HYT calibration",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[0,10] V according to HYT calibration",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "I²C",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Operating Voltage",
+                            "sub_parameter": null,
+                            "value": "5 V (USB",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Current consumption",
+                            "sub_parameter": null,
+                            "value": "[50,300]",
+                            "unit": "mA",
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "USB dongle, 30 cm cable",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Gas",
+                            "unit": null,
+                            "source_document": "DOCH032"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH098",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 67.3,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH032",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH099",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 25.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH032",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH027",
+                    "order_code": 157288,
+                    "product_name": "Heated_HYT_EvalBoard",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "<95",
+                            "unit": "% RH,non-condensing",
+                            "source_document": "DOCH034"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[0,50]",
+                            "unit": "°C ",
+                            "source_document": "DOCH034"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "Board to PC: USB Board to Sensor: I²C",
+                            "unit": null,
+                            "source_document": "DOCH034"
+                        },
+                        {
+                            "parameter": "Operating Voltage",
+                            "sub_parameter": null,
+                            "value": "5 V (USB",
+                            "unit": null,
+                            "source_document": "DOCH034"
+                        },
+                        {
+                            "parameter": "Current consumption",
+                            "sub_parameter": null,
+                            "value": "max. 1",
+                            "unit": "A",
+                            "source_document": "DOCH034"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "USB or analog",
+                            "unit": null,
+                            "source_document": "DOCH034"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH100",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 85,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH034",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH101",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 40,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH034",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH102",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 20,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH034",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VH028",
+                    "order_code": 154775,
+                    "product_name": "HYT Evaluation Box",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "[0,100]（modules）； <95  non condensing\n(board)",
+                            "unit": "% RH",
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-20,120]（modules） [-20,50]（board）",
+                            "unit": "°C ",
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "SIL RM",
+                            "unit": null,
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "±1.8% RH(0-90%RH);±3% RH(>90%RH)",
+                            "unit": null,
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "±0.2",
+                            "unit": "°C (0-50°C)",
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Current consumption",
+                            "sub_parameter": null,
+                            "value": "[50,300]",
+                            "unit": "mA",
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Gas",
+                            "unit": null,
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "Board to PC: USB Board to Sensor: I²C",
+                            "unit": null,
+                            "source_document": "DOCH038"
+                        },
+                        {
+                            "parameter": "Operating Voltage",
+                            "sub_parameter": null,
+                            "value": ":5 V (USB); [4,15] V DC",
+                            "unit": null,
+                            "source_document": "DOCH038"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH103",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 84,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH038",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH104",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 29,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH038",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MH011",
+            "model_name": "Moisture in Oil Probe",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,120]",
+                    "unit": "°C",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": "Humidity",
+                    "value": "±3",
+                    "unit": "% RH at 23 °C (0–90 % RH)",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Temperature Sensor Accuracy",
+                    "sub_parameter": null,
+                    "value": "±0.2",
+                    "unit": "°C (0–60 °C)",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Reproducibility",
+                    "sub_parameter": "Humidity",
+                    "value": "±0.2",
+                    "unit": "% RH",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": "Temperature",
+                    "value": "±0.1",
+                    "unit": "°C",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Humidity",
+                    "value": "0.03",
+                    "unit": "% RH",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Resolution",
+                    "sub_parameter": "Temperature",
+                    "value": "0.015",
+                    "unit": "°C",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Humidity",
+                    "value": "< 4",
+                    "unit": "s",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": "Temperature",
+                    "value": "< 5",
+                    "unit": "s",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< ±1",
+                    "unit": "% RH at 23 °C",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Supply Voltage",
+                    "sub_parameter": null,
+                    "value": "[2.7,5.5]",
+                    "unit": "V",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Digital interface",
+                    "sub_parameter": null,
+                    "value": "I²C, default address 0x28",
+                    "unit": null,
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": "Housing",
+                    "value": "Stainless steel 1.4571",
+                    "unit": null,
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Process connector",
+                    "sub_parameter": null,
+                    "value": "M14 x 1.5",
+                    "unit": null,
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": "Cable",
+                    "value": "4 x AWG26",
+                    "unit": null,
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Current Consumption Nominal",
+                    "sub_parameter": null,
+                    "value": "< 22 µA at 1 Hz measuring rate; 85 µA max.",
+                    "unit": null,
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Current Consumption Sleep",
+                    "sub_parameter": null,
+                    "value": "< 1",
+                    "unit": "µA",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Operating Voltage Limits",
+                    "sub_parameter": null,
+                    "value": "[-0.3,6]",
+                    "unit": "V",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "parameter": "Storage Conditions",
+                    "sub_parameter": null,
+                    "value": "[-10,50]",
+                    "unit": "°C",
+                    "source_document": "DOCH039"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH091",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 67,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH040",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH092",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Wire Length",
+                    "dimension_symbol": "LW",
+                    "sub_parameter": null,
+                    "value": 500,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH039",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "SCL",
+                    "description": "White insulation",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "SDA",
+                    "description": "Green insulation",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "GND",
+                    "description": "Black insulation",
+                    "source_document": "DOCH039"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "VDD",
+                    "description": "Red insulation",
+                    "source_document": "DOCH039"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VH023",
+                    "order_code": "155958",
+                    "product_name": "HPM.HYT.271.M.0.SK.SA.S",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH012",
+            "model_name": "P14 FemtoCap",
+            "model_specifications": [
+                {
+                    "parameter": "Operating humidity range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "% RH",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-50,150]",
+                    "unit": "°C",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Capacitance",
+                    "sub_parameter": "C30",
+                    "value": "180 ±50",
+                    "unit": "pF",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Typical sensitivity",
+                    "sub_parameter": "C30 = 180 pF",
+                    "value": "0.3",
+                    "unit": "pF/% RH",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Loss factor",
+                    "sub_parameter": null,
+                    "value": "< 0.01",
+                    "unit": "at 23 °C, 10 kHz, 90 % RH",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Linearity error",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Hysteresis",
+                    "sub_parameter": null,
+                    "value": "< 1.5",
+                    "unit": "% RH",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "< 3",
+                    "unit": "s",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Measurement Frequency Range",
+                    "sub_parameter": null,
+                    "value": "[1,100]",
+                    "unit": "kHz (recommended 10 kHz)",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Maximum Excitation Voltage",
+                    "sub_parameter": null,
+                    "value": "< 12",
+                    "unit": "Vpp AC",
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Signal form",
+                    "sub_parameter": null,
+                    "value": "alternating signal without DC bias",
+                    "unit": null,
+                    "source_document": "DOCH041"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "SMD, automatic assembly compatible",
+                    "unit": null,
+                    "source_document": "DOCH041"
+                }
+            ],
+            "model_dimensions": [
+                {
+                    "dimension_id": "DH093",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Length",
+                    "dimension_symbol": "L",
+                    "sub_parameter": null,
+                    "value": 4,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH041",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH094",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Width",
+                    "dimension_symbol": "W",
+                    "sub_parameter": null,
+                    "value": 2,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH041",
+                    "original_source_row": null
+                },
+                {
+                    "dimension_id": "DH095",
+                    "source_spec_id": null,
+                    "canonical_parameter": "Height",
+                    "dimension_symbol": "H",
+                    "sub_parameter": null,
+                    "value": 0.4,
+                    "unit": "mm",
+                    "tolerance": null,
+                    "condition": null,
+                    "source_document": "DOCH041",
+                    "original_source_row": null
+                }
+            ],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH024",
+                    "order_code": "103563",
+                    "product_name": "P14 FemtoCap-G (180 pF ±50 pF)",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MH013",
+            "model_name": "Moisture in Oil Eval Kit",
+            "model_specifications": [],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VH030",
+                    "order_code": 157475,
+                    "product_name": "Moisture in oil Eval Kit",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating humidity range",
+                            "sub_parameter": null,
+                            "value": "Board: non-condensing, Probe: [0,100] % RH",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "Board: [-20,50] °C, Probe: [-40,120] °C",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Board: micro USB and analog socket; Probe: 4xAWG26 cable",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Measurement Accuracy",
+                            "sub_parameter": "Humidity",
+                            "value": "±3",
+                            "unit": "% RH",
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Temperature Sensor Accuracy",
+                            "sub_parameter": null,
+                            "value": "±0.2",
+                            "unit": "°C ",
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Current consumption",
+                            "sub_parameter": null,
+                            "value": "[50,300]",
+                            "unit": "mA",
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Measured medium",
+                            "sub_parameter": null,
+                            "value": "Air/Oil",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Digital interface",
+                            "sub_parameter": null,
+                            "value": "Board to PC: USB Board to Sensor: I²C",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        },
+                        {
+                            "parameter": "Operating Voltage",
+                            "sub_parameter": null,
+                            "value": "5V over USB (analog socket 4-15V)",
+                            "unit": null,
+                            "source_document": "DOCH045"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DH105",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 84,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH045",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DH106",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 29,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCH045",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

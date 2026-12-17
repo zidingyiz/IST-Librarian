@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "source_document": "Flow_text.pdf",
+  "category": "flow_sensor",
+  "annotation_notes": [
+    "All text fields are normalized in English.",
+    "Model and variant identifiers are linked to flow_v1.2.json.",
+    "An empty variant_ids array means that the PDF statement applies to the base model rather than one confirmed orderable variant."
+  ],
+  "chunks": [
+    {
+      "chunk_id": "FLOW-PDF-001",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "FS7.4W high-temperature thermal mass flow sensor",
+      "scope": "model",
+      "model_ids": [
+        "MF003"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow",
+        "high_ambient_temperature"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The high-temperature thermal mass flow sensor is intended for various gas-flow applications at ambient temperatures up to 400 degrees Celsius. Its benefits include simple signal processing, simple calibration, stable platinum technology, excellent reproducibility, excellent long-term stability, a symmetrical heater design with increased sensitivity, and the availability of customer-specific sensor designs."
+    },
+    {
+      "chunk_id": "FLOW-PDF-002",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Flow Switch Module characteristics and applications",
+      "scope": "variant",
+      "model_ids": [
+        "MF009"
+      ],
+      "variant_ids": [
+        "VF018"
+      ],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "Flow Switch Module V1.0"
+      ],
+      "text": "The Flow Switch Module is a thermal gas-flow switch for reproducible airflow-rate monitoring. It provides reliable and reproducible airflow detection, uses a thermal anemometric principle without moving parts, and has a switched-ground output for alarms or direct control. Its compact flat design supports easy integration, long and reliable operation, and an adjustable threshold. Applications include air-filter monitoring in equipment such as dust extractors, minimum-flow monitoring in HVAC ventilation ducts, inert-gas flow monitoring, leakage detection, independent fan-performance monitoring, and gas-velocity verification in air-supply or air-quality monitoring systems."
+    },
+    {
+      "chunk_id": "FLOW-PDF-003",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Out Of Liquid thermal mass flow module",
+      "scope": "model",
+      "model_ids": [
+        "MF006"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "liquid_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The Out Of Liquid thermal mass flow module provides continuous mass-flow and temperature monitoring in liquids. It offers strong repeatability and long-term stability and is supplied as a ready-to-use module with digital I2C outputs. It can be used with aggressive liquids containing particles, with stainless steel as the only wetted material, and provides high accuracy between 1 and 20 kg/h. Applications include industrial temperature-control systems, lubrication and gear-oil systems, dosing systems for food, life science, agriculture, white goods, and mining, as well as leakage and water-drip detection."
+    },
+    {
+      "chunk_id": "FLOW-PDF-004",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "MFS02 characteristics",
+      "scope": "model",
+      "model_ids": [
+        "MF005"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "MFS02 is a thermal mass flow sensor optimized for ultra-fast measurement of gas flow and flow direction. In CTA mode it supports high flow rates, fast response, and a very large measuring dynamic range of up to 10,000,000 to 1 without a bypass. In bridge mode it is suitable for very low flow rates and leakage detection. Additional characteristics include flow-direction detection, different sensitivities and circuit topologies, customer-specific layouts, and high chemical resistance to aggressive gases and vapors."
+    },
+    {
+      "chunk_id": "FLOW-PDF-005",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "OOL Bubble Detector characteristics and applications",
+      "scope": "model",
+      "model_ids": [
+        "MF007"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "liquid_flow",
+        "bubble_detection"
+      ],
+      "content_types": [
+        "principle",
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The OOL Bubble Detector is intended for bubble detection at very low liquid flow rates. It operates on a thermal principle and detects changes in heat conduction through a stainless-steel tube, including gas inclusions in oil. The detector can be used with several liquids, including corrosive liquids. Typical applications include process control and leakage detection."
+    },
+    {
+      "chunk_id": "FLOW-PDF-006",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "OOL Sensor for aggressive liquids",
+      "scope": "model",
+      "model_ids": [
+        "MF013"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "liquid_flow",
+        "aggressive_liquid"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The Out Of Liquid thermal mass flow sensor is intended for flow applications involving aggressive liquids. The sensor does not contact the liquid directly, offers high chemical resistance, and can be used to implement simple flow-switch functions."
+    },
+    {
+      "chunk_id": "FLOW-PDF-007",
+      "page_start": 2,
+      "page_end": 3,
+      "section_title": "SFS01 Flow Module characteristics and applications",
+      "scope": "model",
+      "model_ids": [
+        "MF008"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "installation",
+        "product_identity"
+      ],
+      "text": "The SFS01 Flow Module is a ready-to-use thermal mass flow module for fast and continuous gas-flow monitoring with a response time of 20 ms or less. It provides digital and analog outputs, requires an integration space of approximately 5 by 4 by 2 cm, and is factory calibrated in sccm with 0.2 percent reproducibility. It uses direction-independent calorimetric measurement and includes hardware address pins for systems with up to four modules. The aluminum fluidic adapter block has M5 threads and is supplied with connectors for tubing with a 4 mm outside diameter. Applications include gas analyzers, gas supply and dosing systems, gas mixing valves, process control, medical devices, environmental monitoring, and analytical equipment."
+    },
+    {
+      "chunk_id": "FLOW-PDF-008",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "SFS01 EvaKit characteristics and applications",
+      "scope": "variant",
+      "model_ids": [
+        "MF011"
+      ],
+      "variant_ids": [
+        "VF020"
+      ],
+      "applicability_conditions": [
+        "gas_flow",
+        "evaluation"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "SFS01 EvaKit"
+      ],
+      "text": "The SFS01 EvaKit is intended for demonstration and evaluation of the SFS01 sensor. It supports measurements from 0 to 200 sccm, detects flow direction, provides analog and digital I2C connections, and includes pneumatic gas connections. Applications include automation technology, process and regulation technology, medical and biological technology, air conditioning, and battery-operated portable devices."
+    },
+    {
+      "chunk_id": "FLOW-PDF-009",
+      "page_start": 3,
+      "page_end": 4,
+      "section_title": "FS2 measuring principle and integration",
+      "scope": "model",
+      "model_ids": [
+        "MF001"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "principle",
+        "benefits",
+        "installation",
+        "product_identity"
+      ],
+      "text": "FS2 is a thermal mass flow sensor optimized for measuring gas-flow direction. It consists of four platinum thin-film resistors and determines flow velocity through heat transfer. With no flow, two resistors are heated equally. When flow occurs, one resistor is cooled more than the other according to the flow direction. Increasing flow transfers more heat, and the flow rate can be derived from the voltage compensation required to maintain a constant temperature difference. FS2 supports a wide operating-temperature and flow-measurement range. Flow channels can be adapted for dynamic range, response time, and ambient conditions. The sensor is suitable for space-limited system integration and can be incorporated into customer-specific chips, channels, housings, and complete systems."
+    },
+    {
+      "chunk_id": "FLOW-PDF-010",
+      "page_start": 3,
+      "page_end": 4,
+      "section_title": "FS2 benefits and application areas",
+      "scope": "model",
+      "model_ids": [
+        "MF001"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "application"
+      ],
+      "text": "FS2 detects flow direction and offers simple signal processing, simple calibration, high sensitivity, stable platinum technology, no moving mechanical parts, excellent reproducibility, and excellent long-term stability. The bare sensor element can withstand temperatures up to 450 degrees Celsius. Customer-specific versions are available on request. Application areas include compressed-air billing, medical applications, HVAC and building automation, device monitoring, automotive systems, and coolant monitoring."
+    },
+    {
+      "chunk_id": "FLOW-PDF-011",
+      "page_start": 4,
+      "page_end": 5,
+      "section_title": "FS7 measuring principle and integration",
+      "scope": "model",
+      "model_ids": [
+        "MF002"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "principle",
+        "benefits",
+        "installation",
+        "product_identity"
+      ],
+      "text": "FS7 is a thermal mass flow sensor that determines gas-flow velocity through heat transfer. As gas passes over the sensor, heat is transferred from the sensor to the medium. Increasing flow transfers more heat, and the flow rate can be calculated from the voltage compensation required to maintain a constant temperature difference. FS7 uses a symmetrical heater design with improved sensitivity and is the successor to the former FS5 sensor. It supports various gases, a wide operating-temperature range, and a wide flow-measurement range. Flow channels can be adapted to dynamic range, response time, and ambient conditions. FS7 is suitable for space-limited integration and can be incorporated into customer-specific chips, channels, housings, and complete systems."
+    },
+    {
+      "chunk_id": "FLOW-PDF-012",
+      "page_start": 5,
+      "page_end": 5,
+      "section_title": "FS7 benefits",
+      "scope": "multi_model",
+      "model_ids": [
+        "MF002",
+        "MF003"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "benefits",
+        "comparison"
+      ],
+      "text": "The FS7 family has no moving mechanical parts and provides simple signal processing, simple calibration, stable platinum technology, excellent reproducibility, and excellent long-term stability. It can be adapted to different applications and housings, and customer-specific versions are available on request. The FS7.4W high-temperature model can be used at ambient temperatures up to 400 degrees Celsius."
+    },
+    {
+      "chunk_id": "FLOW-PDF-013",
+      "page_start": 5,
+      "page_end": 5,
+      "section_title": "FS7 application areas",
+      "scope": "model",
+      "model_ids": [
+        "MF002"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "application"
+      ],
+      "text": "FS7 application areas include compressed-air billing, medical applications, HVAC and building automation, device monitoring, automotive systems, and coolant monitoring."
+    },
+    {
+      "chunk_id": "FLOW-PDF-014",
+      "page_start": 5,
+      "page_end": 6,
+      "section_title": "SFS01 calorimetric measuring principle and integration",
+      "scope": "model",
+      "model_ids": [
+        "MF010"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "principle",
+        "benefits",
+        "installation",
+        "product_identity"
+      ],
+      "text": "SFS01 is a silicon flow-sensor element based on calorimetric measurement. A heater creates a thermal cloud in the gas, while two nearby temperature sensors measure how the cloud is displaced by the strength and direction of the flow. The resulting temperature difference is used to determine flow strength and direction. Its symmetrical design simplifies interpretation of the signal. SFS01 can be used with different gases and provides a large measuring range, high sensitivity, and very fast response. Channel geometry can be adapted to the target application. The sensor is suitable for price-sensitive and space-limited integration and can be developed into a complete ready-to-use system or a customer-specific partial solution."
+    },
+    {
+      "chunk_id": "FLOW-PDF-015",
+      "page_start": 6,
+      "page_end": 6,
+      "section_title": "SFS01 characteristics and application areas",
+      "scope": "model",
+      "model_ids": [
+        "MF010"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "gas_flow"
+      ],
+      "content_types": [
+        "measurement_range",
+        "benefits",
+        "application"
+      ],
+      "text": "SFS01 measures gas flow up to 3.5 m/s, detects flow direction, has a response time below 5 ms, consumes very little energy, and supports simple system integration. Application areas include automation technology, process and regulation technology, medical and biological technology, air conditioning, and battery-operated portable devices."
+    }
+  ]
+}

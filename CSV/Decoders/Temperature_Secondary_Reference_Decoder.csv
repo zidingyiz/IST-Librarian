@@ -1,0 +1,150 @@
+﻿decoder_id,segment_order,segment_name,code_or_pattern,decoded_value,unit,applies_to,source_document,review_status,notes
+DEC001,1,Material,P,Platinum,,Platinum RTD series,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC002,2,TCR,(blank),Pt 3850,ppm/K,Platinum listed variants,T_DOC001; T_DOC002; T_DOC003,validated,Default code shown without a letter
+DEC003,2,TCR,G,Pt 3911,ppm/K,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC004,2,TCR,U,Pt 3750,ppm/K,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC005,2,TCR,W,Pt 3850,ppm/K,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,Extended operating temperature range in class A
+DEC006,3,Nominal Resistance,0K1,100,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC007,3,Nominal Resistance,0K2,200,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC008,3,Nominal Resistance,0K5,500,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC009,3,Nominal Resistance,1K0,1000,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC010,3,Nominal Resistance,150,150,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC011,3,Nominal Resistance,350,350,Ω at 0 °C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC012,4,Size,NNN,Direct size code,code,General decoder rule,T_DOC001; T_DOC002; T_DOC003,,"Examples include 102, 161, 202, 216, 232, 308, 420, 505, 516, 520, 538"
+DEC013,5,Operating Temperature Range,1,-50 to +150,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC014,5,Operating Temperature Range,2,-50 to +200,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC015,5,Operating Temperature Range,3,-200 to +300,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC016,5,Operating Temperature Range,4,-200 to +400,°C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC017,5,Operating Temperature Range,6,-200 to +600,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC018,5,Operating Temperature Range,7,-200 to +750,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC019,5,Operating Temperature Range,8,-200 to +850,°C,Listed variants,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC020,5,Operating Temperature Range,10,-70 to +1000,°C,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC021,6,Wire Construction,S,SIL,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC022,6,Wire Construction,I,Insulated wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC023,6,Wire Construction,K,Extended wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC024,6,Wire Construction,W,Wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC025,6,Wire Construction,FW,Flat wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC026,6,Wire Construction,FK,Flat wire customer specific,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC027,6,Wire Construction,SW,Perpendicular wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC028,6,Wire Construction,L,Insulated stranded wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC029,6,Wire Construction,E,Enameled Cu-wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC030,6,Wire Construction,SE,Perpendicular enameled Cu-wire,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC031,context,Wire Material,400 °C Series / W or SW,Silver wire,,400 °C Series,T_DOC002,validated,Series context; material is not encoded by W alone
+DEC032,context,Wire Material,850 °C Series / W,Platinum wire,,850 °C Series,T_DOC003,validated,Series context; material is not encoded by W alone
+DEC033,7,Tolerance Class,A,IEC 60751 F0.15,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC034,7,Tolerance Class,B,IEC 60751 F0.3,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC035,7,Tolerance Class,C,IEC 60751 F0.6,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC036,7,Tolerance Class,Y,IEC 60751 F0.1,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC037,7,Tolerance Class,K,Customer-specific,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC038,7,Tolerance Class,P,Pair,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC039,7,Tolerance Class,G,Group,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC040,8,Wire Length,NNN,Direct millimetre value,mm,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,Zero-padded numeric segment; 1000 is also valid
+DEC041,9,Special,T,Substrate thickness 0.25,mm,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC042,9,Special,D,Substrate thickness 0.38,mm,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC043,9,Special,R,Round housing,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC044,9,Special,W,Sintered powder,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC045,9,Special,M,Metallized backside,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC046,9,Special,U,Inverted welding,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC047,9,Special,S,Special,,General decoder rule,T_DOC001; T_DOC002; T_DOC003,validated,
+DEC048,grammar,Reference Grammar,N{TCR}{R}.{SIZE}.{TEMP}{CONN}.{TOL}[.{WIRE}][.{SPECIAL}],Nickel reference grammar,,Nickel 200 °C Series,T_DOC004,validated,Wire length may be omitted for SIL variants and supplied by Order Information
+DEC049,1,Material,N,Nickel,,Nickel reference,T_DOC004,validated,
+DEC050,1,Material,S,Special material,,Nickel reference,T_DOC004,validated,
+DEC051,2,TCR Variant,A,ANSI 6720 ppm/K,,Nickel reference,T_DOC004,validated,
+DEC052,2,TCR Variant,B,Balco,,Nickel reference,T_DOC004,validated,
+DEC053,2,TCR Variant,D,6180 ppm/K,,Nickel reference,T_DOC004,validated,
+DEC054,2,TCR Variant,L,5000 ppm/K,,Nickel reference,T_DOC004,validated,
+DEC055,2,TCR Variant,J,6370 ppm/K,,Nickel reference,T_DOC004,validated,
+DEC056,2,TCR Variant,M,5696 ppm/K,,Nickel reference,T_DOC004,validated,
+DEC057,2,TCR Variant,C,4280 ppm/K (GOST 6651-2009),,Nickel reference,T_DOC004,validated,
+DEC058,2,TCR Variant,S,Special,,Nickel reference,T_DOC004,validated,
+DEC059,3,Nominal Resistance,0K1,100,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC060,3,Nominal Resistance,0K2,200,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC061,3,Nominal Resistance,0K3,300,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC062,3,Nominal Resistance,0K5,500,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC063,3,Nominal Resistance,1K0,1000,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC064,3,Nominal Resistance,5K0,5000,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC065,3,Nominal Resistance,10K,10000,Ω at 0 °C,Nickel and PW listed variants,T_DOC004; T_DOC005,validated,
+DEC066,4,Size,NNN,Direct size code,code,Nickel and PW references,T_DOC004; T_DOC005,validated,
+DEC067,5,Operating Temperature Range,1,-60 to +150,°C,Nickel reference,T_DOC004,validated,
+DEC068,5,Operating Temperature Range,2,-60 to +200,°C,Nickel reference,T_DOC004,validated,
+DEC069,5,Operating Temperature Range,3,-60 to +300,°C,Nickel reference,T_DOC004,validated,
+DEC070,6,Wire Construction,S,SIL,,Nickel reference,T_DOC004,validated,
+DEC071,6,Wire Construction,FK,Flat wire customer specific,,Nickel reference,T_DOC004,validated,
+DEC072,6,Wire Construction,I,Insulated wire,,Nickel reference,T_DOC004,validated,
+DEC073,6,Wire Construction,K,Customer-specific,,Nickel reference,T_DOC004,validated,
+DEC074,6,Wire Construction,W,Wire,,Nickel reference,T_DOC004,validated,
+DEC075,6,Wire Construction,E,Enameled Cu-wire,,Nickel reference,T_DOC004,validated,
+DEC076,6,Wire Construction,FW,Flat wire,,Nickel reference,T_DOC004,validated,
+DEC077,7,Tolerance Class,A,0.2 + 0.0035 × |t|,,Nickel reference; T > 0 °C,T_DOC004,validated,
+DEC078,7,Tolerance Class,B,0.4 + 0.007 × |t|,,Nickel reference; T > 0 °C,T_DOC004,validated,
+DEC079,7,Tolerance Class,C,0.8 + 0.014 × |t|,,Nickel reference; T > 0 °C,T_DOC004,validated,
+DEC080,7,Tolerance Class,K,Customer-specific,,Nickel reference; T > 0 °C,T_DOC004,validated,
+DEC081,8,Wire Length,NNN,Direct millimetre value,mm,Nickel reference,T_DOC004,validated,Optional in code; use Order Information when omitted
+DEC082,9,Special,T,Substrate thickness 0.25 mm,,Nickel reference,T_DOC004,validated,
+DEC083,9,Special,M,Metallized backside,,Nickel reference,T_DOC004,validated,
+DEC084,9,Special,W,Sintered powder,,Nickel reference,T_DOC004,validated,
+DEC085,9,Special,U,Inverted welding,,Nickel reference,T_DOC004,validated,
+DEC086,9,Special,S,Special,,Nickel reference,T_DOC004,validated,
+DEC087,grammar,Reference Grammar,P W {R}.{SIZE}.7W.{TOL}.{WIRE},PW reference grammar,,PW Series,T_DOC005,validated,P=Platinum; W=TCR variant and is part of the leading prefix
+DEC088,1,Material,P,Platinum,,PW reference,T_DOC005,validated,
+DEC089,2,TCR Variant,W,Pt 3850 ppm/K extended operating temperature range in class A,,PW reference,T_DOC005,validated,
+DEC090,5,Operating Temperature Range,7,-200 to +750,°C,PW decoder rule,T_DOC005,validated,Datasheet continuous operating range is -200 to +600 °C; +750 °C is short-term only
+DEC091,6,Wire Construction,W,Wire,,PW reference,T_DOC005,validated,
+DEC092,context,Wire Material,PW Series / W,Platinum wire,,PW Series,T_DOC005,validated,
+DEC093,grammar,Reference Grammar,P{R}.{SIZE}.{PAD}.{TOL}.{SPECIAL},BondSens reference grammar,,BondSens,T_DOC006,validated,3FC is a complete bonding-pad segment and is not split as temperature code 3 plus FC
+DEC094,grammar,Reference Grammar,RPT{R}.{SIZE}.{TEMP}{CONN}.{TOL}.{WIRE}-{LEADS}.{SPECIAL},RealProbeTemp reference grammar,,RealProbeTemp,T_DOC007,validated,Order Information and v1.3 aliases used
+DEC095,1,Series Prefix,P,Platinum RTD,,BondSens,T_DOC006,validated,
+DEC096,1,Series Prefix,RPT,RealProbeTemp platinum probe,,RealProbeTemp,T_DOC007,validated,
+DEC097,2,Nominal Resistance,0K1,100,Ω at 0 °C,RealProbeTemp,T_DOC007,validated,
+DEC098,2,Nominal Resistance,0K5,500,Ω at 0 °C,RealProbeTemp,T_DOC007,validated,
+DEC099,2,Nominal Resistance,1K0,1000,Ω at 0 °C,BondSens and RealProbeTemp,T_DOC006; T_DOC007,validated,
+DEC100,3,Size,707,0.75 mm × 0.75 mm nominal footprint,,BondSens,T_DOC006,validated,Detailed L/L1/L2 and W/W1/W2 dimensions remain in Dimension.csv
+DEC101,3,Size,625,Outer Ø 6 mm × length 25 mm,,RealProbeTemp,T_DOC007,validated,
+DEC102,4,Bonding Pad Connection,3FC,Au-Pads (bonding pads),,BondSens,T_DOC006,validated,
+DEC103,4a,Operating Temperature Range,2,-50 to +200,°C,RealProbeTemp,T_DOC007,validated,
+DEC104,4b,Wire Construction,K,Extended wire,,RealProbeTemp,T_DOC007,validated,"Actual construction is 4 × AWG 28/7 Cu/Ag-stranded wire, PTFE-insulated"
+DEC105,5,Tolerance Class,A,IEC 60751 F0.15,,RealProbeTemp,T_DOC007,validated,
+DEC106,5,Tolerance Class,B,IEC 60751 F0.3,,BondSens and RealProbeTemp,T_DOC006; T_DOC007,validated,
+DEC107,6,Wire Length,NNN or NNNN,Direct millimetre value,mm,RealProbeTemp,T_DOC007,validated,"Listed values are 385, 800 and 1175"
+DEC108,6 suffix,Connection Type,-4,Four-wire connection,,RealProbeTemp,T_DOC007,validated,Confirmed by 4 × AWG 28/7 construction
+DEC109,7,Special,T,Unresolved BondSens suffix,,BondSens,T_DOC006,review_required,Datasheet does not explicitly decode T; do not infer from dry-environment limitation
+DEC110,7,Special,H,Possible deep-drawing sheath marker,,RealProbeTemp,T_DOC007,review_required,"All listed variants use H and the datasheet describes a 316L deep-drawing sheath, but the suffix is not explicitly decoded"
+DEC111,grammar,Reference Grammar,P{R}.0805.2ST.{TOL}[.S],SMD 0805 2ST reference grammar,,SMD 0805 2ST,T_DOC008,validated,Order Information and v1.2 hierarchy rule
+DEC112,grammar,Reference Grammar,P{R}.{SIZE}.{CONSTRUCTION}.{TOL}[.S],FlipChip reference grammar,,FlipChip Series,T_DOC009,validated,Model is selected by SIZE + CONSTRUCTION code
+DEC113,1,Series Prefix,P,Platinum RTD,,SMD 2ST Series; legacy SMD 0805 2ST; FlipChip Series,T_DOC008; T_DOC009,validated,
+DEC114,2,Nominal Resistance,0K1,100,Ω at 0 °C,SMD 2ST Series; legacy SMD 0805 2ST; FlipChip Series,T_DOC008; T_DOC009,validated,
+DEC115,2,Nominal Resistance,0K5,500,Ω at 0 °C,SMD 2ST Series; legacy SMD 0805 2ST,T_DOC008,validated,
+DEC116,2,Nominal Resistance,1K0,1000,Ω at 0 °C,SMD 2ST Series; legacy SMD 0805 2ST; FlipChip Series,T_DOC008; T_DOC009,validated,
+DEC117,3,Chip Size,402,FlipChip 0402 package,,FlipChip Series,T_DOC009,validated,Package dimensions remain model-level references
+DEC118,3,Chip Size,603,FlipChip 0603 package,,FlipChip Series,T_DOC009,validated,Package dimensions remain model-level references
+DEC119,3,Chip Size,805,0805 package,,SMD 0805 2ST and FlipChip Series,T_DOC008; T_DOC009,validated,"Construction segment distinguishes SMD 2ST, FlipChip 3FC and FlipChip FC2"
+DEC120,4,Construction Code,2ST,2ST,,SMD 2ST Series; legacy SMD 0805 2ST,T_DOC008,validated,v1.7 stores the encoded identifier itself as Construction Code; no semantic expansion of 2ST is asserted.
+DEC121,4,Construction Code,3FC,3FC (Thin-film Au-pads; bondable and solderable),,FlipChip Series,T_DOC009,validated,v1.6 separates the variant Construction Code from model-level Pad Construction
+DEC122,4,Construction Code,FC2,"FC2 (Thick-film Au-pads; bondable, solderable and sinterable)",,FlipChip Series,T_DOC009,validated,v1.6 separates the variant Construction Code from model-level Pad Construction
+DEC123,5,Tolerance Class,A,IEC 60751 F0.15,,SMD 2ST Series; legacy SMD 0805 2ST; FlipChip Series,T_DOC008; T_DOC009,validated,
+DEC124,5,Tolerance Class,B,IEC 60751 F0.3,,SMD 0805 2ST and FlipChip Series,T_DOC008; T_DOC009,validated,
+DEC125,5,Tolerance Class,C,IEC 60751 F0.6,,SMD 0805 2ST,T_DOC008,validated,
+DEC126,6,Special / Packaging Suffix,S,Optional suffix; packaging details require Order Information,,SMD 2ST Series; legacy SMD 0805 2ST; FlipChip Series,T_DOC008; T_DOC009,review_required,"For SMD, S occurs on taped variants but does not uniquely identify tape-only versus reel or sensor-side orientation; resolve Product_variant packaging fields by order code."
+DEC127,routing,Packaging Resolution,Order Code + Order Information,"Packaging Type, Sensor Side and Packaging Availability",,SMD 0805 2ST,T_DOC008,validated,Use the explicit order row because identical Secondary References can represent different packaging configurations.
+DEC128,grammar,Reference Grammar,TSic {ACCURACY}{BIT_SIZE}{OUTPUT} {HOUSING} [{SPECIAL}],TSIC 20x/30x secondary-reference grammar,,TSic 20x/30x,T_DOC010,validated,"Accuracy codes 2, 3, 5 and 7 are defined; codes 4 and 6 are not defined in the datasheet."
+DEC129,prefix,Series Prefix,TSic,Temperature Sensor IC,,TSic 20x/30x,T_DOC010,validated,
+DEC130,1,Accuracy Code,2,±0.5 over an 80 K accuracy range,°C,TSic 20x/30x,T_DOC010,validated,Default range +10 °C to +90 °C
+DEC131,1,Accuracy Code,3,±0.3 over an 80 K accuracy range,°C,TSic 20x/30x,T_DOC010,validated,Default range +10 °C to +90 °C
+DEC132,1,Accuracy Code,5,±0.1 over a 40 K accuracy range,°C,TSic Series,T_DOC010,validated,Limited measuring range -10 °C to +60 °C
+DEC133,1,Accuracy Code,7,±0.07 over a 20 K accuracy range,°C,TSic Series,T_DOC010,validated,Limited measuring range -10 °C to +60 °C
+DEC134,2,Bit Size,0,11,bit,TSic Series,T_DOC010,validated,
+DEC135,2,Bit Size,1,14,bit,TSic Series,T_DOC010,validated,
+DEC136,3,Output signal,1,Analog 0 V to 1 V,,TSic Series,T_DOC010,validated,
+DEC137,3,Output signal,3,Ratiometric 10% to 90% Vdd,,TSic Series,T_DOC010,validated,
+DEC138,3,Output signal,6,Digital ZACWire,,TSic Series,T_DOC010,validated,
+DEC139,4,Housing,SOP-8,SOP-8 package,,TSic Series,T_DOC010,validated,
+DEC140,4,Housing,TO92,TO92 package,,TSic Series,T_DOC010,validated,
+DEC141,5,Special option,<free text>,Customer-specific option,,TSic Series,T_DOC010,validated,Examples include 250 Hz sampling or -30/70 temperature and tolerance range; no standard TSic 20x/30x order row uses this segment.
+DEC142,3,Output Protocol,6,ZACWire,,TSic 50x,T_DOC012,validated,Output code 6 selects Digital output with ZACWire protocol.
+DEC143,grammar,Reference Grammar,TSic {ACCURACY}{BIT_SIZE}{OUTPUT}[F] {HOUSING} [SPECIAL],TSic 50x secondary-reference grammar,,TSic 50x,T_DOC012,validated,F is an observed optional suffix after the three-digit code; its engineering meaning is not defined in the source.
+DEC144,suffix,Special Option,F,Unresolved F suffix preserved verbatim,,TSic 50x,T_DOC012,manual_review,Observed in TSic 501F and TSic 506F. Do not infer a meaning without an authoritative source.
+DEC145,5,Special Option,5V,Unresolved 5V qualifier preserved verbatim,,TSic 50x,T_DOC012,manual_review,Observed in TSic 503 TO92 5V. Exact decoder meaning is not explicitly defined; do not infer.
+DEC146,grammar,Reference Grammar,P{R}.{CHIP}.2ST.{TOL}[.S],SMD 2ST Series reference grammar,,SMD 2ST Series,T_DOC030; T_DOC031; T_DOC032; T_DOC033; T_DOC034,validated,Model-refinement rule keeps CHIP at Variant-level Dimension.
+DEC147,3,Chip Size,0603,0603 package code,code,SMD 2ST Series,T_DOC030; T_DOC033,validated,Store in Dimension at variant level.
+DEC148,3,Chip Size,1206,1206 package code,code,SMD 2ST Series,T_DOC031; T_DOC032; T_DOC034,validated,Store in Dimension at variant level.
+DEC149,4,Construction Code,4ST,SMD four-terminal construction,,SMD high temperature Series,T_DOC061,validated,Extension of existing SMD reference grammar; backward compatible with 2ST.

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "runtime_entrypoints": [
+    "app_query_schema.py -> v2_pipeline.run_v2_turn",
+    "ask_query_schema.py -> v2_pipeline.run_v2_turn"
+  ],
+  "cases": [
+    {
+      "id": "flow_module",
+      "query": "我要一个 flow module",
+      "initial_category": null,
+      "resolved_category": "flow_sensor",
+      "resolved_subcategory": "Flow Sensor Modules",
+      "clarification_status": "not_triggered",
+      "normalized_operations": [],
+      "filtered_product_ids": ["CF_V001", "CF_V002", "CF_V004", "CF_V005", "CF_V018", "CF_V024", "CF_V025", "CF_V026", "CF_V027"],
+      "retrieval_scope": "category_wide_unless_single_model",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    },
+    {
+      "id": "flow_component",
+      "query": "我要一个流量 component",
+      "initial_category": null,
+      "resolved_category": "flow_sensor",
+      "resolved_subcategory": null,
+      "semantic_status": "unmapped",
+      "candidate_subcategories": ["Flow Sensor Modules", "Flow Evaluation Kits", "Flow Sensor Components"],
+      "clarification_status": "triggered_before_planner",
+      "normalized_operations": [],
+      "filtered_product_ids": [],
+      "retrieval_scope": "not_executed_clarification",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    },
+    {
+      "id": "flow_kit",
+      "query": "我要一个 kit",
+      "initial_category": "flow_sensor",
+      "resolved_category": "flow_sensor",
+      "resolved_subcategory": null,
+      "semantic_status": "unmapped",
+      "candidate_subcategories": ["Flow Sensor Modules", "Flow Evaluation Kits", "Flow Sensor Components"],
+      "clarification_status": "triggered_before_planner",
+      "normalized_operations": [],
+      "filtered_product_ids": [],
+      "retrieval_scope": "not_executed_clarification",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    },
+    {
+      "id": "flow_ambiguous_form",
+      "query": "我要一个直接能用的流量传感器",
+      "initial_category": null,
+      "resolved_category": "flow_sensor",
+      "resolved_subcategory": null,
+      "semantic_status": "unmapped",
+      "candidate_subcategories": ["Flow Sensor Modules", "Flow Evaluation Kits", "Flow Sensor Components"],
+      "clarification_status": "triggered_before_planner",
+      "state_changed": false,
+      "downstream_called": false,
+      "expectation_type": "must_preserve"
+    },
+    {
+      "id": "flow_module_with_range",
+      "query": "我要一个流量模块，量程大约 5 ml/min",
+      "initial_category": null,
+      "resolved_category": "flow_sensor",
+      "resolved_subcategory": "Flow Sensor Modules",
+      "clarification_status": "not_triggered",
+      "planner_input": "remaining_query_plus_semantic_context",
+      "normalized_operations": [{"field": "flow_range", "operator": "contains", "value": 5, "unit": "ml/min", "action": "replace", "source_text": "5 ml/min"}],
+      "semantic_pollution": false,
+      "filtered_product_ids": [],
+      "retrieval_scope": "not_executed_in_offline_baseline",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    },
+    {
+      "id": "temperature_rtd",
+      "query": "我要一个 RTD",
+      "initial_category": null,
+      "resolved_category": "temperature_sensor",
+      "resolved_subcategory": "RTD: Temperature sensor components",
+      "clarification_status": "not_triggered",
+      "normalized_operations": [],
+      "filtered_product_ids_summary": {"count": 902, "first": ["T_V001", "T_V002", "T_V003"], "last": ["T_V925", "T_V926", "T_V927"], "sha256": "3111706c02da9281185e934e53448d8751eb8a0d4aa1902a0331d715e01ed382"},
+      "retrieval_scope": "category_wide_unless_single_model",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    },
+    {
+      "id": "temperature_tsic",
+      "query": "我要一个 TSic",
+      "initial_category": null,
+      "resolved_category": "temperature_sensor",
+      "resolved_subcategory": "Calibrated Digital Temperature Sensors Components",
+      "clarification_status": "not_triggered",
+      "normalized_operations": [],
+      "filtered_product_ids_summary": {"count": 16, "first": ["T_V313", "T_V314", "T_V315"], "last": ["T_V326", "T_V327", "T_V928"], "sha256": "7110ec0ec750f2254ef1434452d49b57d0204ea6ef372b3fe426961b21832244"},
+      "retrieval_scope": "category_wide_unless_single_model",
+      "expectation_type": "must_preserve",
+      "final_answer_status": "downstream_stubbed"
+    }
+  ],
+  "known_issues": [
+    {
+      "id": "category_wide_retrieval",
+      "behavior": "retrieve_balanced_context is bounded by category and optionally one model, not the complete filtered candidate identity set",
+      "expectation_type": "known_issue",
+      "must_preserve": false,
+      "planned_fix_phase": 8
+    }
+  ]
+}

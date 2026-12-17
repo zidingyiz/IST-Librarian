@@ -1,0 +1,176 @@
+﻿pin_id,entity_id,entity_type,pin_number,function,description,source_document
+P001,M001,model,1,I2,applied current,DOC003
+P002,M001,model,2,V2,measured voltage,DOC003
+P003,M001,model,3,T2,temperature sensor,DOC003
+P004,M001,model,4,T1,temperature sensor,DOC003
+P005,M001,model,5,V1,measured voltage,DOC003
+P006,M001,model,6,I1,applied current,DOC003
+P007,M002,model,1,I1,applied current,DOC002
+P008,M002,model,2,V1,measured voltage,DOC002
+P009,M002,model,3,V2,measured voltage,DOC002
+P010,M002,model,4,I2,applied current,DOC002
+P011,M003,model,1,I2,applied current,DOC007
+P012,M003,model,2,V2,measured voltage,DOC007
+P013,M003,model,3,T2,temperature sensor,DOC007
+P014,M003,model,4,T1,temperature sensor,DOC007
+P015,M003,model,5,V1,measured voltage,DOC007
+P016,M003,model,6,I1,applied current,DOC007
+P017,M004,model,1,I2,applied current,DOC008
+P018,M004,model,2,V2,measured voltage,DOC008
+P019,M004,model,3,T2,temperature sensor,DOC008
+P020,M004,model,4,T1,temperature sensor,DOC008
+P021,M004,model,5,V1,measured voltage,DOC008
+P022,M004,model,6,I1,applied current,DOC008
+P023,M005,model,1,I+,current electrode,DOC009
+P024,M005,model,2,V-,voltage electrode,DOC009
+P025,M005,model,3,T,temperature sensor,DOC009
+P026,M005,model,4,T,temperature sensor,DOC009
+P027,M005,model,5,V+,voltage electrode,DOC009
+P028,M005,model,6,I-,current electrode,DOC009
+P029,M006,model,1,T1,temperature sensor,DOC010
+P030,M006,model,2,T2,temperature sensor,DOC010
+P031,M006,model,3,C1,conductivity sensor,DOC010
+P032,M006,model,4,C2,conductivity sensor,DOC010
+T_P001,T_M013,model,SOP-8 Pin 1,Vdd,"Supply voltage, 3 V to 5.5 V",T_DOC010
+T_P002,T_M013,model,SOP-8 Pin 2,Signal,Temperature output signal,T_DOC010
+T_P003,T_M013,model,SOP-8 Pin 4,GND,Ground,T_DOC010
+T_P004,T_M013,model,"SOP-8 Pins 3, 5, 6, 7, 8",NC,Not connected,T_DOC010
+T_P005,T_M013,model,TO92 Pin 1,GND,Ground,T_DOC010
+T_P006,T_M013,model,TO92 Pin 2,Signal,Temperature output signal,T_DOC010
+T_P007,T_M013,model,TO92 Pin 3,Vdd,"Supply voltage, 3 V to 5.5 V",T_DOC010
+T_P008,T_M014,model,TO92 Pin 1,GND,Ground,T_DOC012
+T_P009,T_M014,model,TO92 Pin 2,Signal,Temperature output signal,T_DOC012
+T_P010,T_M014,model,TO92 Pin 3,Vdd,"Supply voltage, 3 V to 5.5 V",T_DOC012
+B_P001,B_M001,model,1,Reference,Reference electrode contact; applies to FPC and JST numbering,B_DOC001
+B_P002,B_M001,model,2,Counter,Counter electrode contact; applies to FPC and JST numbering,B_DOC001
+B_P003,B_M001,model,3,Blank,Blank electrode for background compensation; applies to FPC and JST numbering,B_DOC001
+B_P004,B_M001,model,4,Glucose or Lactate,Analyte working electrode contact; function follows ordered variant,B_DOC001
+B_P005,B_M002,model,Sensor chip 8,Blank 1,B.LV5 sensor chip contact,B_DOC002
+B_P006,B_M002,model,Ruggedized 26,Blank 1,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P007,B_M002,model,Sensor chip 7,Glucose 1,B.LV5 sensor chip contact,B_DOC002
+B_P008,B_M002,model,Ruggedized 22,Glucose 1,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P009,B_M002,model,Sensor chip 6,Lactate 1,B.LV5 sensor chip contact,B_DOC002
+B_P010,B_M002,model,Ruggedized 28,Lactate 1,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P011,B_M002,model,Sensor chip 5,Blank 2,B.LV5 sensor chip contact,B_DOC002
+B_P012,B_M002,model,Ruggedized 20,Blank 2,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P013,B_M002,model,Sensor chip 4,Glucose 2,B.LV5 sensor chip contact,B_DOC002
+B_P014,B_M002,model,Ruggedized 16,Glucose 2,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P015,B_M002,model,Sensor chip 3,Lactate 2,B.LV5 sensor chip contact,B_DOC002
+B_P016,B_M002,model,Ruggedized 14,Lactate 2,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P017,B_M002,model,Sensor chip 2,Reference,B.LV5 sensor chip contact,B_DOC002
+B_P018,B_M002,model,Ruggedized 11,Reference,B.LV5 ruggedized edge-card contact,B_DOC002
+B_P019,B_M002,model,Sensor chip 1,Counter,B.LV5 sensor chip contact,B_DOC002
+B_P020,B_M002,model,Ruggedized 7,Counter,B.LV5 ruggedized edge-card contact,B_DOC002
+T_P011,T_M039,model,TO92 Pin 1,GND,Ground,T_DOC064
+T_P012,T_M039,model,TO92 Pin 2,Signal,Digital ZACWire output,T_DOC064
+T_P013,T_M039,model,TO92 Pin 3,Vdd,Supply voltage; datasheet operating range 4.5 V to 5.5 V,T_DOC064
+PH001,VH013,variant,1,SDA,,DOCH017
+PH002,VH013,variant,2,GND,,DOCH017
+PH003,VH013,variant,3,VDD,,DOCH017
+PH004,VH013,variant,4,SCL,,DOCH017
+PH005,VH014,variant,1,SDA,,DOCH017
+PH006,VH014,variant,2,GND,,DOCH017
+PH007,VH014,variant,3,VDD,,DOCH017
+PH008,VH014,variant,4,SCL,,DOCH017
+PH009,VH015,variant,1,SCL,,DOCH017
+PH010,VH015,variant,2,VCC,,DOCH017
+PH011,VH015,variant,3,GND,,DOCH017
+PH012,VH015,variant,4,SDA,,DOCH017
+PH013,VH016,variant,1,SDA,,DOCH016
+PH014,VH016,variant,2,GND,,DOCH016
+PH015,VH016,variant,3,VDD,,DOCH016
+PH016,VH016,variant,4,SCL,,DOCH016
+PH017,VH017,variant,1,SCL,,DOCH016
+PH018,VH017,variant,2,VCC,,DOCH016
+PH019,VH017,variant,3,GND,,DOCH016
+PH020,VH017,variant,4,SDA,,DOCH016
+PH021,MH007,model,1,SDA,,DOCH021
+PH022,MH007,model,2,GND,,DOCH021
+PH023,MH007,model,3,VDD,,DOCH021
+PH024,MH007,model,4,SCL,,DOCH021
+PH025,MH008,model,1,SDA,,DOCH026
+PH026,MH008,model,2,Ground,,DOCH026
+PH027,MH008,model,3,VDD,,DOCH026
+PH028,MH008,model,4,SCL,,DOCH026
+PH029,MH008,model,5,Heater,,DOCH026
+PH030,MH009,model,1,SDA,Black insulation,DOCH028
+PH031,MH009,model,2,SCL,Orange insulation,DOCH028
+PH032,MH009,model,3,GND,Brown insulation,DOCH028
+PH033,MH009,model,4,VCC,Red insulation,DOCH028
+PH034,MH011,model,1,SCL,White insulation,DOCH039
+PH035,MH011,model,2,SDA,Green insulation,DOCH039
+PH036,MH011,model,3,GND,Black insulation,DOCH039
+PH037,MH011,model,4,VDD,Red insulation,DOCH039
+PH038,VH031,variant,1,SDA,,DOCH016
+PH039,VH031,variant,2,GND,,DOCH016
+PH040,VH031,variant,3,VDD,,DOCH016
+PH041,VH031,variant,4,SCL,,DOCH016
+PH042,VH018,variant,1,SCL,,DOCH030
+PH043,VH018,variant,2,VCC,,DOCH030
+PH044,VH018,variant,3,GND,,DOCH030
+PH045,VH018,variant,4,SDA,,DOCH030
+FSYNC_P0001,MF001,model,1,GND,,DOCF003
+FSYNC_P0002,MF001,model,2,Temperature sensor 1,,DOCF003
+FSYNC_P0003,MF001,model,3,Heater,,DOCF003
+FSYNC_P0004,MF001,model,4,Heater,,DOCF003
+FSYNC_P0005,MF001,model,5,Temperature sensor 2,,DOCF003
+FSYNC_P0006,MF001,model,6,Temperature sensor for compensation,,DOCF003
+FSYNC_P0007,MF002,model,1,Heater,,DOCF015
+FSYNC_P0008,MF002,model,2,Temperature sensor,,DOCF015
+FSYNC_P0009,MF002,model,3,GND,,DOCF015
+FSYNC_P0010,MF003,model,1,Heater,,DOCF004
+FSYNC_P0011,MF003,model,2,Temperature sensor,,DOCF004
+FSYNC_P0012,MF003,model,3,GND,,DOCF004
+FSYNC_P0013,MF005,model,1,Ramb,Chip/PCB pin assignment,DOCF005
+FSYNC_P0014,MF005,model,2,RD,Chip/PCB pin assignment,DOCF005
+FSYNC_P0015,MF005,model,3,RA/RD,Chip/PCB pin assignment,DOCF005
+FSYNC_P0016,MF005,model,4,RA,Chip/PCB pin assignment,DOCF005
+FSYNC_P0017,MF005,model,5,RB,Chip/PCB pin assignment,DOCF005
+FSYNC_P0018,MF005,model,6,RC/RB,Chip/PCB pin assignment,DOCF005
+FSYNC_P0019,MF005,model,7,RC,Chip/PCB pin assignment,DOCF005
+FSYNC_P0020,MF005,model,8,Ramb,Chip/PCB pin assignment,DOCF005
+FSYNC_P0021,MF006,model,1,GND,,DOCF007
+FSYNC_P0022,MF006,model,2,SCL,,DOCF007
+FSYNC_P0023,MF006,model,3,VCC,,DOCF007
+FSYNC_P0024,MF006,model,4,SDA,,DOCF007
+FSYNC_P0025,VF011,variant,1,GND,,DOCF006
+FSYNC_P0026,VF011,variant,2,Not connected,,DOCF006
+FSYNC_P0027,VF011,variant,3,Vin,,DOCF006
+FSYNC_P0028,VF011,variant,4,Out,,DOCF006
+FSYNC_P0029,VF010,variant,1,GND,,DOCF007
+FSYNC_P0030,VF010,variant,2,SCL,,DOCF007
+FSYNC_P0031,VF010,variant,3,VCC,,DOCF007
+FSYNC_P0032,VF010,variant,4,SDA,,DOCF007
+FSYNC_P0033,MF008,model,1,SCL,,DOCF009
+FSYNC_P0034,MF008,model,2,SDA,,DOCF009
+FSYNC_P0035,MF008,model,3,VCC,,DOCF009
+FSYNC_P0036,MF008,model,4,GND,,DOCF009
+FSYNC_P0037,MF008,model,5,Addr0,,DOCF009
+FSYNC_P0038,MF008,model,6,Addr1,,DOCF009
+FSYNC_P0039,MF008,model,7,Analog output,,DOCF009
+FSYNC_P0040,MF008,model,8,GND,,DOCF009
+FSYNC_P0041,MF009,model,1,U analog,,DOCF010
+FSYNC_P0042,MF009,model,2,SW Out,,DOCF010
+FSYNC_P0043,MF009,model,3,Vin,,DOCF010
+FSYNC_P0044,MF009,model,4,GND,,DOCF010
+FSYNC_P0045,MF012,model,CON1-VCC,VCC,Positive power supply,DOCF037
+FSYNC_P0046,MF012,model,CON1-GND,GND,Power/measurement ground,DOCF037
+FSYNC_P0047,MF012,model,CON1-OUT,OUT,Bridge output with zero-flow offset,DOCF037
+FSYNC_P0048,MF012,model,CON1-OUTZ,OUTZ,Output with zero-flow offset removed,DOCF037
+FSYNC_P0049,MF012,model,CON2-H,Heater,Sensor heater terminal,DOCF037
+FSYNC_P0050,MF012,model,CON2-S,Temperature sensor,Temperature sensor terminal,DOCF037
+FSYNC_P0051,MF012,model,CON2-COM,Common,FS5/FS7 common wire; not used for two-element OOL wiring,DOCF037
+FSYNC_P0052,MF014,model,CON1-VCC,VCC,Positive power supply,DOCF037
+FSYNC_P0053,MF014,model,CON1-GND,GND,Power/measurement ground,DOCF037
+FSYNC_P0054,MF014,model,CON1-OUT,OUT,Bridge output with zero-flow offset,DOCF037
+FSYNC_P0055,MF014,model,CON1-OUTZ,OUTZ,Output with zero-flow offset removed,DOCF037
+FSYNC_P0056,MF014,model,CON2-H,Heater,Sensor heater terminal,DOCF037
+FSYNC_P0057,MF014,model,CON2-S,Temperature sensor,Temperature sensor terminal,DOCF037
+FSYNC_P0058,MF014,model,CON2-COM,Common,FS5/FS7 common wire; not used for two-element OOL wiring,DOCF037
+FSYNC_P0059,MF019,model,CON1-VCC,VCC,Positive power supply,CF_D019
+FSYNC_P0060,MF019,model,CON1-GND,GND,Power and signal ground,CF_D019
+FSYNC_P0061,MF019,model,CON1-OUT,OUT,CTA bridge output,CF_D019
+FSYNC_P0062,MF019,model,CON1-OUTZ,OUTZ,Output with zero-flow offset subtraction,CF_D019
+FSYNC_P0063,MF019,model,CON2-H,Heater,FS5/FS7-style connection per Quick Guide,CF_D019
+FSYNC_P0064,MF019,model,CON2-MIDDLE,Common,FS5/FS7-style connection per Quick Guide,CF_D019
+FSYNC_P0065,MF019,model,CON2-S,Temperature sensor,FS5/FS7-style connection per Quick Guide,CF_D019

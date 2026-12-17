@@ -1,0 +1,14 @@
+﻿decoder_id,segment_order,segment_name,code_or_pattern,decoded_value,unit,applies_to,source_document,review_status,notes
+FOR_DEC001,1,Force Range,18N,18,N,KZ-011-0400,FOR_DOC001,validated,Rated characteristic 2.84 mV/V; substrate thickness 0.5 mm; sensitivity 158 µV/V/N; force limit 27 N
+FOR_DEC002,1,Force Range,50N,50,N,KZ-011-0400,FOR_DOC001,validated,Rated characteristic 3.05 mV/V; substrate thickness 0.8 mm; sensitivity 61 µV/V/N; force limit 75 N
+FOR_DEC003,1,Force Range,80N,80,N,KZ-011-0400,FOR_DOC001,validated,Rated characteristic 2.96 mV/V; substrate thickness 1.0 mm; sensitivity 37 µV/V/N; force limit 120 N
+FOR_DEC004,1,Force Range,200N,200,N,KZ-011-0400,FOR_DOC001,validated,Rated characteristic 3.00 mV/V; substrate thickness 1.6 mm; sensitivity 15 µV/V/N; force limit 300 N
+FOR_DEC005,1,Force Range,300N,300,N,KZ-011-0400,FOR_DOC001,validated,Rated characteristic 3.00 mV/V; substrate thickness 2.0 mm; sensitivity 10 µV/V/N; force limit 450 N
+FOR_DEC006,2,Application of Force,E0,None (hole only),,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC007,2,Application of Force,E1,Rivet on top side,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC008,2,Application of Force,E2,Rivet on bottom side,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC009,3,Electrical Contacting,K0,Tinned solder pads only,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC010,3,Electrical Contacting,K1,Stranded wires (20 cm) with PicoBlade connector,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC011,3,Electrical Contacting,K6,Flex ribbon “Spirit”,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC012,4,Housing,G0,None,,KZ-011-0400,FOR_DOC001,validated,
+FOR_DEC013,4,Housing,G1,Screw-on metal housing,,KZ-011-0400,FOR_DOC001,validated,G1 only valid for E2-K1

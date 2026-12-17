@@ -1,0 +1,835 @@
+﻿Relationship_id,Document_id,entity_id,entity_type,relationship_type,confidence,reason
+R001,DOC001,F001,Family,,,
+R002,DOC002,M002,model,,,
+R003,DOC003,M001,model,,,
+R004,DOC004,V004,variant,,,
+R005,DOC005,V001,variant,,,
+R006,DOC006,V005,variant,,,
+R007,DOC003,V001,variant,,,
+R008,DOC003,V002,variant,,,
+R009,DOC003,V003,variant,,,
+R010,DOC003,V004,variant,,,
+R011,DOC002,V005,variant,,,
+R012,DOC007,M003,model,,,
+R013,DOC007,V006,variant,,,
+R014,DOC007,V007,variant,,,
+R015,DOC007,V008,variant,,,
+R016,DOC008,M004,model,,,
+R017,DOC008,V009,variant,,,
+R018,DOC008,V010,variant,,,
+R019,DOC008,V011,variant,,,
+R020,DOC008,V012,variant,,,
+R021,DOC009,M005,model,,,
+R022,DOC009,V013,variant,,,
+R023,DOC010,M006,model,,,
+R024,DOC010,V014,variant,,,
+T_R001,T_DOC001,T_M001,model,,,
+T_R002,T_DOC002,T_M002,model,,,
+T_R003,T_DOC003,T_M003,model,,,
+T_R004,T_DOC004,T_M004,model,,,
+T_R005,T_DOC005,T_M005,model,,,
+T_R006,T_DOC006,T_M006,model,,,
+T_R007,T_DOC007,T_M007,model,,,
+T_R008,T_DOC008,T_M008,model,,,
+T_R009,T_DOC009,T_M009,model,,,
+T_R010,T_DOC009,T_M010,model,,,
+T_R011,T_DOC009,T_M011,model,,,
+T_R012,T_DOC009,T_M012,model,,,
+T_R013,T_DOC010,T_M013,model,,,
+T_R014,T_DOC011,T_V318,variant,,,
+T_R015,T_DOC011,T_V324,variant,,,
+T_R016,T_DOC012,T_M014,model,,,
+T_R017,T_DOC013,T_V325,variant,,,
+T_R018,T_DOC014,T_V327,variant,,,
+T_R019,T_DOC015,T_F001,Family,,,
+T_R020,T_DOC016,T_V328,variant,,,
+T_R021,T_DOC017,T_V329,variant,,,
+T_R022,T_DOC018,T_V330,variant,,,
+T_R023,T_DOC019,T_V331,variant,,,
+T_R024,T_DOC020,T_V332,variant,,,
+T_R025,T_DOC021,T_V333,variant,,,
+T_R026,T_DOC022,T_V334,variant,,,
+T_R027,T_DOC023,T_V335,variant,,,
+T_R028,T_DOC024,T_V336,variant,,,
+T_R029,T_DOC025,T_V337,variant,,,
+T_R030,T_DOC026,T_V338,variant,,,
+T_R031,T_DOC027,T_V339,variant,,,
+T_R032,T_DOC028,T_V340,variant,,,
+T_R033,T_DOC029,T_V341,variant,,,
+T_R034,T_DOC008,T_M022,model,,,
+T_R035,T_DOC030,T_V344,variant,,,
+T_R036,T_DOC031,T_V345,variant,,,
+T_R037,T_DOC032,T_V346,variant,,,
+T_R038,T_DOC033,T_V347,variant,,,
+T_R039,T_DOC034,T_V348,variant,,,
+T_R040,T_DOC035,T_V349,variant,,,
+T_R041,T_DOC036,T_V350,variant,,,
+T_R042,T_DOC037,T_V351,variant,,,
+T_R043,T_DOC038,T_V352,variant,,,
+T_R044,T_DOC039,T_V353,variant,,,
+T_R045,T_DOC040,T_V354,variant,,,
+T_R046,T_DOC041,T_V355,variant,,,
+T_R047,T_DOC042,T_V356,variant,,,
+T_R048,T_DOC043,T_V357,variant,,,
+T_R049,T_DOC044,T_V358,variant,,,
+T_R050,T_DOC045,T_M001,model,application_note,high,ATP_E is referenced by products under the confirmed 150 °C Series model
+T_R051,T_DOC045,T_M002,model,application_note,high,ATP_E is referenced by products under the confirmed 400 °C Series model
+T_R052,T_DOC045,T_M003,model,application_note,high,ATP_E is referenced by products under the confirmed 850 °C Series model
+T_R053,T_DOC045,T_M005,model,application_note,high,ATP_E is referenced by products under the confirmed PW Series model
+T_R054,T_DOC045,T_M006,model,application_note,high,ATP_E is referenced by the confirmed BondSens model
+T_R055,T_DOC045,T_M007,model,application_note,high,ATP_E is referenced by the confirmed RealProbeTemp model
+T_R056,T_DOC045,T_M008,model,application_note,high,ATP_E is referenced by products under the confirmed legacy SMD 0805 2ST model
+T_R057,T_DOC045,T_M009,model,application_note,high,ATP_E is shared by the confirmed FlipChip Series and applies to the approved FlipChip 0402 3FC model
+T_R058,T_DOC045,T_M010,model,application_note,high,ATP_E is shared by the confirmed FlipChip Series and applies to the approved FlipChip 0603 3FC model
+T_R059,T_DOC045,T_M011,model,application_note,high,ATP_E is shared by the confirmed FlipChip Series and applies to the approved FlipChip 0805 3FC model
+T_R060,T_DOC045,T_M012,model,application_note,high,ATP_E is shared by the confirmed FlipChip Series and applies to the approved FlipChip 0805 FC2 model
+T_R061,T_DOC045,T_M015,model,application_note,high,ATP_E is referenced by the product assigned to confirmed model T_M015
+T_R062,T_DOC045,T_M016,model,application_note,high,ATP_E is referenced by products assigned to confirmed model T_M016
+T_R063,T_DOC045,T_M017,model,application_note,high,ATP_E is referenced by products assigned to confirmed model T_M017
+T_R064,T_DOC045,T_M018,model,application_note,high,ATP_E is referenced by products assigned to confirmed model T_M018
+T_R065,T_DOC045,T_M019,model,application_note,high,ATP_E is referenced by the product assigned to confirmed model T_M019
+T_R066,T_DOC045,T_M020,model,application_note,high,ATP_E is referenced by products assigned to confirmed model T_M020
+T_R067,T_DOC045,T_M021,model,application_note,high,ATP_E is referenced by the product assigned to confirmed model T_M021
+T_R068,T_DOC045,T_M022,model,application_note,high,ATP_E is referenced by all five variants in the approved SMD 2ST model refinement
+T_R069,T_DOC046,T_M004,model,application_note,high,ATN_E is the Nickel-specific application note referenced by the confirmed Nickel 200 °C Series model
+T_R070,T_DOC047,T_M013,model,application_note,high,ATTSic_E2.3.0 is referenced by products under the confirmed TSic 20x/30x model
+T_R071,T_DOC047,T_M014,model,application_note,high,ATTSic_E2.3.0 is referenced by products under the confirmed TSic 50x model
+B_R001,B_DOC001,B_M001,model,datasheet,high,Official IV4 datasheet; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.IV4_E.pdf
+B_R002,B_DOC001,B_V001,variant,datasheet,high,Order information row appears in B.IV4_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.IV4_E.pdf
+B_R003,B_DOC001,B_V002,variant,datasheet,high,Order information row appears in B.IV4_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.IV4_E.pdf
+B_R004,B_DOC001,B_V003,variant,datasheet,high,Order information row appears in B.IV4_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.IV4_E.pdf
+B_R005,B_DOC002,B_M002,model,datasheet,high,Official LV5 datasheet; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.LV5_E.pdf
+B_R006,B_DOC002,B_V004,variant,datasheet,high,Order information row appears in B.LV5_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.LV5_E.pdf
+B_R007,B_DOC002,B_V005,variant,datasheet,high,Order information row appears in B.LV5_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.LV5_E.pdf
+B_R008,B_DOC002,B_V006,variant,datasheet,high,Order information row appears in B.LV5_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.LV5_E.pdf
+B_R009,B_DOC003,BE_M001,model,datasheet,high,Official SIX transmitter datasheet; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.Six_E.pdf
+B_R010,B_DOC003,BE_V001,variant,datasheet,high,Order information row appears in B.Six_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.Six_E.pdf
+B_R011,B_DOC003,BE_V002,variant,datasheet,high,Order information row appears in B.Six_E; source URL: https://www.ist-ag.com/sites/default/files/downloads/B.Six_E.pdf
+FOR_R001,FOR_DOC001,FOR_M001,model,primary datasheet,high,Official IST KZ-011-0400 model datasheet; SHA-256 fea153009838ace4c05216b6fd2faafe440a05aa14b55fd9f844253281198f27
+FOR_R002,FOR_DOC002,FOR_V001,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-18n-e0-k1-g0
+FOR_R003,FOR_DOC003,FOR_V002,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e0-k1-g0
+FOR_R004,FOR_DOC004,FOR_V003,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e1-k0-g0
+FOR_R005,FOR_DOC005,FOR_V004,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e1-k1-g0
+FOR_R006,FOR_DOC006,FOR_V005,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e1-k6-g0
+FOR_R007,FOR_DOC007,FOR_V006,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e2-k1-g0
+FOR_R008,FOR_DOC008,FOR_V007,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-200n-e2-k1-g1
+FOR_R009,FOR_DOC009,FOR_V008,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e0-k1-g0
+FOR_R010,FOR_DOC010,FOR_V009,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e1-k0-g0
+FOR_R011,FOR_DOC011,FOR_V010,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e1-k1-g0
+FOR_R012,FOR_DOC012,FOR_V011,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e1-k6-g0
+FOR_R013,FOR_DOC013,FOR_V012,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e2-k1-g0
+FOR_R014,FOR_DOC014,FOR_V013,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-300n-e2-k1-g1
+FOR_R015,FOR_DOC015,FOR_V014,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e0-k1-g0
+FOR_R016,FOR_DOC016,FOR_V015,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e1-k0-g0
+FOR_R017,FOR_DOC017,FOR_V016,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e1-k1-g0
+FOR_R018,FOR_DOC018,FOR_V017,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e1-k6-g0
+FOR_R019,FOR_DOC019,FOR_V018,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e2-k1-g0
+FOR_R020,FOR_DOC020,FOR_V019,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-50n-e2-k1-g1
+FOR_R021,FOR_DOC021,FOR_V020,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e0-k1-g0
+FOR_R022,FOR_DOC022,FOR_V021,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e1-k0-g0
+FOR_R023,FOR_DOC023,FOR_V022,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e1-k1-g0
+FOR_R024,FOR_DOC024,FOR_V023,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e1-k6-g0
+FOR_R025,FOR_DOC025,FOR_V024,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e2-k1-g0
+FOR_R026,FOR_DOC026,FOR_V025,variant,primary product page,high,https://www.ist-ag.com/en/products/centered-force-sensor-kz-011-0400-80n-e2-k1-g1
+FOR_R027,FOR_DOC027,FOR_V026,variant,primary product page,high,https://www.ist-ag.com/en/products/mini-signal-amplifier-sa-011-1500-v0-d1
+FOR_R028,FOR_DOC028,FOR_V027,variant,primary product page,high,https://www.ist-ag.com/en/products/mini-signal-amplifier-sa-011-1500-v0-d2
+FOR_R029,FOR_DOC029,FOR_V028,variant,primary product page,high,https://www.ist-ag.com/en/products/mini-signal-amplifier-sa-011-1500-v10-d1
+FOR_R030,FOR_DOC030,FOR_V029,variant,primary product page,high,https://www.ist-ag.com/en/products/mini-signal-amplifier-sa-011-1500-v10-d2
+T_R072,T_DOC048,T_M023,model,primary datasheet,high,Official Data Sheets > Temperature; Cryogenic_RTD_PC1K0.216.7W.K.007_157856.pdf
+T_R073,T_DOC048,T_V359,variant,listed in order information,high,"Explicit row in Cryogenic_RTD_PC1K0.216.7W.K.007_157856.pdf, extracted text line 4"
+T_R074,T_DOC049,T_M024,model,primary datasheet,high,Official Data Sheets > Temperature; DTN150_E.pdf
+T_R075,T_DOC049,T_V360,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 96"
+T_R076,T_DOC049,T_V361,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 97"
+T_R077,T_DOC049,T_V362,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 99"
+T_R078,T_DOC049,T_V363,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 101"
+T_R079,T_DOC049,T_V364,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 105"
+T_R080,T_DOC049,T_V365,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 110"
+T_R081,T_DOC049,T_V366,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 111"
+T_R082,T_DOC049,T_V367,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 113"
+T_R083,T_DOC049,T_V368,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 115"
+T_R084,T_DOC049,T_V369,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 119"
+T_R085,T_DOC049,T_V370,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 136"
+T_R086,T_DOC049,T_V371,variant,listed in order information,high,"Explicit row in DTN150_E.pdf, extracted text line 142"
+T_R087,T_DOC050,T_M025,model,primary datasheet,high,Official Data Sheets > Temperature; DTN300_E.pdf
+T_R088,T_DOC050,T_V372,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 90"
+T_R089,T_DOC050,T_V373,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 91"
+T_R090,T_DOC050,T_V374,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 94"
+T_R091,T_DOC050,T_V375,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 95"
+T_R092,T_DOC050,T_V376,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 98"
+T_R093,T_DOC050,T_V377,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 99"
+T_R094,T_DOC050,T_V378,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 100"
+T_R095,T_DOC050,T_V379,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 101"
+T_R096,T_DOC050,T_V380,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 102"
+T_R097,T_DOC050,T_V381,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 103"
+T_R098,T_DOC050,T_V382,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 107"
+T_R099,T_DOC050,T_V383,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 108"
+T_R100,T_DOC050,T_V384,variant,listed in order information,high,"Explicit row in DTN300_E.pdf, extracted text line 109"
+T_R101,T_DOC051,T_M026,model,primary datasheet,high,Official Data Sheets > Temperature; DTNSMD_E.pdf
+T_R102,T_DOC051,T_V385,variant,listed in order information,high,"Explicit row in DTNSMD_E.pdf, extracted text line 78"
+T_R103,T_DOC051,T_V386,variant,listed in order information,high,"Explicit row in DTNSMD_E.pdf, extracted text line 82"
+T_R104,T_DOC051,T_V387,variant,listed in order information,high,"Explicit row in DTNSMD_E.pdf, extracted text line 83"
+T_R105,T_DOC052,T_M027,model,primary datasheet,high,Official Data Sheets > Temperature; DTP1000_E.pdf
+T_R106,T_DOC052,T_V388,variant,listed in order information,high,"Explicit row in DTP1000_E.pdf, extracted text line DTP1000_E p.2 Order Information"
+T_R107,T_DOC053,T_M028,model,primary datasheet,high,Official Data Sheets > Temperature; DTP200_400_3-Wires_E.pdf
+T_R108,T_DOC053,T_V389,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 108"
+T_R109,T_DOC053,T_V390,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 109"
+T_R110,T_DOC053,T_V391,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 110"
+T_R111,T_DOC053,T_V392,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 111"
+T_R112,T_DOC053,T_V393,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 112"
+T_R113,T_DOC053,T_V394,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 113"
+T_R114,T_DOC053,T_V395,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 114"
+T_R115,T_DOC053,T_V396,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 115"
+T_R116,T_DOC053,T_V397,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 116"
+T_R117,T_DOC053,T_V398,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 188"
+T_R118,T_DOC053,T_V399,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 189"
+T_R119,T_DOC053,T_V400,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 190"
+T_R120,T_DOC053,T_V401,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 200"
+T_R121,T_DOC053,T_V402,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 201"
+T_R122,T_DOC053,T_V403,variant,listed in order information,high,"Explicit row in DTP200_400_3-Wires_E.pdf, extracted text line 202"
+T_R123,T_DOC054,T_M029,model,primary datasheet,high,Official Data Sheets > Temperature; DTP200_E.pdf
+T_R124,T_DOC054,T_V404,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 94"
+T_R125,T_DOC054,T_V405,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 95"
+T_R126,T_DOC054,T_V406,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 96"
+T_R127,T_DOC054,T_V407,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 97"
+T_R128,T_DOC054,T_V408,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 98"
+T_R129,T_DOC054,T_V409,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 99"
+T_R130,T_DOC054,T_V410,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 100"
+T_R131,T_DOC054,T_V411,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 101"
+T_R132,T_DOC054,T_V412,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 102"
+T_R133,T_DOC054,T_V413,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 103"
+T_R134,T_DOC054,T_V414,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 104"
+T_R135,T_DOC054,T_V415,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 105"
+T_R136,T_DOC054,T_V416,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 106"
+T_R137,T_DOC054,T_V417,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 107"
+T_R138,T_DOC054,T_V418,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 108"
+T_R139,T_DOC054,T_V419,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 109"
+T_R140,T_DOC054,T_V420,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 110"
+T_R141,T_DOC054,T_V421,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 111"
+T_R142,T_DOC054,T_V422,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 112"
+T_R143,T_DOC054,T_V423,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 113"
+T_R144,T_DOC054,T_V424,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 114"
+T_R145,T_DOC054,T_V425,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 115"
+T_R146,T_DOC054,T_V426,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 116"
+T_R147,T_DOC054,T_V427,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 117"
+T_R148,T_DOC054,T_V428,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 118"
+T_R149,T_DOC054,T_V429,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 119"
+T_R150,T_DOC054,T_V430,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 120"
+T_R151,T_DOC054,T_V431,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 139"
+T_R152,T_DOC054,T_V432,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 140"
+T_R153,T_DOC054,T_V433,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 141"
+T_R154,T_DOC054,T_V434,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 142"
+T_R155,T_DOC054,T_V435,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 143"
+T_R156,T_DOC054,T_V436,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 144"
+T_R157,T_DOC054,T_V437,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 145"
+T_R158,T_DOC054,T_V438,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 146"
+T_R159,T_DOC054,T_V439,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 147"
+T_R160,T_DOC054,T_V440,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 148"
+T_R161,T_DOC054,T_V441,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 149"
+T_R162,T_DOC054,T_V442,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 150"
+T_R163,T_DOC054,T_V443,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 151"
+T_R164,T_DOC054,T_V444,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 152"
+T_R165,T_DOC054,T_V445,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 153"
+T_R166,T_DOC054,T_V446,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 154"
+T_R167,T_DOC054,T_V447,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 155"
+T_R168,T_DOC054,T_V448,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 156"
+T_R169,T_DOC054,T_V449,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 157"
+T_R170,T_DOC054,T_V450,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 158"
+T_R171,T_DOC054,T_V451,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 159"
+T_R172,T_DOC054,T_V452,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 160"
+T_R173,T_DOC054,T_V453,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 161"
+T_R174,T_DOC054,T_V454,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 162"
+T_R175,T_DOC054,T_V455,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 163"
+T_R176,T_DOC054,T_V456,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 164"
+T_R177,T_DOC054,T_V457,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 165"
+T_R178,T_DOC054,T_V458,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 166"
+T_R179,T_DOC054,T_V459,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 167"
+T_R180,T_DOC054,T_V460,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 168"
+T_R181,T_DOC054,T_V461,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 188"
+T_R182,T_DOC054,T_V462,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 189"
+T_R183,T_DOC054,T_V463,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 190"
+T_R184,T_DOC054,T_V464,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 191"
+T_R185,T_DOC054,T_V465,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 192"
+T_R186,T_DOC054,T_V466,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 193"
+T_R187,T_DOC054,T_V467,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 194"
+T_R188,T_DOC054,T_V468,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 195"
+T_R189,T_DOC054,T_V469,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 196"
+T_R190,T_DOC054,T_V470,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 197"
+T_R191,T_DOC054,T_V471,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 198"
+T_R192,T_DOC054,T_V472,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 199"
+T_R193,T_DOC054,T_V473,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 200"
+T_R194,T_DOC054,T_V474,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 201"
+T_R195,T_DOC054,T_V475,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 202"
+T_R196,T_DOC054,T_V476,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 203"
+T_R197,T_DOC054,T_V477,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 204"
+T_R198,T_DOC054,T_V478,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 205"
+T_R199,T_DOC054,T_V479,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 206"
+T_R200,T_DOC054,T_V480,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 207"
+T_R201,T_DOC054,T_V481,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 208"
+T_R202,T_DOC054,T_V482,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 209"
+T_R203,T_DOC054,T_V483,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 210"
+T_R204,T_DOC054,T_V484,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 211"
+T_R205,T_DOC054,T_V485,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 212"
+T_R206,T_DOC054,T_V486,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 213"
+T_R207,T_DOC054,T_V487,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 214"
+T_R208,T_DOC054,T_V488,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 233"
+T_R209,T_DOC054,T_V489,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 234"
+T_R210,T_DOC054,T_V490,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 235"
+T_R211,T_DOC054,T_V491,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 236"
+T_R212,T_DOC054,T_V492,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 237"
+T_R213,T_DOC054,T_V493,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 238"
+T_R214,T_DOC054,T_V494,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 241"
+T_R215,T_DOC054,T_V495,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 242"
+T_R216,T_DOC054,T_V496,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 243"
+T_R217,T_DOC054,T_V497,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 244"
+T_R218,T_DOC054,T_V498,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 245"
+T_R219,T_DOC054,T_V499,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 246"
+T_R220,T_DOC054,T_V500,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 247"
+T_R221,T_DOC054,T_V501,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 248"
+T_R222,T_DOC054,T_V502,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 249"
+T_R223,T_DOC054,T_V503,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 252"
+T_R224,T_DOC054,T_V504,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 253"
+T_R225,T_DOC054,T_V505,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 254"
+T_R226,T_DOC054,T_V506,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 255"
+T_R227,T_DOC054,T_V507,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 256"
+T_R228,T_DOC054,T_V508,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 257"
+T_R229,T_DOC054,T_V509,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 258"
+T_R230,T_DOC054,T_V510,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 259"
+T_R231,T_DOC054,T_V511,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 260"
+T_R232,T_DOC054,T_V512,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 280"
+T_R233,T_DOC054,T_V513,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 281"
+T_R234,T_DOC054,T_V514,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 282"
+T_R235,T_DOC054,T_V515,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 285"
+T_R236,T_DOC054,T_V516,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 286"
+T_R237,T_DOC054,T_V517,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 287"
+T_R238,T_DOC054,T_V518,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 288"
+T_R239,T_DOC054,T_V519,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 289"
+T_R240,T_DOC054,T_V520,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 290"
+T_R241,T_DOC054,T_V521,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 291"
+T_R242,T_DOC054,T_V522,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 292"
+T_R243,T_DOC054,T_V523,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 293"
+T_R244,T_DOC054,T_V524,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 294"
+T_R245,T_DOC054,T_V525,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 295"
+T_R246,T_DOC054,T_V526,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 296"
+T_R247,T_DOC054,T_V527,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 297"
+T_R248,T_DOC054,T_V528,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 298"
+T_R249,T_DOC054,T_V529,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 299"
+T_R250,T_DOC054,T_V530,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 300"
+T_R251,T_DOC054,T_V531,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 301"
+T_R252,T_DOC054,T_V532,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 302"
+T_R253,T_DOC054,T_V533,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 303"
+T_R254,T_DOC054,T_V534,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 304"
+T_R255,T_DOC054,T_V535,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 305"
+T_R256,T_DOC054,T_V536,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 324"
+T_R257,T_DOC054,T_V537,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 325"
+T_R258,T_DOC054,T_V538,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 326"
+T_R259,T_DOC054,T_V539,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 327"
+T_R260,T_DOC054,T_V540,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 328"
+T_R261,T_DOC054,T_V541,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 329"
+T_R262,T_DOC054,T_V542,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 330"
+T_R263,T_DOC054,T_V543,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 331"
+T_R264,T_DOC054,T_V544,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 332"
+T_R265,T_DOC054,T_V545,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 335"
+T_R266,T_DOC054,T_V546,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 336"
+T_R267,T_DOC054,T_V547,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 337"
+T_R268,T_DOC054,T_V548,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 338"
+T_R269,T_DOC054,T_V549,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 339"
+T_R270,T_DOC054,T_V550,variant,listed in order information,high,"Explicit row in DTP200_E.pdf, extracted text line 340"
+T_R271,T_DOC055,T_M030,model,primary datasheet,high,Official Data Sheets > Temperature; DTP300_E.pdf
+T_R272,T_DOC055,T_V551,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 102"
+T_R273,T_DOC055,T_V552,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 103"
+T_R274,T_DOC055,T_V553,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 104"
+T_R275,T_DOC055,T_V554,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 105"
+T_R276,T_DOC055,T_V555,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 106"
+T_R277,T_DOC055,T_V556,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 107"
+T_R278,T_DOC055,T_V557,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 108"
+T_R279,T_DOC055,T_V558,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 109"
+T_R280,T_DOC055,T_V559,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 110"
+T_R281,T_DOC055,T_V560,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 111"
+T_R282,T_DOC055,T_V561,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 112"
+T_R283,T_DOC055,T_V562,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 113"
+T_R284,T_DOC055,T_V563,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 114"
+T_R285,T_DOC055,T_V564,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 115"
+T_R286,T_DOC055,T_V565,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 116"
+T_R287,T_DOC055,T_V566,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 117"
+T_R288,T_DOC055,T_V567,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 118"
+T_R289,T_DOC055,T_V568,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 119"
+T_R290,T_DOC055,T_V569,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 120"
+T_R291,T_DOC055,T_V570,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 121"
+T_R292,T_DOC055,T_V571,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 122"
+T_R293,T_DOC055,T_V572,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 123"
+T_R294,T_DOC055,T_V573,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 124"
+T_R295,T_DOC055,T_V574,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 125"
+T_R296,T_DOC055,T_V575,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 126"
+T_R297,T_DOC055,T_V576,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 127"
+T_R298,T_DOC055,T_V577,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 128"
+T_R299,T_DOC055,T_V578,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 149"
+T_R300,T_DOC055,T_V579,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 150"
+T_R301,T_DOC055,T_V580,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 151"
+T_R302,T_DOC055,T_V581,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 152"
+T_R303,T_DOC055,T_V582,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 153"
+T_R304,T_DOC055,T_V583,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 154"
+T_R305,T_DOC055,T_V584,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 155"
+T_R306,T_DOC055,T_V585,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 156"
+T_R307,T_DOC055,T_V586,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 157"
+T_R308,T_DOC055,T_V587,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 158"
+T_R309,T_DOC055,T_V588,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 159"
+T_R310,T_DOC055,T_V589,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 160"
+T_R311,T_DOC055,T_V590,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 161"
+T_R312,T_DOC055,T_V591,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 162"
+T_R313,T_DOC055,T_V592,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 163"
+T_R314,T_DOC055,T_V593,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 164"
+T_R315,T_DOC055,T_V594,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 165"
+T_R316,T_DOC055,T_V595,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 166"
+T_R317,T_DOC055,T_V596,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 167"
+T_R318,T_DOC055,T_V597,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 168"
+T_R319,T_DOC055,T_V598,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 169"
+T_R320,T_DOC055,T_V599,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 170"
+T_R321,T_DOC055,T_V600,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 171"
+T_R322,T_DOC055,T_V601,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 172"
+T_R323,T_DOC055,T_V602,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 173"
+T_R324,T_DOC055,T_V603,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 194"
+T_R325,T_DOC055,T_V604,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 195"
+T_R326,T_DOC055,T_V605,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 196"
+T_R327,T_DOC055,T_V606,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 199"
+T_R328,T_DOC055,T_V607,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 200"
+T_R329,T_DOC055,T_V608,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 203"
+T_R330,T_DOC055,T_V609,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 206"
+T_R331,T_DOC055,T_V610,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 207"
+T_R332,T_DOC055,T_V611,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 208"
+T_R333,T_DOC055,T_V612,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 209"
+T_R334,T_DOC055,T_V613,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 211"
+T_R335,T_DOC055,T_V614,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 212"
+T_R336,T_DOC055,T_V615,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 213"
+T_R337,T_DOC055,T_V616,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 214"
+T_R338,T_DOC055,T_V617,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 217"
+T_R339,T_DOC055,T_V618,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 218"
+T_R340,T_DOC055,T_V619,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 219"
+T_R341,T_DOC055,T_V620,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 220"
+T_R342,T_DOC055,T_V621,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 221"
+T_R343,T_DOC055,T_V622,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 241"
+T_R344,T_DOC055,T_V623,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 242"
+T_R345,T_DOC055,T_V624,variant,listed in order information,high,"Explicit row in DTP300_E.pdf, extracted text line 243"
+T_R346,T_DOC056,T_M031,model,primary datasheet,high,Official Data Sheets > Temperature; DTP600_E.pdf
+T_R347,T_DOC056,T_V625,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 97"
+T_R348,T_DOC056,T_V626,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 98"
+T_R349,T_DOC056,T_V627,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 99"
+T_R350,T_DOC056,T_V628,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 100"
+T_R351,T_DOC056,T_V629,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 101"
+T_R352,T_DOC056,T_V630,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 102"
+T_R353,T_DOC056,T_V631,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 103"
+T_R354,T_DOC056,T_V632,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 104"
+T_R355,T_DOC056,T_V633,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 105"
+T_R356,T_DOC056,T_V634,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 106"
+T_R357,T_DOC056,T_V635,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 107"
+T_R358,T_DOC056,T_V636,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 108"
+T_R359,T_DOC056,T_V637,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 109"
+T_R360,T_DOC056,T_V638,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 110"
+T_R361,T_DOC056,T_V639,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 111"
+T_R362,T_DOC056,T_V640,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 112"
+T_R363,T_DOC056,T_V641,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 113"
+T_R364,T_DOC056,T_V642,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 114"
+T_R365,T_DOC056,T_V643,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 115"
+T_R366,T_DOC056,T_V644,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 116"
+T_R367,T_DOC056,T_V645,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 117"
+T_R368,T_DOC056,T_V646,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 118"
+T_R369,T_DOC056,T_V647,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 119"
+T_R370,T_DOC056,T_V648,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 120"
+T_R371,T_DOC056,T_V649,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 121"
+T_R372,T_DOC056,T_V650,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 122"
+T_R373,T_DOC056,T_V651,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 123"
+T_R374,T_DOC056,T_V652,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 124"
+T_R375,T_DOC056,T_V653,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 144"
+T_R376,T_DOC056,T_V654,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 145"
+T_R377,T_DOC056,T_V655,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 146"
+T_R378,T_DOC056,T_V656,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 147"
+T_R379,T_DOC056,T_V657,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 148"
+T_R380,T_DOC056,T_V658,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 149"
+T_R381,T_DOC056,T_V659,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 150"
+T_R382,T_DOC056,T_V660,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 151"
+T_R383,T_DOC056,T_V661,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 152"
+T_R384,T_DOC056,T_V662,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 153"
+T_R385,T_DOC056,T_V663,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 154"
+T_R386,T_DOC056,T_V664,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 155"
+T_R387,T_DOC056,T_V665,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 156"
+T_R388,T_DOC056,T_V666,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 157"
+T_R389,T_DOC056,T_V667,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 158"
+T_R390,T_DOC056,T_V668,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 159"
+T_R391,T_DOC056,T_V669,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 160"
+T_R392,T_DOC056,T_V670,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 161"
+T_R393,T_DOC056,T_V671,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 162"
+T_R394,T_DOC056,T_V672,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 163"
+T_R395,T_DOC056,T_V673,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 164"
+T_R396,T_DOC056,T_V674,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 165"
+T_R397,T_DOC056,T_V675,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 166"
+T_R398,T_DOC056,T_V676,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 167"
+T_R399,T_DOC056,T_V677,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 168"
+T_R400,T_DOC056,T_V678,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 169"
+T_R401,T_DOC056,T_V679,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 170"
+T_R402,T_DOC056,T_V680,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 171"
+T_R403,T_DOC056,T_V681,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 172"
+T_R404,T_DOC056,T_V682,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 173"
+T_R405,T_DOC056,T_V683,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 193"
+T_R406,T_DOC056,T_V684,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 194"
+T_R407,T_DOC056,T_V685,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 195"
+T_R408,T_DOC056,T_V686,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 196"
+T_R409,T_DOC056,T_V687,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 197"
+T_R410,T_DOC056,T_V688,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 198"
+T_R411,T_DOC056,T_V689,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 199"
+T_R412,T_DOC056,T_V690,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 200"
+T_R413,T_DOC056,T_V691,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 201"
+T_R414,T_DOC056,T_V692,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 202"
+T_R415,T_DOC056,T_V693,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 203"
+T_R416,T_DOC056,T_V694,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 204"
+T_R417,T_DOC056,T_V695,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 205"
+T_R418,T_DOC056,T_V696,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 206"
+T_R419,T_DOC056,T_V697,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 207"
+T_R420,T_DOC056,T_V698,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 208"
+T_R421,T_DOC056,T_V699,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 209"
+T_R422,T_DOC056,T_V700,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 210"
+T_R423,T_DOC056,T_V701,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 211"
+T_R424,T_DOC056,T_V702,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 212"
+T_R425,T_DOC056,T_V703,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 213"
+T_R426,T_DOC056,T_V704,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 214"
+T_R427,T_DOC056,T_V705,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 215"
+T_R428,T_DOC056,T_V706,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 216"
+T_R429,T_DOC056,T_V707,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 217"
+T_R430,T_DOC056,T_V708,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 218"
+T_R431,T_DOC056,T_V709,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 219"
+T_R432,T_DOC056,T_V710,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 220"
+T_R433,T_DOC056,T_V711,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 221"
+T_R434,T_DOC056,T_V712,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 222"
+T_R435,T_DOC056,T_V713,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 242"
+T_R436,T_DOC056,T_V714,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 243"
+T_R437,T_DOC056,T_V715,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 244"
+T_R438,T_DOC056,T_V716,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 245"
+T_R439,T_DOC056,T_V717,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 246"
+T_R440,T_DOC056,T_V718,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 247"
+T_R441,T_DOC056,T_V719,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 248"
+T_R442,T_DOC056,T_V720,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 249"
+T_R443,T_DOC056,T_V721,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 250"
+T_R444,T_DOC056,T_V722,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 251"
+T_R445,T_DOC056,T_V723,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 252"
+T_R446,T_DOC056,T_V724,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 253"
+T_R447,T_DOC056,T_V725,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 254"
+T_R448,T_DOC056,T_V726,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 255"
+T_R449,T_DOC056,T_V727,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 256"
+T_R450,T_DOC056,T_V728,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 257"
+T_R451,T_DOC056,T_V729,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 258"
+T_R452,T_DOC056,T_V730,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 259"
+T_R453,T_DOC056,T_V731,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 260"
+T_R454,T_DOC056,T_V732,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 261"
+T_R455,T_DOC056,T_V733,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 262"
+T_R456,T_DOC056,T_V734,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 263"
+T_R457,T_DOC056,T_V735,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 264"
+T_R458,T_DOC056,T_V736,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 265"
+T_R459,T_DOC056,T_V737,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 266"
+T_R460,T_DOC056,T_V738,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 267"
+T_R461,T_DOC056,T_V739,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 268"
+T_R462,T_DOC056,T_V740,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 289"
+T_R463,T_DOC056,T_V741,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 290"
+T_R464,T_DOC056,T_V742,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 293"
+T_R465,T_DOC056,T_V743,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 296"
+T_R466,T_DOC056,T_V744,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 297"
+T_R467,T_DOC056,T_V745,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 298"
+T_R468,T_DOC056,T_V746,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 299"
+T_R469,T_DOC056,T_V747,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 300"
+T_R470,T_DOC056,T_V748,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 301"
+T_R471,T_DOC056,T_V749,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 302"
+T_R472,T_DOC056,T_V750,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 303"
+T_R473,T_DOC056,T_V751,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 304"
+T_R474,T_DOC056,T_V752,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 305"
+T_R475,T_DOC056,T_V753,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 306"
+T_R476,T_DOC056,T_V754,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 307"
+T_R477,T_DOC056,T_V755,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 308"
+T_R478,T_DOC056,T_V756,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 309"
+T_R479,T_DOC056,T_V757,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 310"
+T_R480,T_DOC056,T_V758,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 311"
+T_R481,T_DOC056,T_V759,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 312"
+T_R482,T_DOC056,T_V760,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 313"
+T_R483,T_DOC056,T_V761,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 314"
+T_R484,T_DOC056,T_V762,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 315"
+T_R485,T_DOC056,T_V763,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 316"
+T_R486,T_DOC056,T_V764,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 337"
+T_R487,T_DOC056,T_V765,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 338"
+T_R488,T_DOC056,T_V766,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 339"
+T_R489,T_DOC056,T_V767,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 340"
+T_R490,T_DOC056,T_V768,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 341"
+T_R491,T_DOC056,T_V769,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 342"
+T_R492,T_DOC056,T_V770,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 345"
+T_R493,T_DOC056,T_V771,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 346"
+T_R494,T_DOC056,T_V772,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 347"
+T_R495,T_DOC056,T_V773,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 351"
+T_R496,T_DOC056,T_V774,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 352"
+T_R497,T_DOC056,T_V775,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 353"
+T_R498,T_DOC056,T_V776,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 354"
+T_R499,T_DOC056,T_V777,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 355"
+T_R500,T_DOC056,T_V778,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 356"
+T_R501,T_DOC056,T_V779,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 357"
+T_R502,T_DOC056,T_V780,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 358"
+T_R503,T_DOC056,T_V781,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 359"
+T_R504,T_DOC056,T_V782,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 360"
+T_R505,T_DOC056,T_V783,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 362"
+T_R506,T_DOC056,T_V784,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 383"
+T_R507,T_DOC056,T_V785,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 384"
+T_R508,T_DOC056,T_V786,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 385"
+T_R509,T_DOC056,T_V787,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 386"
+T_R510,T_DOC056,T_V788,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 387"
+T_R511,T_DOC056,T_V789,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 388"
+T_R512,T_DOC056,T_V790,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 389"
+T_R513,T_DOC056,T_V791,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 390"
+T_R514,T_DOC056,T_V792,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 391"
+T_R515,T_DOC056,T_V793,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 395"
+T_R516,T_DOC056,T_V794,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 396"
+T_R517,T_DOC056,T_V795,variant,listed in order information,high,"Explicit row in DTP600_E.pdf, extracted text line 397"
+T_R518,T_DOC057,T_M032,model,primary datasheet,high,Official Data Sheets > Temperature; DTP750_E.pdf
+T_R519,T_DOC057,T_V796,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 86"
+T_R520,T_DOC057,T_V797,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 87"
+T_R521,T_DOC057,T_V798,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 88"
+T_R522,T_DOC057,T_V799,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 89"
+T_R523,T_DOC057,T_V800,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 90"
+T_R524,T_DOC057,T_V801,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 91"
+T_R525,T_DOC057,T_V802,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 92"
+T_R526,T_DOC057,T_V803,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 93"
+T_R527,T_DOC057,T_V804,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 94"
+T_R528,T_DOC057,T_V805,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 95"
+T_R529,T_DOC057,T_V806,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 96"
+T_R530,T_DOC057,T_V807,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 97"
+T_R531,T_DOC057,T_V808,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 98"
+T_R532,T_DOC057,T_V809,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 99"
+T_R533,T_DOC057,T_V810,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 100"
+T_R534,T_DOC057,T_V811,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 101"
+T_R535,T_DOC057,T_V812,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 102"
+T_R536,T_DOC057,T_V813,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 103"
+T_R537,T_DOC057,T_V814,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 104"
+T_R538,T_DOC057,T_V815,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 105"
+T_R539,T_DOC057,T_V816,variant,listed in order information,high,"Explicit row in DTP750_E.pdf, extracted text line 106"
+T_R540,T_DOC058,T_M033,model,primary datasheet,high,Official Data Sheets > Temperature; DTP_K_.0603.2ST_E.pdf
+T_R541,T_DOC058,T_V817,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 159"
+T_R542,T_DOC058,T_V818,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 160"
+T_R543,T_DOC058,T_V819,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 161"
+T_R544,T_DOC058,T_V820,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 162"
+T_R545,T_DOC058,T_V821,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 163"
+T_R546,T_DOC058,T_V822,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 164"
+T_R547,T_DOC058,T_V823,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 165"
+T_R548,T_DOC058,T_V824,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 166"
+T_R549,T_DOC058,T_V825,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 167"
+T_R550,T_DOC058,T_V826,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 168"
+T_R551,T_DOC058,T_V827,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 169"
+T_R552,T_DOC058,T_V828,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 170"
+T_R553,T_DOC058,T_V829,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 171"
+T_R554,T_DOC058,T_V830,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 172"
+T_R555,T_DOC058,T_V831,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 173"
+T_R556,T_DOC058,T_V832,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 174"
+T_R557,T_DOC058,T_V833,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 175"
+T_R558,T_DOC058,T_V834,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 176"
+T_R559,T_DOC058,T_V835,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 177"
+T_R560,T_DOC058,T_V836,variant,listed in order information,high,"Explicit row in DTP_K_.0603.2ST_E.pdf, extracted text line 178"
+T_R561,T_DOC059,T_M034,model,primary datasheet,high,Official Data Sheets > Temperature; DTP_K_.1206.2ST_E.pdf
+T_R562,T_DOC059,T_V837,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 159"
+T_R563,T_DOC059,T_V838,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 160"
+T_R564,T_DOC059,T_V839,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 161"
+T_R565,T_DOC059,T_V840,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 162"
+T_R566,T_DOC059,T_V841,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 163"
+T_R567,T_DOC059,T_V842,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 164"
+T_R568,T_DOC059,T_V843,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 165"
+T_R569,T_DOC059,T_V844,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 166"
+T_R570,T_DOC059,T_V845,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 167"
+T_R571,T_DOC059,T_V846,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 168"
+T_R572,T_DOC059,T_V847,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 171"
+T_R573,T_DOC059,T_V848,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 172"
+T_R574,T_DOC059,T_V849,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 173"
+T_R575,T_DOC059,T_V850,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 174"
+T_R576,T_DOC059,T_V851,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 175"
+T_R577,T_DOC059,T_V852,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 176"
+T_R578,T_DOC059,T_V853,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 177"
+T_R579,T_DOC059,T_V854,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 178"
+T_R580,T_DOC059,T_V855,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 179"
+T_R581,T_DOC059,T_V856,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 180"
+T_R582,T_DOC059,T_V857,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 183"
+T_R583,T_DOC059,T_V858,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 184"
+T_R584,T_DOC059,T_V859,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 185"
+T_R585,T_DOC059,T_V860,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 186"
+T_R586,T_DOC059,T_V861,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 187"
+T_R587,T_DOC059,T_V862,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 192"
+T_R588,T_DOC059,T_V863,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 193"
+T_R589,T_DOC059,T_V864,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 194"
+T_R590,T_DOC059,T_V865,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 195"
+T_R591,T_DOC059,T_V866,variant,listed in order information,high,"Explicit row in DTP_K_.1206.2ST_E.pdf, extracted text line 196"
+T_R592,T_DOC060,T_M035,model,primary datasheet,high,Official Data Sheets > Temperature; DTP_Round_Housing_E.pdf
+T_R593,T_DOC060,T_V867,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 95"
+T_R594,T_DOC060,T_V868,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 96"
+T_R595,T_DOC060,T_V869,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 97"
+T_R596,T_DOC060,T_V870,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 98"
+T_R597,T_DOC060,T_V871,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 100"
+T_R598,T_DOC060,T_V872,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 101"
+T_R599,T_DOC060,T_V873,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 102"
+T_R600,T_DOC060,T_V874,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 103"
+T_R601,T_DOC060,T_V875,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 104"
+T_R602,T_DOC060,T_V876,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 105"
+T_R603,T_DOC060,T_V877,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 106"
+T_R604,T_DOC060,T_V878,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 108"
+T_R605,T_DOC060,T_V879,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 109"
+T_R606,T_DOC060,T_V880,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 111"
+T_R607,T_DOC060,T_V881,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 112"
+T_R608,T_DOC060,T_V882,variant,listed in order information,high,"Explicit row in DTP_Round_Housing_E.pdf, extracted text line 114"
+T_R609,T_DOC061,T_M036,model,primary datasheet,high,Official Data Sheets > Temperature; DTP_SMD.4ST_E.pdf
+T_R610,T_DOC061,T_V883,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 182"
+T_R611,T_DOC061,T_V884,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 183"
+T_R612,T_DOC061,T_V885,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 184"
+T_R613,T_DOC061,T_V886,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 185"
+T_R614,T_DOC061,T_V887,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 186"
+T_R615,T_DOC061,T_V888,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 187"
+T_R616,T_DOC061,T_V889,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 189"
+T_R617,T_DOC061,T_V890,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 190"
+T_R618,T_DOC061,T_V891,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 191"
+T_R619,T_DOC061,T_V892,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 192"
+T_R620,T_DOC061,T_V893,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 193"
+T_R621,T_DOC061,T_V894,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 194"
+T_R622,T_DOC061,T_V895,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 195"
+T_R623,T_DOC061,T_V896,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 196"
+T_R624,T_DOC061,T_V897,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 198"
+T_R625,T_DOC061,T_V898,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 199"
+T_R626,T_DOC061,T_V899,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 200"
+T_R627,T_DOC061,T_V900,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 201"
+T_R628,T_DOC061,T_V901,variant,listed in order information,high,"Explicit row in DTP_SMD.4ST_E.pdf, extracted text line 202"
+T_R629,T_DOC062,T_M037,model,primary datasheet,high,Official Data Sheets > Temperature; DTPPG_E.pdf
+T_R630,T_DOC062,T_V902,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 96"
+T_R631,T_DOC062,T_V903,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 97"
+T_R632,T_DOC062,T_V904,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 98"
+T_R633,T_DOC062,T_V905,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 99"
+T_R634,T_DOC062,T_V906,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 100"
+T_R635,T_DOC062,T_V907,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 101"
+T_R636,T_DOC062,T_V908,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 102"
+T_R637,T_DOC062,T_V909,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 103"
+T_R638,T_DOC062,T_V910,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 104"
+T_R639,T_DOC062,T_V911,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 107"
+T_R640,T_DOC062,T_V912,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 108"
+T_R641,T_DOC062,T_V913,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 109"
+T_R642,T_DOC062,T_V914,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 110"
+T_R643,T_DOC062,T_V915,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 111"
+T_R644,T_DOC062,T_V916,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 112"
+T_R645,T_DOC062,T_V917,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 113"
+T_R646,T_DOC062,T_V918,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 114"
+T_R647,T_DOC062,T_V919,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 115"
+T_R648,T_DOC062,T_V920,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 134"
+T_R649,T_DOC062,T_V921,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 135"
+T_R650,T_DOC062,T_V922,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 136"
+T_R651,T_DOC062,T_V923,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 139"
+T_R652,T_DOC062,T_V924,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 140"
+T_R653,T_DOC062,T_V925,variant,listed in order information,high,"Explicit row in DTPPG_E.pdf, extracted text line 141"
+T_R654,T_DOC063,T_M038,model,primary datasheet,high,Official Data Sheets > Temperature; DTPPW_4-Wire_E_preliminary.pdf
+T_R655,T_DOC063,T_V926,variant,listed in order information,high,"Explicit row in DTPPW_4-Wire_E_preliminary.pdf, extracted text line 81"
+T_R656,T_DOC063,T_V927,variant,listed in order information,high,"Explicit row in DTPPW_4-Wire_E_preliminary.pdf, extracted text line 82"
+T_R657,T_DOC064,T_M039,model,primary datasheet,high,Official Data Sheets > Temperature; DTTSic716_E.pdf
+T_R658,T_DOC064,T_V928,variant,listed in order information,high,"Explicit row in DTTSic716_E.pdf, extracted text line 112"
+RH001,DOCH001,MH001,model,,,
+RH002,DOCH002,MH001,model,,,
+RH003,DOCH001,MH002,model,,,
+RH004,DOCH003,MH002,model,,,
+RH005,DOCH004,MH002,model,,,
+RH006,DOCH005,MH002,model,,,
+RH007,DOCH006,MH002,model,,,
+RH008,DOCH007,MH003,model,,,
+RH009,DOCH008,MH003,model,,,
+RH010,DOCH009,MH004,model,,,
+RH011,DOCH010,MH004,model,,,
+RH012,DOCH011,MH004,model,,,
+RH013,DOCH012,MH005,model,,,
+RH014,DOCH013,MH005,model,,,
+RH015,DOCH014,MH006,model,,,
+RH016,DOCH015,MH006,model,,,
+RH017,DOCH016,MH006,model,,,
+RH018,DOCH017,MH006,model,,,
+RH019,DOCH018,MH006,model,,,
+RH020,DOCH019,MH006,model,,,
+RH021,DOCH020,MH007,model,,,
+RH022,DOCH021,MH007,model,,,
+RH023,DOCH022,MH007,model,,,
+RH024,DOCH023,MH006,model,,,
+RH025,DOCH024,MH006,model,,,
+RH026,DOCH025,MH008,model,,,
+RH027,DOCH026,MH008,model,,,
+RH028,DOCH027,MH008,model,,,
+RH029,DOCH028,MH009,model,,,
+RH030,DOCH029,MH009,model,,,
+RH031,DOCH030,MH006,model,,,
+RH032,DOCH031,MH006,model,,,
+RH033,DOCH032,MH010,model,,,
+RH034,DOCH033,MH010,model,,,
+RH035,DOCH025,MH010,model,,,
+RH036,DOCH034,MH010,model,,,
+RH037,DOCH035,MH010,model,,,
+RH038,DOCH036,MH010,model,,,
+RH039,DOCH037,MH010,model,,,
+RH040,DOCH038,MH010,model,,,
+RH041,DOCH039,MH011,model,,,
+RH042,DOCH040,MH011,model,,,
+RH043,DOCH041,MH012,model,,,
+RH044,DOCH042,MH012,model,,,
+RH045,DOCH043,MH006,model,,,
+CF_R0011,CF_D005,MF001,model,describes,high,one datasheet = one model per user standard
+CF_R0012,CF_D005,VF001,variant,lists in order information,high,explicit order information row
+CF_R0013,CF_D005,VF002,variant,lists in order information,high,explicit order information row
+CF_R0017,CF_D007,MF002,model,describes,high,one datasheet = one model per user standard
+CF_R0018,CF_D007,VF003,variant,lists in order information,high,explicit order information row
+CF_R0049,CF_D018,VF003,variant,describes,high,Product Sheet explicitly describes FS7.0.1L.195 / 103705
+CF_R0019,CF_D007,VF024,variant,lists in order information,high,explicit order information row
+CF_R0020,CF_D008,MF003,model,describes,high,one datasheet = one model per user standard
+CF_R0021,CF_D008,VF004,variant,lists in order information,high,explicit order information row
+CF_R0009,CF_D004,MF004,model,describes,high,one datasheet = one model per user standard
+CF_R0010,CF_D004,VF005,variant,lists in order information,high,explicit order information row
+CF_R0024,CF_D010,MF005,model,describes,high,one datasheet = one model per user standard
+CF_R0025,CF_D010,VF006,variant,lists in order information,high,explicit order information row
+CF_R0026,CF_D010,VF007,variant,lists in order information,high,explicit order information row
+CF_R0027,CF_D010,VF008,variant,lists in order information,high,explicit order information row
+CF_R0006,CF_D003,MF006,model,describes,high,one datasheet = one model per user standard
+CF_R0007,CF_D003,VF009,variant,lists in order information,high,explicit order information row
+FSYNC_R0019,CF_D003,MF007,model,describes,high,one datasheet = one model per user standard
+CF_R0028,CF_D011,MF007,model,describes,high,one datasheet = one model per user standard
+CF_R0029,CF_D011,VF011,variant,lists in order information,high,explicit order information row
+CF_R0008,CF_D003,VF010,variant,lists in order information,high,explicit order information row
+CF_R0040,CF_D016,MF008,model,describes,high,one datasheet = one model per user standard
+CF_R0041,CF_D016,VF012,variant,lists in order information,high,explicit order information row
+CF_R0042,CF_D016,VF013,variant,lists in order information,high,explicit order information row
+CF_R0043,CF_D016,VF014,variant,lists in order information,high,explicit order information row
+CF_R0038,CF_D015,MF009,model,describes,high,one datasheet = one model per user standard
+CF_R0039,CF_D015,VF018,variant,lists in order information,high,explicit order information row
+CF_R0033,CF_D013,MF010,model,describes,high,one datasheet = one model per user standard
+CF_R0034,CF_D013,VF019,variant,lists in order information,high,explicit order information row
+CF_R0047,CF_D017,VF019,variant,describes,high,Product Sheet explicitly lists SFS01 / 105050
+FSYNC_R0033,CF_D013,MF011,model,describes,high,one datasheet = one model per user standard
+CF_R0036,CF_D014,MF011,model,describes,high,one datasheet = one model per user standard
+FSYNC_R0036,CF_D016,MF011,model,describes,high,one datasheet = one model per user standard
+CF_R0035,CF_D013,VF020,variant,lists in order information,high,explicit order information row
+CF_R0048,CF_D017,VF020,variant,describes,high,Product Sheet explicitly lists SFS01 EvaKit / 105059
+CF_R0037,CF_D014,VF020,variant,lists in order information,high,explicit order information row
+CF_R0044,CF_D016,VF015,variant,lists in order information,high,explicit order information row
+CF_R0045,CF_D016,VF016,variant,lists in order information,high,explicit order information row
+CF_R0046,CF_D016,VF017,variant,lists in order information,high,explicit order information row
+CF_R0052,CF_D019,MF012,model,describes,high,Quick Guide title and order information define Flow Demo Board model
+CF_R0054,CF_D019,VF021,variant,lists in order information,high,Quick Guide p.4 explicitly lists Board with FS7 sensor (with housing) / 104018
+CF_R0057,CF_D007,VF021,variant,sensor specification source,high,Installed FS7 housing sensor datasheet
+CF_R0062,CF_D018,VF021,variant,additional product sheet evidence,high,FS7 Product Sheet lists board with FS7 housing sensor / 104018
+CF_R0053,CF_D019,VF028,variant,lists in order information,high,Quick Guide p.4 explicitly lists Board without sensor / 108327
+CF_R0061,CF_D018,VF028,variant,additional product sheet evidence,high,FS7 Product Sheet lists board without sensor / 104017 as historical or alternate board-only configuration
+CF_R0030,CF_D012,MF013,model,describes,high,one datasheet = one model per user standard
+CF_R0031,CF_D012,VF022,variant,lists in order information,high,explicit order information row
+FSYNC_R0052,CF_D019,MF014,model,describes,high,Quick Guide title and order information define Flow Demo Board model
+CF_R0032,CF_D012,VF023,variant,lists in order information,high,explicit order information row
+CF_R0050,CF_D019,VF023,variant,supports,high,Quick Start is attached to OOL Sensor Evaluation Kit post / 104021
+CF_R0059,CF_D012,VF023,variant,sensor specification source,high,Installed 4 mm OOL sensor datasheet
+CF_R0055,CF_D019,VF033,variant,lists in order information,high,Quick Guide p.4 explicitly lists Board with 6 mm Out of Liquid sensor / 104019
+CF_R0058,CF_D012,VF033,variant,sensor specification source,high,Installed 6 mm OOL sensor uses OOL datasheet; 4 mm tube dimension excluded
+CF_R0001,CF_D001,MF015,model,describes,high,one datasheet = one model per user standard
+CF_R0002,CF_D001,VF025,variant,lists in order information,high,explicit order information row
+CF_R0003,CF_D001,VF026,variant,lists in order information,high,explicit order information row
+CF_R0004,CF_D002,MF016,model,describes,high,one datasheet = one model per user standard
+CF_R0005,CF_D002,VF029,variant,lists in order information,high,explicit order information row
+CF_R0014,CF_D006,MF017,model,describes,high,one datasheet = one model per user standard
+CF_R0015,CF_D006,VF030,variant,lists in order information,high,explicit order information row
+CF_R0016,CF_D006,VF031,variant,lists in order information,high,explicit order information row
+CF_R0022,CF_D009,MF018,model,describes,high,one datasheet = one model per user standard
+CF_R0023,CF_D009,VF032,variant,lists in order information,high,explicit order information row
+FSYNC_R0069,CF_D019,MF019,model,describes,high,Quick Guide title and order information define Flow Demo Board model
+CF_R0056,CF_D019,VF034,variant,lists in order information,high,Quick Guide p.4 explicitly lists Board with Real Probe sensors / 104022
+CF_R0060,CF_D004,VF034,variant,sensor specification source,high,Installed Real Probe/double-sensor configuration mapping

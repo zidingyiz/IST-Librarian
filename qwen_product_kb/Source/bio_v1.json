@@ -1,0 +1,1614 @@
+{
+    "families": [
+        {
+            "family_id": "B_F001",
+            "name": "Bio Sensor",
+            "category": "bio_sensor",
+            "models": [
+                {
+                    "model_id": "B_M001",
+                    "model_name": "IV4",
+                    "model_specifications": [
+                        {
+                            "parameter": "Construction Type",
+                            "sub_parameter": null,
+                            "value": "Strip-type biosensor",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Measurement Principle",
+                            "sub_parameter": null,
+                            "value": "Enzymatic amperometric (oxidase enzymes and H2O2 oxidation)",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Sensor Technology",
+                            "sub_parameter": null,
+                            "value": "Enzyme-membrane platinum electrode biosensor platform",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Electrode Configuration",
+                            "sub_parameter": null,
+                            "value": "Working: platinum with enzyme membrane; Blank: background compensation; Reference: silver/silver chloride; Counter: platinum",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "First Measurement Time",
+                            "sub_parameter": "after storage at 37 °C",
+                            "value": "~30",
+                            "unit": "min",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Response Time",
+                            "sub_parameter": "t90 in acetate buffer at 37 °C",
+                            "value": "<90",
+                            "unit": "s",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Drift",
+                            "sub_parameter": "at 37 °C",
+                            "value": "<5",
+                            "unit": "%/day",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Sterilization Method",
+                            "sub_parameter": null,
+                            "value": "Irradiation (beta, gamma)",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Recommended Sterilization Dose",
+                            "sub_parameter": null,
+                            "value": "<25",
+                            "unit": "kGy",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Initial Bioburden",
+                            "sub_parameter": null,
+                            "value": "<1",
+                            "unit": "CFU/sensor",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Storage Conditions",
+                            "sub_parameter": null,
+                            "value": "[4,35] °C, desiccated",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Shelf Life",
+                            "sub_parameter": "recommended storage",
+                            "value": ">6 months from delivery; >2 years from fabrication",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[15,42]",
+                            "unit": "°C",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "pH Range",
+                            "sub_parameter": null,
+                            "value": "[6,8]",
+                            "unit": "pH",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Suitable Buffer Systems",
+                            "sub_parameter": null,
+                            "value": "Bicarbonate; acetate; imidazole; buffered media only; chloride-containing buffer required",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "parameter": "Organic Solvent Restriction",
+                            "sub_parameter": null,
+                            "value": "Do not use organic solvents",
+                            "unit": null,
+                            "source_document": "B_DOC001"
+                        }
+                    ],
+                    "model_dimensions": [],
+                    "pin_assignment": [
+                        {
+                            "pin_number": "1",
+                            "function": "Reference",
+                            "description": "Reference electrode contact; applies to FPC and JST numbering",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "pin_number": "2",
+                            "function": "Counter",
+                            "description": "Counter electrode contact; applies to FPC and JST numbering",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "pin_number": "3",
+                            "function": "Blank",
+                            "description": "Blank electrode for background compensation; applies to FPC and JST numbering",
+                            "source_document": "B_DOC001"
+                        },
+                        {
+                            "pin_number": "4",
+                            "function": "Glucose or Lactate",
+                            "description": "Analyte working electrode contact; function follows ordered variant",
+                            "source_document": "B_DOC001"
+                        }
+                    ],
+                    "variants": [
+                        {
+                            "variant_id": "B_V001",
+                            "order_code": "105127",
+                            "product_name": "B.IV4.G.1X.FPC",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Glucose",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Glucose",
+                                    "value": "[0.1,50]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Glucose; typical at 37 °C",
+                                    "value": "0.4",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Glucose",
+                                    "value": "~3.8",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Glucose at 20 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">120",
+                                    "unit": "day",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "FPC compatible with 0.5 mm pitch FFC/FPC ZIF connectors",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D001",
+                                    "source_spec_id": "B_DS001",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "overall FPC sensor length",
+                                    "value": 59.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: B.IV4 sensor, flex print cable termination"
+                                },
+                                {
+                                    "dimension_id": "B_D002",
+                                    "source_spec_id": "B_DS002",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "FPC termination width",
+                                    "value": 3.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: FPC illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D003",
+                                    "source_spec_id": "B_DS003",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "sensor strip width",
+                                    "value": 2.4,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: FPC illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D004",
+                                    "source_spec_id": "B_DS004",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "T",
+                                    "sub_parameter": "sensor strip thickness",
+                                    "value": 0.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: FPC illustration"
+                                }
+                            ]
+                        },
+                        {
+                            "variant_id": "B_V002",
+                            "order_code": "105192",
+                            "product_name": "B.IV4.G.1X.JST",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Glucose",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Glucose",
+                                    "value": "[0.1,50]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Glucose; typical at 37 °C",
+                                    "value": "0.4",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Glucose",
+                                    "value": "~3.8",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Glucose at 20 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">120",
+                                    "unit": "day",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "JST header, 4-pin, 0.8 mm, female",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D005",
+                                    "source_spec_id": "B_DS005",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "overall JST assembly length",
+                                    "value": 67.3,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D006",
+                                    "source_spec_id": "B_DS006",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "sensor strip length from termination",
+                                    "value": 55.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D007",
+                                    "source_spec_id": "B_DS007",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "connector housing width",
+                                    "value": 5.6,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D008",
+                                    "source_spec_id": "B_DS008",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "termination width",
+                                    "value": 3.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D009",
+                                    "source_spec_id": "B_DS009",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "sensor strip width",
+                                    "value": 2.4,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D010",
+                                    "source_spec_id": "B_DS010",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "T",
+                                    "sub_parameter": "sensor strip thickness",
+                                    "value": 0.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D011",
+                                    "source_spec_id": "B_DS011",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "connector assembly height",
+                                    "value": 2.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST side view"
+                                },
+                                {
+                                    "dimension_id": "B_D012",
+                                    "source_spec_id": "B_DS012",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "T",
+                                    "sub_parameter": "sensor substrate thickness",
+                                    "value": 0.13,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST side view"
+                                }
+                            ]
+                        },
+                        {
+                            "variant_id": "B_V003",
+                            "order_code": "105191",
+                            "product_name": "B.IV4.L.1X.JST",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Lactate",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Lactate",
+                                    "value": "[0.05,25]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Lactate",
+                                    "value": "~3.2",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Lactate at 8 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">7",
+                                    "unit": "day",
+                                    "source_document": "B_DOC001"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "JST header, 4-pin, 0.8 mm, female",
+                                    "unit": null,
+                                    "source_document": "B_DOC001"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D013",
+                                    "source_spec_id": "B_DS013",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "overall JST assembly length",
+                                    "value": 67.3,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D014",
+                                    "source_spec_id": "B_DS014",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "sensor strip length from termination",
+                                    "value": 55.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D015",
+                                    "source_spec_id": "B_DS015",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "connector housing width",
+                                    "value": 5.6,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D016",
+                                    "source_spec_id": "B_DS016",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "termination width",
+                                    "value": 3.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D017",
+                                    "source_spec_id": "B_DS017",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "sensor strip width",
+                                    "value": 2.4,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D018",
+                                    "source_spec_id": "B_DS018",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "T",
+                                    "sub_parameter": "sensor strip thickness",
+                                    "value": 0.8,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST illustration"
+                                },
+                                {
+                                    "dimension_id": "B_D019",
+                                    "source_spec_id": "B_DS019",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "connector assembly height",
+                                    "value": 2.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST side view"
+                                },
+                                {
+                                    "dimension_id": "B_D020",
+                                    "source_spec_id": "B_DS020",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "T",
+                                    "sub_parameter": "sensor substrate thickness",
+                                    "value": 0.13,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC001",
+                                    "original_source_row": "Page 1: JST side view"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "model_id": "B_M002",
+                    "model_name": "LV5",
+                    "model_specifications": [
+                        {
+                            "parameter": "Construction Type",
+                            "sub_parameter": null,
+                            "value": "Biosensor array; flow-through biosensor",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Measurement Principle",
+                            "sub_parameter": null,
+                            "value": "Enzymatic amperometric (oxidase enzymes and H2O2 oxidation)",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Sensor Technology",
+                            "sub_parameter": null,
+                            "value": "Integrated enzyme-membrane electrode array with flow cell",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Electrode Configuration",
+                            "sub_parameter": null,
+                            "value": "Two blanks, two glucose, two lactate, reference and counter electrodes; working electrodes are platinum with enzyme membrane; reference is silver/silver chloride; counter is platinum",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "First Measurement Time",
+                            "sub_parameter": "at 37 °C in acetate buffer after storage",
+                            "value": "~15",
+                            "unit": "min",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Response Time",
+                            "sub_parameter": "t90 at 37 °C in acetate buffer",
+                            "value": "<25",
+                            "unit": "s",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Drift",
+                            "sub_parameter": "at 37 °C",
+                            "value": "<5",
+                            "unit": "%/day",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Sterilization Method",
+                            "sub_parameter": null,
+                            "value": "Irradiation (beta, gamma)",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Recommended Sterilization Dose",
+                            "sub_parameter": null,
+                            "value": "<25",
+                            "unit": "kGy",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Initial Bioburden",
+                            "sub_parameter": null,
+                            "value": "<1",
+                            "unit": "CFU/sensor",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Storage Conditions",
+                            "sub_parameter": null,
+                            "value": "[4,35] °C, desiccated",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Shelf Life",
+                            "sub_parameter": "recommended storage",
+                            "value": ">6 months from delivery; >2 years from fabrication",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[15,42]",
+                            "unit": "°C",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "pH Range",
+                            "sub_parameter": null,
+                            "value": "[6,8]",
+                            "unit": "pH",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Suitable Buffer Systems",
+                            "sub_parameter": null,
+                            "value": "Bicarbonate; acetate; imidazole; buffered media only; chloride-containing buffer required",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Organic Solvent Restriction",
+                            "sub_parameter": null,
+                            "value": "Do not use organic solvents",
+                            "unit": null,
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Flow Cell Internal Volume",
+                            "sub_parameter": null,
+                            "value": "approx. 1",
+                            "unit": "µl",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Minimum Flow Rate",
+                            "sub_parameter": null,
+                            "value": "0.3",
+                            "unit": "µl/min",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Maximum Flow Rate",
+                            "sub_parameter": null,
+                            "value": "10",
+                            "unit": "ml/min",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Recommended Flow Rate",
+                            "sub_parameter": null,
+                            "value": ">30",
+                            "unit": "µl/min",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "parameter": "Pressure Drop",
+                            "sub_parameter": "1 µl flow cell and 0.5 mm tubing with Luer locks",
+                            "value": "~33",
+                            "unit": "mbar/(ml/min)",
+                            "source_document": "B_DOC002"
+                        }
+                    ],
+                    "model_dimensions": [
+                        {
+                            "dimension_id": "B_D021",
+                            "source_spec_id": "B_DS021",
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": "sensor chip assembly width",
+                            "value": 9.1,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "B_DOC002",
+                            "original_source_row": "Page 1: B.LV5 internal construction"
+                        },
+                        {
+                            "dimension_id": "B_D022",
+                            "source_spec_id": "B_DS022",
+                            "canonical_parameter": "Height / Thickness",
+                            "dimension_symbol": "H",
+                            "sub_parameter": "sensor chip assembly height",
+                            "value": 4.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "B_DOC002",
+                            "original_source_row": "Page 1: B.LV5 internal construction"
+                        },
+                        {
+                            "dimension_id": "B_D023",
+                            "source_spec_id": "B_DS023",
+                            "canonical_parameter": "Height / Thickness",
+                            "dimension_symbol": "T",
+                            "sub_parameter": "flow-cell body thickness",
+                            "value": 1.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "B_DOC002",
+                            "original_source_row": "Page 1: B.LV5 internal construction"
+                        },
+                        {
+                            "dimension_id": "B_D024",
+                            "source_spec_id": "B_DS024",
+                            "canonical_parameter": "Height / Thickness",
+                            "dimension_symbol": "T",
+                            "sub_parameter": "sensor substrate thickness",
+                            "value": 0.35,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "B_DOC002",
+                            "original_source_row": "Page 1: B.LV5 internal construction"
+                        }
+                    ],
+                    "pin_assignment": [
+                        {
+                            "pin_number": "Sensor chip 8",
+                            "function": "Blank 1",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 26",
+                            "function": "Blank 1",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 7",
+                            "function": "Glucose 1",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 22",
+                            "function": "Glucose 1",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 6",
+                            "function": "Lactate 1",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 28",
+                            "function": "Lactate 1",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 5",
+                            "function": "Blank 2",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 20",
+                            "function": "Blank 2",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 4",
+                            "function": "Glucose 2",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 16",
+                            "function": "Glucose 2",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 3",
+                            "function": "Lactate 2",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 14",
+                            "function": "Lactate 2",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 2",
+                            "function": "Reference",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 11",
+                            "function": "Reference",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Sensor chip 1",
+                            "function": "Counter",
+                            "description": "B.LV5 sensor chip contact",
+                            "source_document": "B_DOC002"
+                        },
+                        {
+                            "pin_number": "Ruggedized 7",
+                            "function": "Counter",
+                            "description": "B.LV5 ruggedized edge-card contact",
+                            "source_document": "B_DOC002"
+                        }
+                    ],
+                    "variants": [
+                        {
+                            "variant_id": "B_V004",
+                            "order_code": "105128",
+                            "product_name": "B.LV5.GL.C010.ST.L050.EC.R",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Glucose; Lactate",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Membrane Technology",
+                                    "sub_parameter": null,
+                                    "value": "standard range",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Glucose",
+                                    "value": "[0.1,50]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Lactate",
+                                    "value": "[0.05,25]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Glucose; typical",
+                                    "value": "0.8",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Lactate; typical",
+                                    "value": "2",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Glucose",
+                                    "value": "~3.8",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Lactate",
+                                    "value": "~3.2",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Glucose at 20 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">60",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Lactate at 8 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">7",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "Edge-card, 40 pins in two rows (8 used), 0.635 mm pitch, 1.6 mm thickness; MEC6-RA compatible",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Packaging Option",
+                                    "sub_parameter": null,
+                                    "value": "Ruggedized sensor with 0.5 mm Luer tubing",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Tubing Inner Diameter",
+                                    "sub_parameter": null,
+                                    "value": "0.5",
+                                    "unit": "mm",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Inlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Male Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Outlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Female Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D025",
+                                    "source_spec_id": "B_DS025",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "ruggedized housing length",
+                                    "value": 19.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D026",
+                                    "source_spec_id": "B_DS026",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "ruggedized housing width",
+                                    "value": 14.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D027",
+                                    "source_spec_id": "B_DS027",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "ruggedized housing height",
+                                    "value": 14.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D028",
+                                    "source_spec_id": "B_DS028",
+                                    "canonical_parameter": "Outlet Line Length",
+                                    "dimension_symbol": "Lout",
+                                    "sub_parameter": "outlet line length",
+                                    "value": 100.0,
+                                    "unit": "mm",
+                                    "tolerance": "±25",
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D029",
+                                    "source_spec_id": "B_DS029",
+                                    "canonical_parameter": "Tubing Inner Diameter",
+                                    "dimension_symbol": null,
+                                    "sub_parameter": "ordered tubing bore",
+                                    "value": 0.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 3: tubing inner diameter / order construction"
+                                }
+                            ]
+                        },
+                        {
+                            "variant_id": "B_V005",
+                            "order_code": "151522",
+                            "product_name": "B.LV5.GL.C010.2X.L050.EC.R",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Glucose; Lactate",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Membrane Technology",
+                                    "sub_parameter": null,
+                                    "value": "xx-range",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Glucose; typical",
+                                    "value": "0.8",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Lactate; typical",
+                                    "value": "2",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Glucose",
+                                    "value": "~3.8",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Lactate",
+                                    "value": "~3.2",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Glucose at 20 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">60",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Lactate at 8 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">7",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "Edge-card, 40 pins in two rows (8 used), 0.635 mm pitch, 1.6 mm thickness; MEC6-RA compatible",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Packaging Option",
+                                    "sub_parameter": null,
+                                    "value": "Ruggedized sensor with 0.5 mm Luer tubing",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Tubing Inner Diameter",
+                                    "sub_parameter": null,
+                                    "value": "0.5",
+                                    "unit": "mm",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Inlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Male Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Outlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Female Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D030",
+                                    "source_spec_id": "B_DS030",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "ruggedized housing length",
+                                    "value": 19.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D031",
+                                    "source_spec_id": "B_DS031",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "ruggedized housing width",
+                                    "value": 14.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D032",
+                                    "source_spec_id": "B_DS032",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "ruggedized housing height",
+                                    "value": 14.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D033",
+                                    "source_spec_id": "B_DS033",
+                                    "canonical_parameter": "Outlet Line Length",
+                                    "dimension_symbol": "Lout",
+                                    "sub_parameter": "outlet line length",
+                                    "value": 100.0,
+                                    "unit": "mm",
+                                    "tolerance": "±25",
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D034",
+                                    "source_spec_id": "B_DS034",
+                                    "canonical_parameter": "Tubing Inner Diameter",
+                                    "dimension_symbol": null,
+                                    "sub_parameter": "ordered tubing bore",
+                                    "value": 0.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 3: tubing inner diameter / order construction"
+                                }
+                            ]
+                        },
+                        {
+                            "variant_id": "B_V006",
+                            "order_code": "105146",
+                            "product_name": "B.LV5.GLNT.C010.ST.L050.EC.R",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Analyte",
+                                    "sub_parameter": null,
+                                    "value": "Glucose; Lactate; Glutamine; Glutamate",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Membrane Technology",
+                                    "sub_parameter": null,
+                                    "value": "standard range",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Glucose",
+                                    "value": "[0.1,50]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Measurement Range",
+                                    "sub_parameter": "Lactate",
+                                    "value": "[0.05,25]",
+                                    "unit": "mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Glucose; typical",
+                                    "value": "0.8",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Sensitivity",
+                                    "sub_parameter": "Lactate; typical",
+                                    "value": "2",
+                                    "unit": "nA/mM",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Glucose",
+                                    "value": "~3.8",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Temperature Influence",
+                                    "sub_parameter": "Lactate",
+                                    "value": "~3.2",
+                                    "unit": "%/K",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Glucose at 20 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">60",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Operational Lifetime",
+                                    "sub_parameter": "Lactate at 8 mM; typical; acetate buffer at 37 °C",
+                                    "value": ">7",
+                                    "unit": "day",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Connector Type",
+                                    "sub_parameter": null,
+                                    "value": "Edge-card, 40 pins in two rows (8 used), 0.635 mm pitch, 1.6 mm thickness; MEC6-RA compatible",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Packaging Option",
+                                    "sub_parameter": null,
+                                    "value": "Ruggedized sensor with 0.5 mm Luer tubing",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Tubing Inner Diameter",
+                                    "sub_parameter": null,
+                                    "value": "0.5",
+                                    "unit": "mm",
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Inlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Male Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                },
+                                {
+                                    "parameter": "Fluidic Outlet Connection",
+                                    "sub_parameter": "0.5 mm tubing",
+                                    "value": "Female Luer lock",
+                                    "unit": null,
+                                    "source_document": "B_DOC002"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "B_D035",
+                                    "source_spec_id": "B_DS035",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "ruggedized housing length",
+                                    "value": 19.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D036",
+                                    "source_spec_id": "B_DS036",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "ruggedized housing width",
+                                    "value": 14.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D037",
+                                    "source_spec_id": "B_DS037",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "ruggedized housing height",
+                                    "value": 14.2,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D038",
+                                    "source_spec_id": "B_DS038",
+                                    "canonical_parameter": "Outlet Line Length",
+                                    "dimension_symbol": "Lout",
+                                    "sub_parameter": "outlet line length",
+                                    "value": 100.0,
+                                    "unit": "mm",
+                                    "tolerance": "±25",
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 2: B.LV5 ruggedized (Luer)"
+                                },
+                                {
+                                    "dimension_id": "B_D039",
+                                    "source_spec_id": "B_DS039",
+                                    "canonical_parameter": "Tubing Inner Diameter",
+                                    "dimension_symbol": null,
+                                    "sub_parameter": "ordered tubing bore",
+                                    "value": 0.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC002",
+                                    "original_source_row": "Page 3: tubing inner diameter / order construction"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "unclassified_products": []
+        },
+        {
+            "family_id": "BE_F001",
+            "name": "Bio Electronics",
+            "category": "bio_electronics",
+            "models": [
+                {
+                    "model_id": "BE_M001",
+                    "model_name": "SIX Biosensor Transmitter",
+                    "model_specifications": [
+                        {
+                            "parameter": "Compliance Voltage",
+                            "sub_parameter": null,
+                            "value": "±1",
+                            "unit": "V",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Current Measurement Range",
+                            "sub_parameter": "per channel",
+                            "value": "[-50,50]",
+                            "unit": "nA",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Current Resolution",
+                            "sub_parameter": null,
+                            "value": "0.003",
+                            "unit": "nA",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Current Resolution",
+                            "sub_parameter": "typical RMS noise",
+                            "value": "20",
+                            "unit": "pA",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Working Voltage",
+                            "sub_parameter": "versus reference electrode",
+                            "value": "+0.45",
+                            "unit": "V",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Readings Per Second",
+                            "sub_parameter": null,
+                            "value": "0.5",
+                            "unit": "1/s",
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Temperature Compensation",
+                            "sub_parameter": null,
+                            "value": "Built-in on board",
+                            "unit": null,
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Connector Type",
+                            "sub_parameter": null,
+                            "value": "Right-angle micro edge card socket (MEC6-RA; 40 contacts; 0.635 mm pitch)",
+                            "unit": null,
+                            "source_document": "B_DOC003"
+                        },
+                        {
+                            "parameter": "Sensor Compatibility",
+                            "sub_parameter": null,
+                            "value": "Packaged B.LV5 fits directly; alternatively general-purpose screw terminal connectors",
+                            "unit": null,
+                            "source_document": "B_DOC003"
+                        }
+                    ],
+                    "model_dimensions": [],
+                    "pin_assignment": [],
+                    "variants": [
+                        {
+                            "variant_id": "BE_V001",
+                            "order_code": "105452",
+                            "product_name": "SIX.050.045.100.N.C.U",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Version",
+                                    "sub_parameter": null,
+                                    "value": "Encased",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                },
+                                {
+                                    "parameter": "Digital Interface",
+                                    "sub_parameter": null,
+                                    "value": "USB 2.0 (Virtual Serial COM)",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                },
+                                {
+                                    "parameter": "Power Requirement",
+                                    "sub_parameter": null,
+                                    "value": "From USB",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "BE_D001",
+                                    "source_spec_id": "BE_DS001",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "encased overall length",
+                                    "value": 95.5,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: encased SIX drawing"
+                                },
+                                {
+                                    "dimension_id": "BE_D002",
+                                    "source_spec_id": "BE_DS002",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "encased overall width",
+                                    "value": 42.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: encased SIX drawing"
+                                },
+                                {
+                                    "dimension_id": "BE_D003",
+                                    "source_spec_id": "BE_DS003",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "encased overall height",
+                                    "value": 10.0,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: encased SIX drawing"
+                                }
+                            ]
+                        },
+                        {
+                            "variant_id": "BE_V002",
+                            "order_code": "105453",
+                            "product_name": "SIX.050.045.100.B.C.B",
+                            "variant_specifications": [
+                                {
+                                    "parameter": "Version",
+                                    "sub_parameter": null,
+                                    "value": "Bare OEM",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                },
+                                {
+                                    "parameter": "Digital Interface",
+                                    "sub_parameter": null,
+                                    "value": "Bare TTL UART (3.3 V)",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                },
+                                {
+                                    "parameter": "Power Requirement",
+                                    "sub_parameter": null,
+                                    "value": "[3.3,5] V supply required; 5 mA",
+                                    "unit": null,
+                                    "source_document": "B_DOC003"
+                                }
+                            ],
+                            "variant_dimensions": [
+                                {
+                                    "dimension_id": "BE_D004",
+                                    "source_spec_id": "BE_DS004",
+                                    "canonical_parameter": "Length",
+                                    "dimension_symbol": "L",
+                                    "sub_parameter": "bare OEM overall length",
+                                    "value": 74.7,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: bare OEM SIX drawing"
+                                },
+                                {
+                                    "dimension_id": "BE_D005",
+                                    "source_spec_id": "BE_DS005",
+                                    "canonical_parameter": "Width",
+                                    "dimension_symbol": "W",
+                                    "sub_parameter": "bare OEM overall width",
+                                    "value": 37.7,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: bare OEM SIX drawing"
+                                },
+                                {
+                                    "dimension_id": "BE_D006",
+                                    "source_spec_id": "BE_DS006",
+                                    "canonical_parameter": "Height / Thickness",
+                                    "dimension_symbol": "H",
+                                    "sub_parameter": "bare OEM overall thickness",
+                                    "value": 6.9,
+                                    "unit": "mm",
+                                    "tolerance": null,
+                                    "condition": null,
+                                    "source_document": "B_DOC003",
+                                    "original_source_row": "Page 1: bare OEM SIX drawing"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "unclassified_products": []
+        }
+    ]
+}

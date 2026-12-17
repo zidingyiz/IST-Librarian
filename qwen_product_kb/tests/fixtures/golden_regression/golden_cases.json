@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "oracle_policy": "Only confirmed expectations block. Current runtime output is never used as oracle.",
+  "sources": {
+    "classic_report": "Query_V2_经典问题回答情况报告.md, manually evaluated 2026-08-26",
+    "catalog": "MVP_sensor_product_knowledge.json and current index manifest",
+    "audit": "2026-09-04 planner/model isolation findings"
+  },
+  "cases": [
+    {"case_id":"q01","query":"FS7类型的主要应用场景，和主要的产品有哪些","description":"FS7 identity and application query","status":"partial","blocking":false,"expected":{"scope":{"family":"flow_sensor"},"must_include":[{"order_code":"103705"},{"order_code":"157213"}]}},
+    {"case_id":"q02","query":"我需要一款可以工作在高浓度环境下的电导率传感器","description":"High-concentration conductivity recommendation","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q03","query":"我需要一款用于废水的流量传感器","description":"Wastewater flow evidence boundary","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q04","query":"用于废水的电导率传感器","description":"Wastewater conductivity evidence boundary","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q05","query":"订货号为103850的传感器的使用场景","description":"Exact order-code identity","status":"partial","blocking":false,"expected":{"scope":{"family":"conductivity_sensor"},"must_include":[{"order_code":"103850"}]}},
+    {"case_id":"q06","query":"电导率传感器有什么安装注意事项吗","description":"Installation knowledge query; historical answer failed","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q07","query":"推荐一款精度较高的流量传感器","description":"Cross-product accuracy ranking","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q08","query":"我想了解温度传感器P1K0.1206.2ST.A.S的参数（同名三产品）","description":"Same-name three-product identity","status":"partial","blocking":false,"expected":{"scope":{"family":"temperature_sensor"},"must_include":[{"order_code":"155417"},{"order_code":"153470"},{"order_code":"153484"}],"exact_result_count":3}},
+    {"case_id":"q09","query":"咨询流量传感芯片SFS01","description":"SFS01 exact identity","status":"partial","blocking":false,"expected":{"scope":{"family":"flow_sensor"},"must_include":[{"order_code":"105050"}]}},
+    {"case_id":"q10","query":"工作温度范围在-200℃-300摄氏度 精度A级或以上 Pt1000热电阻","description":"Temperature, tolerance and Pt1000 composition","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q11","query":"我需要测量PCB板上的环境温度，工作温度范围-20~70℃，精度要求±0.2℃，请推荐合适的温度传感器。","description":"Absolute accuracy normalization","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q12","query":"电机定子绕组需要埋入式测温，传感器需要与环氧树脂一起灌封，工作温度-50~200℃，应该选什么型号？","description":"Embedded winding and potting application","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q13","query":"我正在开发疫苗冷链运输记录仪，需要长期监测-80~20℃温度，要求高稳定性和低漂移，推荐什么传感器？","description":"Cold-chain stability query","status":"needs_review","blocking":false,"expected":{}},
+    {
+      "case_id":"q14",
+      "query":"需要测量最高850℃的工业设备温度，并满足IEC60751标准，应该选择PT100还是PT1000？",
+      "description":"850°C IEC 60751 PT100/PT1000 structured selection",
+      "status":"confirmed",
+      "blocking":true,
+      "oracle_sources":["classic_report manually confirmed structured filtering and 12 candidates","catalog facts for 850°C platinum RTDs"],
+      "expected":{
+        "scope":{"family":"temperature_sensor","subcategory":"RTD: Temperature sensor components"},
+        "required_operations":[
+          {"field":"operating_temperature_range","operators":["contains","covers"],"value":850,"unit":"°C"},
+          {"field":"sensor_material","operator":"=","value":"Platinum"}
+        ],
+        "required_groups":[
+          [{"field":"nominal_resistance","operator":"=","value":100,"unit":"Ω"},{"field":"nominal_resistance","operator":"=","value":1000,"unit":"Ω"}]
+        ],
+        "forbidden_operations":[{"field":"characteristics_curve","value":"IEC 60751"},{"field":"tolerance_class","value":"IEC 60751"}],
+        "must_include":[{"order_code":"100205"},{"order_code":"155151"}],
+        "exact_result_count":12
+      }
+    },
+    {"case_id":"q15","query":"我的控制器要求兼容Johnson Controls的Ni1000曲线，阻值891Ω@0℃，请推荐合适的RTD元件。","description":"Johnson Controls Ni1000 curve; historical failure","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q16","query":"开发楼宇温控面板，需要室内温度测量，要求、响应快，安装在PCB上，推荐什么温度传感器？","description":"Fast PCB temperature sensor","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q17","query":"我需要一个温度传感器，请帮我选型。","description":"Underspecified selection should clarify","status":"needs_review","blocking":false,"expected":{}},
+    {
+      "case_id":"q18",
+      "query":"安装空间非常有限，传感器尺寸不能超过2.5×1.6×1.1 mm，需要测量-40~150℃温度，有什么推荐？",
+      "description":"Physical dimensions must not map to package Size code",
+      "status":"confirmed",
+      "blocking":true,
+      "oracle_sources":["user-confirmed server behavior","classic_report manually rated good","catalog declares Size as code and Length/Width/Height as mm"],
+      "expected":{
+        "scope":{"family":"temperature_sensor"},
+        "required_operations":[
+          {"field":"length","operator":"<=","value":2.5,"unit":"mm"},
+          {"field":"width","operator":"<=","value":1.6,"unit":"mm"},
+          {"field":"height","operator":"<=","value":1.1,"unit":"mm"},
+          {"field":"operating_temperature_range","operator":"covers","value":[-40,150],"unit":"°C"}
+        ],
+        "forbidden_operations":[{"field":"size"}],
+        "must_include":[{"order_code":"100748"},{"order_code":"150634"}],
+        "exact_result_count":29
+      }
+    },
+    {"case_id":"q19","query":"实验室设备需要达到Class A级精度，测量范围0~200℃，请推荐合适的PT100或PT1000型号。","description":"Class A and PT100/PT1000 selection","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q20","query":"需要实时监测燃料电池冷却液温度，希望响应时间尽可能快，同时能够长期稳定工作，推荐什么方案？","description":"Response-time and stability ranking","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q21","query":"我需要测量600℃高温，同时要求±0.05℃精度，帮我选型。","description":"Known no-result constraint conflict","status":"partial","blocking":false,"expected":{"scope":{"family":"temperature_sensor"},"exact_result_count":0,"required_terms":["没有","调整"]}},
+    {"case_id":"q22","query":"我要PT1000，给我推荐一个型号。","description":"Underspecified PT1000 request","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q23","query":"客户要求两线制PT1000、Class A、300mm PTFE引线、完全绝缘结构，并且能够耐环氧灌封，是否需要定制？","description":"Two-wire and customization reasoning; historical mapping failure","status":"needs_review","blocking":false,"expected":{}},
+    {"case_id":"q24","query":"湿度传感器MK33的适用于什么场景","description":"MK33 application evidence","status":"partial","blocking":false,"expected":{"scope":{"family":"humidity_sensor"},"required_terms":["MK33"]}},
+    {"case_id":"q25","query":"帮我找一款Tsic 输出信号为数字信号的温度传感器","description":"TSic digital-output filtering","status":"partial","blocking":false,"expected":{"scope":{"family":"temperature_sensor","subcategory":"Calibrated Digital Temperature Sensors Components"},"must_include":[{"order_code":"103482"},{"order_code":"103483"},{"order_code":"103494"},{"order_code":"103489"},{"order_code":"103490"},{"order_code":"103493"}],"exact_result_count":6}}
+  ]
+}

@@ -1,0 +1,2682 @@
+{
+    "family": {
+        "family_id": "FF001",
+        "name": "Flow Sensor",
+        "category": "flow_sensor"
+    },
+    "models": [
+        {
+            "model_id": "MF001",
+            "model_name": "FS2",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,1] m/s; [0,50] ml/min (half bridge); [0,100] m/s; [0,5] L/min (CTA)",
+                    "unit": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.001",
+                    "unit": "m/s",
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<2% of measured value (electronics/calibration dependent)",
+                    "unit": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "<0.5 s",
+                    "unit": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,150]",
+                    "unit": "°C",
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.1",
+                    "unit": "%/K",
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "Enameled Cu wire, Ø0.2 mm",
+                    "unit": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Heater ",
+                    "sub_parameter": null,
+                    "value": "34 ±10% at 25°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Reference Element ",
+                    "sub_parameter": null,
+                    "value": "710 ±10% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF003"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": null,
+                    "value": "[2,5]",
+                    "unit": "V",
+                    "source_document": "DOCF003"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "Temperature sensor 1",
+                    "description": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "Heater",
+                    "description": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "Heater",
+                    "description": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "Temperature sensor 2",
+                    "description": null,
+                    "source_document": "DOCF003"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "Temperature sensor for compensation",
+                    "description": null,
+                    "source_document": "DOCF003"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF001",
+                    "order_code": 103663,
+                    "product_name": "FS2T.0.1E.025",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF001",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5.0,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF002",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.5,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF003",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF004",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": "±0.3 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF005",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 25,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF002",
+                    "order_code": 103742,
+                    "product_name": "FS2T.0.1E.300",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF006",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5.0,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF007",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.5,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF008",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF009",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": "±0.3 mm",
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF010",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 300,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF003",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF002",
+            "model_name": "FS7",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "m/s",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.01",
+                    "unit": "m/s",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<3% of measured value (electronics/calibration dependent)",
+                    "unit": null,
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "~200 ms",
+                    "unit": null,
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,150]",
+                    "unit": "°C",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.1",
+                    "unit": "%/K",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "3 pins; AWG 30/7 stranded PTFE-insulated wire",
+                    "unit": null,
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Heater ",
+                    "sub_parameter": null,
+                    "value": "45 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Reference Element ",
+                    "sub_parameter": null,
+                    "value": "1200 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": null,
+                    "value": "[2,5]",
+                    "unit": "V",
+                    "source_document": "DOCF015"
+                },
+                {
+                    "parameter": "Maximum Heater Voltage",
+                    "sub_parameter": null,
+                    "value": "3 at 0 m/s",
+                    "unit": "V",
+                    "source_document": "DOCF015"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "Heater",
+                    "description": null,
+                    "source_document": "DOCF015"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "Temperature sensor",
+                    "description": null,
+                    "source_document": "DOCF015"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF015"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF003",
+                    "order_code": 103705,
+                    "product_name": "FS7.0.1L.195",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF011",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 6.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF015",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF012",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF015",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF013",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF015",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF014",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF015",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF015",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 195,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF015",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF024",
+                    "order_code": 157213,
+                    "product_name": "FS7.A.1L.195",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[0,100]",
+                            "unit": "m/s",
+                            "source_document": "DOCF035"
+                        },
+                        {
+                            "parameter": "Response Sensitivity",
+                            "sub_parameter": null,
+                            "value": "0.01",
+                            "unit": "m/s",
+                            "source_document": "DOCF035"
+                        },
+                        {
+                            "parameter": "Response Time t63",
+                            "sub_parameter": null,
+                            "value": "~200",
+                            "unit": "ms",
+                            "source_document": "DOCF035"
+                        },
+                        {
+                            "parameter": "Operating Temperature Range",
+                            "sub_parameter": null,
+                            "value": "[-20,150]",
+                            "unit": "°C",
+                            "source_document": "DOCF035"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "3 pins; Cu/Ag stranded wire, AWG30, PTFE-insulated",
+                            "unit": null,
+                            "source_document": "DOCF035"
+                        },
+                        {
+                            "parameter": "Material",
+                            "sub_parameter": null,
+                            "value": "Plastic housing",
+                            "unit": null,
+                            "source_document": "DOCF035"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF078",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 6.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOCF035",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF079",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOCF035",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF080",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "chip",
+                            "source_document": "DOCF035",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF081",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 195,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF035",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF003",
+            "model_name": "FS7.4W",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "m/s",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.01",
+                    "unit": "m/s",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<3% of measured value (electronics/calibration dependent)",
+                    "unit": null,
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "~200 ms",
+                    "unit": null,
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,400]",
+                    "unit": "°C",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.1",
+                    "unit": "%/K",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "3 pins; Pt/Ni wire Ø0.2 mm, 15 mm",
+                    "unit": null,
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Heater ",
+                    "sub_parameter": null,
+                    "value": "45 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Reference Element ",
+                    "sub_parameter": null,
+                    "value": "1200 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": null,
+                    "value": "[2,5]",
+                    "unit": "V",
+                    "source_document": "DOCF004"
+                },
+                {
+                    "parameter": "Maximum Heater Voltage",
+                    "sub_parameter": null,
+                    "value": "3 at 0 m/s",
+                    "unit": "V",
+                    "source_document": "DOCF004"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "Heater",
+                    "description": null,
+                    "source_document": "DOCF004"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "Temperature sensor",
+                    "description": null,
+                    "source_document": "DOCF004"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF004"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF004",
+                    "order_code": 104999,
+                    "product_name": "FS7.0.4W.015",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF016",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 6.9,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF017",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF018",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.2,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF019",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H2",
+                            "sub_parameter": null,
+                            "value": 0.6,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF004",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF020",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 15,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF004",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF004",
+            "model_name": "FS.DS.A",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,100]",
+                    "unit": "m/s",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.01",
+                    "unit": "m/s",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<3% of measured value (electronics/calibration dependent)",
+                    "unit": null,
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "~200 ms",
+                    "unit": null,
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,150]",
+                    "unit": "°C",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.1",
+                    "unit": "%/K",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "4 pins; AWG 30/7 stranded PTFE-insulated wire",
+                    "unit": null,
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Heater ",
+                    "sub_parameter": null,
+                    "value": "45 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Reference Element ",
+                    "sub_parameter": null,
+                    "value": "1200 ±1% at 0°C",
+                    "unit": "Ω",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": null,
+                    "value": "[2,5]",
+                    "unit": "V",
+                    "source_document": "DOCF008"
+                },
+                {
+                    "parameter": "Maximum Heater Voltage",
+                    "sub_parameter": null,
+                    "value": "3 at 0 m/s",
+                    "unit": "V",
+                    "source_document": "DOCF008"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF005",
+                    "order_code": 155846,
+                    "product_name": "FS.DS.A.1L.155",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF021",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Housing ",
+                            "dimension_symbol": "Ø",
+                            "sub_parameter": null,
+                            "value": 6.0,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF022",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Housing Length",
+                            "dimension_symbol": "LH",
+                            "sub_parameter": null,
+                            "value": 14,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF023",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sensor Element Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 4.0,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF024",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sensor Element Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.4,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF025",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sensor Element Spacing",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 2.4,
+                            "unit": "mm",
+                            "tolerance": "±0.2 mm",
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF026",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 155,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF027",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Stripped Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF028",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sealing Ring Size",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": "Ø4 × 1.5",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF008",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF005",
+            "model_name": "MFS02",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,1.5] m/s; [0,100] ml/min (full bridge); [0,150] m/s; [0,10] L/min (CTA)",
+                    "unit": null,
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.0003",
+                    "unit": "m/s",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<2% of measured value (electronics/calibration dependent)",
+                    "unit": null,
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "<10",
+                    "unit": "ms",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Voltage Range",
+                    "sub_parameter": null,
+                    "value": "[2,6]",
+                    "unit": "V",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": null,
+                    "value": "[0.01,0.05]",
+                    "unit": "W",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,80] gas; [-40,160] chip",
+                    "unit": "°C",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.1",
+                    "unit": "%/K",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "Bonding pads",
+                    "unit": null,
+                    "source_document": "DOCF005"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "Ramb",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "RD",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "RA/RD",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "RA",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "RB",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "RC/RB",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 7,
+                    "function": "RC",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                },
+                {
+                    "pin_number": 8,
+                    "function": "Ramb",
+                    "description": "Chip/PCB pin assignment",
+                    "source_document": "DOCF005"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF006",
+                    "order_code": 103743,
+                    "product_name": "MFS02",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF029",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 5.0,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF030",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 3.4,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF031",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.5,
+                            "unit": "mm",
+                            "tolerance": "±0.075 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF007",
+                    "order_code": 103745,
+                    "product_name": "MFS02.PSTD.0",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Solder contacts",
+                            "unit": null,
+                            "source_document": "DOCF019"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF032",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 38.1,
+                            "unit": "mm",
+                            "tolerance": "±0.4 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF033",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 10.82,
+                            "unit": "mm",
+                            "tolerance": "±0.4 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF034",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.9,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF008",
+                    "order_code": 103746,
+                    "product_name": "MFS02.PEXP.0",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "Solder contacts",
+                            "unit": null,
+                            "source_document": "DOCF018"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF035",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 37.4,
+                            "unit": "mm",
+                            "tolerance": "±0.4 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF036",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 10.82,
+                            "unit": "mm",
+                            "tolerance": "±0.4 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF037",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.9,
+                            "unit": "mm",
+                            "tolerance": "±0.1 mm",
+                            "condition": null,
+                            "source_document": "DOCF005",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF006",
+            "model_name": "OOL Module V1.2.1",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,20]",
+                    "unit": "kg/h",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[5,50]",
+                    "unit": "°C",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Max operating pressure",
+                    "sub_parameter": null,
+                    "value": "70",
+                    "unit": "bar",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Warm-up time",
+                    "sub_parameter": null,
+                    "value": "5",
+                    "unit": "min",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "<3% f.s. for DI water",
+                    "unit": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": null,
+                    "value": "<0.3% f.s. for DI water",
+                    "unit": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "[0.5,1]",
+                    "unit": "s",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.3",
+                    "unit": "%/K",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Accuracy",
+                    "sub_parameter": null,
+                    "value": "<1",
+                    "unit": "°C",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,60]",
+                    "unit": "°C",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "[10,26]",
+                    "unit": "V",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": null,
+                    "value": "≤1",
+                    "unit": "W",
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "M8 4-pin connector",
+                    "unit": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": null,
+                    "value": "Stainless steel 1.4301 (wetted)",
+                    "unit": null,
+                    "source_document": "DOCF007"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "SCL",
+                    "description": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "VCC",
+                    "description": null,
+                    "source_document": "DOCF007"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "SDA",
+                    "description": null,
+                    "source_document": "DOCF007"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF009",
+                    "order_code": 153331,
+                    "product_name": "OOL Module V1.2.1",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF038",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 80,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF039",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Outer Diameter",
+                            "dimension_symbol": "OD",
+                            "sub_parameter": null,
+                            "value": 4.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF040",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Inner Diameter",
+                            "dimension_symbol": "ID",
+                            "sub_parameter": null,
+                            "value": 3.7,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF041",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 30,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF042",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 90,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF043",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 36,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF007",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF010",
+                    "order_code": 153332,
+                    "product_name": "EvaKit OOL Module V1.2.1",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MF007",
+            "model_name": "OOL Bubble Detector",
+            "model_specifications": [
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "[10,26]",
+                    "unit": "V",
+                    "source_document": "DOCF006"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": null,
+                    "value": "~1.5",
+                    "unit": "W",
+                    "source_document": "DOCF006"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "M8 4-pin connector",
+                    "unit": null,
+                    "source_document": "DOCF006"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": null,
+                    "value": "Stainless steel 1.4301 (wetted)",
+                    "unit": null,
+                    "source_document": "DOCF006"
+                },
+                {
+                    "parameter": "Weight",
+                    "sub_parameter": null,
+                    "value": "140",
+                    "unit": "g",
+                    "source_document": "DOCF006"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF006"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "Not connected",
+                    "description": null,
+                    "source_document": "DOCF006"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "Vin",
+                    "description": null,
+                    "source_document": "DOCF006"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "Out",
+                    "description": null,
+                    "source_document": "DOCF006"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF011",
+                    "order_code": 153312,
+                    "product_name": "EvaKit OOL Bubble Detector V1.0",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF044",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 80,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF045",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Outer Diameter",
+                            "dimension_symbol": "OD",
+                            "sub_parameter": null,
+                            "value": 4.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF046",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Inner Diameter",
+                            "dimension_symbol": "ID",
+                            "sub_parameter": null,
+                            "value": 3.7,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF047",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 30,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF048",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 90,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF049",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 36,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": "housing",
+                            "source_document": "DOCF006",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF008",
+            "model_name": "SFS01 Flow Module",
+            "model_specifications": [
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "±2% f.s. digital; ±5% f.s. analog",
+                    "unit": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Repeatability",
+                    "sub_parameter": null,
+                    "value": "±0.2",
+                    "unit": "% f.s.",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "20",
+                    "unit": "ms",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.3",
+                    "unit": "%/K",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,80]",
+                    "unit": "°C",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Max operating pressure",
+                    "sub_parameter": null,
+                    "value": "<4",
+                    "unit": "bar",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Humidity",
+                    "sub_parameter": null,
+                    "value": "[0,95] non-condensing",
+                    "unit": "RH",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,80]",
+                    "unit": "°C",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Warm-up time",
+                    "sub_parameter": null,
+                    "value": "30",
+                    "unit": "s",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "5 ±10%",
+                    "unit": "V",
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "JST SM08B-SRSS-TB",
+                    "unit": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": null,
+                    "value": "Aluminium, gold, FR4, silicon, silicon nitride, epoxy, nitrile (wetted)",
+                    "unit": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "parameter": "Weight",
+                    "sub_parameter": null,
+                    "value": "30",
+                    "unit": "g",
+                    "source_document": "DOCF009"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "SCL",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "SDA",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "VCC",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 5,
+                    "function": "Addr0",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 6,
+                    "function": "Addr1",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 7,
+                    "function": "Analog output",
+                    "description": null,
+                    "source_document": "DOCF009"
+                },
+                {
+                    "pin_number": 8,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF009"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF012",
+                    "order_code": 154807,
+                    "product_name": "SFS01-M-01-01000",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-1000,1000]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF050",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 48,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF051",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 34,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF052",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 14.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF053",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sealing Ring Size",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": "Ø2.50 × 1.00",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF013",
+                    "order_code": 154808,
+                    "product_name": "SFS01-M-01-00200",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-200,200]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF054",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 48,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF055",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 34,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF056",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 14.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF057",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sealing Ring Size",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": "Ø2.50 × 1.00",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF014",
+                    "order_code": 154809,
+                    "product_name": "SFS01-M-01-00050",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-50,50]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        }
+                    ],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF058",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 48,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF059",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 34,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF060",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 14.5,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF061",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Sealing Ring Size",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": "Ø2.50 × 1.00",
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF009",
+                            "original_source_row": null
+                        }
+                    ]
+                },
+                {
+                    "variant_id": "VF015",
+                    "order_code": 156602,
+                    "product_name": "SFS01-M-01-01000-EVA",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-1000,1000]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "M5-4 mm tube adapter or Ø2.2 mm ID flat gasket",
+                            "unit": null,
+                            "source_document": "DOCF025"
+                        },
+                        {
+                            "parameter": "Material",
+                            "sub_parameter": null,
+                            "value": "Aluminum, gold, FR4, silicon, silicon nitride, epoxy, nitrile, brass (wetted)",
+                            "unit": null,
+                            "source_document": "DOCF025"
+                        }
+                    ],
+                    "variant_dimensions": []
+                },
+                {
+                    "variant_id": "VF016",
+                    "order_code": 156603,
+                    "product_name": "SFS01-M-01-00200-EVA",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-200,200]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "M5-4 mm tube adapter or Ø2.2 mm ID flat gasket",
+                            "unit": null,
+                            "source_document": "DOCF027"
+                        },
+                        {
+                            "parameter": "Material",
+                            "sub_parameter": null,
+                            "value": "Aluminum, gold, FR4, silicon, silicon nitride, epoxy, nitrile, brass (wetted)",
+                            "unit": null,
+                            "source_document": "DOCF027"
+                        }
+                    ],
+                    "variant_dimensions": []
+                },
+                {
+                    "variant_id": "VF017",
+                    "order_code": 156604,
+                    "product_name": "SFS01-M-01-00050-EVA",
+                    "variant_specifications": [
+                        {
+                            "parameter": "Operating Measurement Range",
+                            "sub_parameter": null,
+                            "value": "[-50,50]",
+                            "unit": "ml/min",
+                            "source_document": "DOCF009"
+                        },
+                        {
+                            "parameter": "Connection Type",
+                            "sub_parameter": null,
+                            "value": "M5-4 mm tube adapter or Ø2.2 mm ID flat gasket",
+                            "unit": null,
+                            "source_document": "DOCF029"
+                        },
+                        {
+                            "parameter": "Material",
+                            "sub_parameter": null,
+                            "value": "Aluminum, gold, FR4, silicon, silicon nitride, epoxy, nitrile, brass (wetted)",
+                            "unit": null,
+                            "source_document": "DOCF029"
+                        }
+                    ],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MF009",
+            "model_name": "Flow Switch Module V1.0",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0.1,15]",
+                    "unit": "m/s",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "<3",
+                    "unit": "s",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,80]",
+                    "unit": "°C",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,60]",
+                    "unit": "°C",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Power supply",
+                    "sub_parameter": null,
+                    "value": "24",
+                    "unit": "V",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Output switch U max",
+                    "sub_parameter": null,
+                    "value": "60",
+                    "unit": "V",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Output switch I max",
+                    "sub_parameter": null,
+                    "value": "0.7",
+                    "unit": "A",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": " On-State Resistance type",
+                    "sub_parameter": null,
+                    "value": "550",
+                    "unit": "mΩ",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Short-Circuit  protected",
+                    "sub_parameter": null,
+                    "value": "up to 36",
+                    "unit": "V",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Analog Output Voltage",
+                    "sub_parameter": null,
+                    "value": "[3.5,5] typical, uncalibrated",
+                    "unit": "V",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Analog Output Current",
+                    "sub_parameter": null,
+                    "value": "1",
+                    "unit": "mA",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": null,
+                    "value": "Aluminum",
+                    "unit": null,
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Weight",
+                    "sub_parameter": null,
+                    "value": "30",
+                    "unit": "g",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "[18,28]",
+                    "unit": "V",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": null,
+                    "value": "2.5",
+                    "unit": "W",
+                    "source_document": "DOCF010"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "S4B-ZR-SM4A-TF / JST",
+                    "unit": null,
+                    "source_document": "DOCF010"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [
+                {
+                    "pin_number": 1,
+                    "function": "U analog",
+                    "description": null,
+                    "source_document": "DOCF010"
+                },
+                {
+                    "pin_number": 2,
+                    "function": "SW Out",
+                    "description": null,
+                    "source_document": "DOCF010"
+                },
+                {
+                    "pin_number": 3,
+                    "function": "Vin",
+                    "description": null,
+                    "source_document": "DOCF010"
+                },
+                {
+                    "pin_number": 4,
+                    "function": "GND",
+                    "description": null,
+                    "source_document": "DOCF010"
+                }
+            ],
+            "variants": [
+                {
+                    "variant_id": "VF018",
+                    "order_code": 156027,
+                    "product_name": "Flow Switch Module V1.0",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF062",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 30,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF063",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 76,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF010",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF064",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 10,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF010",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF010",
+            "model_name": "SFS01",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,3.5]",
+                    "unit": "m/s",
+                    "source_document": "DOCF031"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "5",
+                    "unit": "ms",
+                    "source_document": "DOCF031"
+                },
+                {
+                    "parameter": "Response Sensitivity",
+                    "sub_parameter": null,
+                    "value": "0.01",
+                    "unit": "m/s",
+                    "source_document": "DOCF031"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "Bonding pads",
+                    "unit": null,
+                    "source_document": "DOCF031"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF019",
+                    "order_code": 105050,
+                    "product_name": "SFS01",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF065",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 6.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF031",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF066",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 2.0,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF031",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF067",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 0.525,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF031",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF011",
+            "model_name": "SFS01 EvaKit",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[-200,200]",
+                    "unit": "ml/min",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "10",
+                    "unit": "ms",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Measurement Accuracy",
+                    "sub_parameter": null,
+                    "value": "3.0% f.s.",
+                    "unit": null,
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Temperature sensitivity",
+                    "sub_parameter": null,
+                    "value": "<0.25",
+                    "unit": "%/K",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[0,80]",
+                    "unit": "°C",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Storage Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-20,80]",
+                    "unit": "°C",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Max operating pressure",
+                    "sub_parameter": null,
+                    "value": "1",
+                    "unit": "bar",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "5 ±5%",
+                    "unit": "V",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Power Consumption",
+                    "sub_parameter": null,
+                    "value": "0.03",
+                    "unit": "W",
+                    "source_document": "DOCF030"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "QSM M5-4 pneumatic; 3.3 V I2C",
+                    "unit": null,
+                    "source_document": "DOCF030"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF020",
+                    "order_code": 105059,
+                    "product_name": "SFS01 EvaKit",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF068",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 88.0,
+                            "unit": "mm",
+                            "tolerance": "±0.5 mm",
+                            "condition": null,
+                            "source_document": "DOCF030",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF069",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Width",
+                            "dimension_symbol": "W",
+                            "sub_parameter": null,
+                            "value": 27.5,
+                            "unit": "mm",
+                            "tolerance": "±1.0 mm",
+                            "condition": null,
+                            "source_document": "DOCF030",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF070",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Height",
+                            "dimension_symbol": "H",
+                            "sub_parameter": null,
+                            "value": 30.4,
+                            "unit": "mm",
+                            "tolerance": "±0.5 mm",
+                            "condition": null,
+                            "source_document": "DOCF030",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF012",
+            "model_name": "FS7 EvaKit",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,50]",
+                    "unit": "m/s",
+                    "source_document": "DOCF014"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,85]",
+                    "unit": "°C",
+                    "source_document": "DOCF014"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "5 ±5%",
+                    "unit": "V",
+                    "source_document": "DOCF014"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "PCB connector",
+                    "unit": null,
+                    "source_document": "DOCF014"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF021",
+                    "order_code": 104018,
+                    "product_name": "Flow Eval Board FS/OOL + FS7 gas sensor",
+                    "variant_specifications": [],
+                    "variant_dimensions": []
+                }
+            ]
+        },
+        {
+            "model_id": "MF013",
+            "model_name": "OOL Sensor",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,3000] (equivalent to [0,4] m/s)",
+                    "unit": "ml/min",
+                    "source_document": "DOCF023"
+                },
+                {
+                    "parameter": "Response Time t63",
+                    "sub_parameter": null,
+                    "value": "~0.5",
+                    "unit": "s",
+                    "source_document": "DOCF023"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-50,180]",
+                    "unit": "°C",
+                    "source_document": "DOCF023"
+                },
+                {
+                    "parameter": "Max operating pressure",
+                    "sub_parameter": null,
+                    "value": "70",
+                    "unit": "bar",
+                    "source_document": "DOCF023"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "Suitable for tube connections or welding",
+                    "unit": null,
+                    "source_document": "DOCF023"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF022",
+                    "order_code": 104171,
+                    "product_name": "P1K0/050.232.2K.C.050.M.U.S",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF071",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 40,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF072",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Outer Diameter",
+                            "dimension_symbol": "OD",
+                            "sub_parameter": null,
+                            "value": 4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF073",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Inner Diameter",
+                            "dimension_symbol": "ID",
+                            "sub_parameter": null,
+                            "value": 3.7,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF023",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF074",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Wire Length",
+                            "dimension_symbol": null,
+                            "sub_parameter": null,
+                            "value": 50,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF023",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model_id": "MF014",
+            "model_name": "OOL Sensor Evaluation Kit",
+            "model_specifications": [
+                {
+                    "parameter": "Operating Measurement Range",
+                    "sub_parameter": null,
+                    "value": "[0,4]",
+                    "unit": "m/s",
+                    "source_document": "DOCF022"
+                },
+                {
+                    "parameter": "Operating Temperature Range",
+                    "sub_parameter": null,
+                    "value": "[-40,85]",
+                    "unit": "°C",
+                    "source_document": "DOCF022"
+                },
+                {
+                    "parameter": "Supply Voltage ",
+                    "sub_parameter": null,
+                    "value": "5 ±5%",
+                    "unit": "V",
+                    "source_document": "DOCF022"
+                },
+                {
+                    "parameter": "Connection Type",
+                    "sub_parameter": null,
+                    "value": "PCB connector; tubing with 4 mm inner diameter",
+                    "unit": null,
+                    "source_document": "DOCF022"
+                },
+                {
+                    "parameter": "Material",
+                    "sub_parameter": null,
+                    "value": "Stainless steel 1.4301 (wetted)",
+                    "unit": null,
+                    "source_document": "DOCF022"
+                }
+            ],
+            "model_dimensions": [],
+            "pin_assignment": [],
+            "variants": [
+                {
+                    "variant_id": "VF023",
+                    "order_code": 104021,
+                    "product_name": "Flow Eval Board FS/OOL + OOL liquid sensor",
+                    "variant_specifications": [],
+                    "variant_dimensions": [
+                        {
+                            "dimension_id": "DF075",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Length",
+                            "dimension_symbol": "L",
+                            "sub_parameter": null,
+                            "value": 40,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF022",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF076",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Outer Diameter",
+                            "dimension_symbol": "OD",
+                            "sub_parameter": null,
+                            "value": 4,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF022",
+                            "original_source_row": null
+                        },
+                        {
+                            "dimension_id": "DF077",
+                            "source_spec_id": null,
+                            "canonical_parameter": "Inner Diameter",
+                            "dimension_symbol": "ID",
+                            "sub_parameter": null,
+                            "value": 3.7,
+                            "unit": "mm",
+                            "tolerance": null,
+                            "condition": null,
+                            "source_document": "DOCF022",
+                            "original_source_row": null
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

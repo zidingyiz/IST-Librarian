@@ -1,0 +1,14 @@
+[Unit]
+Description=IST Librarian Streamlit application
+After=network.target
+
+[Service]
+Type=simple
+User=ist-librarian
+Group=ist-librarian
+WorkingDirectory=/opt/ist-librarian
+ExecStart=/opt/ist-librarian/.venv/bin/python -m streamlit run qwen_product_kb/app_query_schema.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true --browser.gatherUsageStats=false
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

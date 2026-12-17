@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "source_document": "conductivity_text.pdf",
+  "category": "conductivity_sensor",
+  "annotation_notes": [
+    "All text fields are normalized in English.",
+    "An empty model_ids or variant_ids array means that the chunk is not restricted to a confirmed product record.",
+    "The product name LFS.4CO.1614.63A2.CON.P1K0.C in the PDF does not exactly match LFS.4CO.1614.63A2.CON.P1K0.B in the product JSON, so that chunk is intentionally left unresolved."
+  ],
+  "chunks": [
+    {
+      "chunk_id": "COND-PDF-001",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Conductivity range of interdigital sensors",
+      "scope": "structural_group",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "interdigital_electrode_structure"
+      ],
+      "content_types": [
+        "measurement_range",
+        "application"
+      ],
+      "text": "Interdigital conductivity sensors are suitable for extremely low conductivity ranges, approximately 10^-7 to 10^-4 S/cm. Typical media include deionized water, coolants, and other low-conductivity liquids."
+    },
+    {
+      "chunk_id": "COND-PDF-002",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Measurement range and media comparison for LFS1107, LFS1305, and LFS1505",
+      "scope": "multi_model",
+      "model_ids": [
+        "M007",
+        "M003",
+        "M001"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "measurement_range",
+        "application",
+        "selection",
+        "comparison"
+      ],
+      "text": "LFS1107 is intended for an approximate conductivity range of 10^-5 to 10^-2 S/cm and covers rainwater, drinking water, and some wastewater applications. LFS1305 is intended for approximately 10^-4 to several times 10^-2 S/cm and is suitable for drinking water, wastewater, some seawater, and process water. LFS1505 is intended for approximately 10^-4 to 10^-1 S/cm and is suitable for wastewater, seawater, and process water with higher conductivity."
+    },
+    {
+      "chunk_id": "COND-PDF-003",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Typical conductivity ranges of common media",
+      "scope": "category",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "knowledge",
+        "measurement_range",
+        "selection"
+      ],
+      "text": "Typical conductivity ranges vary widely by medium. Deionized water and coolants are approximately 10^-7 to several times 10^-6 S/cm. Rainwater is approximately 10^-5 to 10^-4 S/cm. Drinking water is approximately several times 10^-5 to 10^-3 S/cm. Wastewater is approximately 10^-4 to 10^-2 S/cm. Seawater is approximately 10^-3 to several times 10^-2 S/cm. Process water is approximately 10^-3 to several times 10^-1 S/cm. Concentrated acids are commonly near or above 10^-1 S/cm."
+    },
+    {
+      "chunk_id": "COND-PDF-004",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "Conductivity sensor selection guidance",
+      "scope": "multi_model",
+      "model_ids": [
+        "M007",
+        "M003",
+        "M001"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "selection",
+        "comparison",
+        "application"
+      ],
+      "text": "The conductivity of different liquids can differ by several million times, so one sensor type cannot cover every application. For very low-conductivity media such as deionized water, a highly sensitive interdigital sensor should be considered. For drinking water, wastewater, seawater, and process water, LFS1107, LFS1305, or LFS1505 can be selected according to the required range. LFS1107 is oriented toward lower conductivity, while LFS1505 provides stronger coverage at higher conductivity."
+    },
+    {
+      "chunk_id": "COND-PDF-005",
+      "page_start": 1,
+      "page_end": 2,
+      "section_title": "General handling recommendations",
+      "scope": "category",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "handling",
+        "installation",
+        "maintenance"
+      ],
+      "text": "The electrodes must be in direct contact with the measured medium. The sensitive electrode layer is not protected by a coating and must be handled carefully. Use clean gloves to prevent contamination. Tweezers should touch only the side edges of the sensor to prevent scratching the electrode surface, and plastic tweezers are preferred. Minimize wire bending to reduce the risk of wire breakage and improve long-term reliability."
+    },
+    {
+      "chunk_id": "COND-PDF-006",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "Shelf life and storage",
+      "scope": "category",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "storage",
+        "maintenance"
+      ],
+      "text": "The minimum shelf life of the sensor elements is one year from the iST shipment date when they are stored correctly in the original iST packaging. Based on practical experience, products can often be used beyond one year when storage conditions remain appropriate."
+    },
+    {
+      "chunk_id": "COND-PDF-007",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "Assembly recommendations for single-sided sensor variants",
+      "scope": "structural_group",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "single_sided_sensor"
+      ],
+      "content_types": [
+        "installation",
+        "assembly",
+        "sealing"
+      ],
+      "text": "Single-sided sensor variants are commonly potted or overmolded to control insertion depth and isolate the wires from the measured medium. The electrodes must not contact the potting material because contamination can affect the electrical contact between the medium and the electrodes."
+    },
+    {
+      "chunk_id": "COND-PDF-008",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "Epoxy and silicone potting materials",
+      "scope": "structural_group",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "single_sided_sensor",
+        "potted_or_overmolded_assembly"
+      ],
+      "content_types": [
+        "installation",
+        "assembly",
+        "material_compatibility"
+      ],
+      "text": "For epoxy potting, use a material with low moisture absorption because the sensors are mainly used in aqueous solutions and absorbed water may create shorts between contacts. iST has successfully used a type 301 epoxy in water applications, although its low viscosity can make handling difficult. Silicone RTV is more viscous and easier to handle but has a longer curing time. It has shown satisfactory performance in high-humidity applications, although its long-term stability in direct contact with liquid has not been evaluated."
+    },
+    {
+      "chunk_id": "COND-PDF-009",
+      "page_start": 2,
+      "page_end": 3,
+      "section_title": "PPSU, PUR, and overmolding considerations",
+      "scope": "structural_group",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "single_sided_sensor",
+        "potted_or_overmolded_assembly"
+      ],
+      "content_types": [
+        "installation",
+        "assembly",
+        "material_compatibility"
+      ],
+      "text": "PPSU is not recommended as a housing or potting material within a few millimeters of the electrodes because its proximity to the electrode geometry may influence the measurement. In iST applications, PUR has primarily been used as a potting material to protect electronics from moisture and provide mechanical fixation, rather than in direct contact with the measured medium. Soft silicone overmolding has been used for sensors in aqueous solutions. Silicone bonds well to the sensor and may also seal it to a housing. Materials are available that meet ISO 10993 and USP Class VI test requirements."
+    },
+    {
+      "chunk_id": "COND-PDF-010",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "Sealing of double-sided sensors",
+      "scope": "structural_group",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "double_sided_sensor"
+      ],
+      "content_types": [
+        "installation",
+        "assembly",
+        "sealing"
+      ],
+      "text": "When a double-sided sensor is used, face sealing is commonly implemented with a suitable O-ring or a custom flat sealing gasket."
+    },
+    {
+      "chunk_id": "COND-PDF-011",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "Cleaning and sterilization",
+      "scope": "category",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "cleaning",
+        "maintenance",
+        "sterilization"
+      ],
+      "text": "SIP cleaning and gamma sterilization are possible. Some electrode configurations can be damaged by prolonged ultrasonic cleaning. Mechanical cleaning with a brush may scratch the electrode surface and alter the sensor cell constant."
+    },
+    {
+      "chunk_id": "COND-PDF-012",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "General benefits of conductivity sensors",
+      "scope": "category",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "product_identity",
+        "benefits",
+        "knowledge"
+      ],
+      "text": "The conductivity sensor portfolio provides a wide conductivity and temperature range, fast response time, good accuracy, resistance to various chemicals, excellent long-term stability, and four-electrode measurement. Customer-specific sensor designs are available upon request."
+    },
+    {
+      "chunk_id": "COND-PDF-013",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "Double-sided sensor for medium conductivity",
+      "scope": "unresolved",
+      "model_ids": [],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "double_sided_sensor",
+        "source_product_name_requires_confirmation"
+      ],
+      "content_types": [
+        "application",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "LFS.4CO.1614.63A2.CON.P1K0.C"
+      ],
+      "text": "This double-sided sensor element is intended for medium-conductivity measurement applications, including dialysate monitoring, water-quality measurement, and biological and chemical processing. The source PDF identifies the product as LFS.4CO.1614.63A2.CON.P1K0.C. This identifier must be confirmed before it is linked to a product JSON record."
+    },
+    {
+      "chunk_id": "COND-PDF-014",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "Low-conductivity sensor applications",
+      "scope": "variant",
+      "model_ids": [
+        "M006"
+      ],
+      "variant_ids": [
+        "V014"
+      ],
+      "applicability_conditions": [],
+      "content_types": [
+        "application",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "LFS.2ID.1212.63A2.4FC.P1K0.B"
+      ],
+      "text": "LFS.2ID.1212.63A2.4FC.P1K0.B is intended for lower-conductivity measurement applications, including coolant monitoring and pure-water monitoring."
+    },
+    {
+      "chunk_id": "COND-PDF-015",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "LFS1107 applications and range",
+      "scope": "variant",
+      "model_ids": [
+        "M007"
+      ],
+      "variant_ids": [
+        "V015"
+      ],
+      "applicability_conditions": [],
+      "content_types": [
+        "application",
+        "measurement_range",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "LFS1K0.1107.2I.C.070-6.S"
+      ],
+      "text": "LFS1K0.1107.2I.C.070-6.S is an LFS1107 conductivity sensor with an integrated temperature sensor and insulated wires. It covers a wide conductivity range, from approximately 10 microSiemens per centimeter to high values of approximately 200 milliSiemens per centimeter, with a typical cell constant of 0.42 cm^-1. Suitable applications include medical systems, e-mobility, biological and chemical processing, food and beverage processing, and water-quality monitoring."
+    },
+    {
+      "chunk_id": "COND-PDF-016",
+      "page_start": 3,
+      "page_end": 3,
+      "section_title": "LFS1305 water applications",
+      "scope": "variant",
+      "model_ids": [
+        "M003"
+      ],
+      "variant_ids": [
+        "V008"
+      ],
+      "applicability_conditions": [],
+      "content_types": [
+        "application",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "LFS1K0.1305.2L.C.060-6"
+      ],
+      "text": "LFS1K0.1305.2L.C.060-6 is an LFS1305 conductivity sensor with an integrated temperature sensor and insulated wires. It is intended for water-quality and wastewater-treatment applications."
+    },
+    {
+      "chunk_id": "COND-PDF-017",
+      "page_start": 4,
+      "page_end": 4,
+      "section_title": "LFS1710 applications and range",
+      "scope": "variant",
+      "model_ids": [
+        "M004"
+      ],
+      "variant_ids": [
+        "V009"
+      ],
+      "applicability_conditions": [],
+      "content_types": [
+        "application",
+        "measurement_range",
+        "product_identity"
+      ],
+      "source_product_names": [
+        "LFS1K0.1710.6W.B.010-6"
+      ],
+      "text": "LFS1K0.1710.6W.B.010-6 is an LFS1710 conductivity sensor with an integrated Pt1000 temperature sensor. It is optimized for conductivity measurements from 0.2 mS/cm to 200 mS/cm and has a typical cell constant of 0.44 cm^-1. It is intended for water-quality and wastewater-treatment applications."
+    },
+    {
+      "chunk_id": "COND-PDF-018",
+      "page_start": 4,
+      "page_end": 4,
+      "section_title": "LFS1505 high-conductivity applications",
+      "scope": "model",
+      "model_ids": [
+        "M001"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [],
+      "content_types": [
+        "application",
+        "product_identity"
+      ],
+      "text": "LFS1505 is a conductivity sensor family with an integrated temperature sensor and insulated wires. It is designed for higher conductivity ranges with a medium cell constant. Suitable applications include biological and chemical processing, the food and beverage industry, and water-quality determination."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿token,parameter,decoded_value,evidence_count,review_status,source
+V0,Voltage Regulator,None,2,validated,Official Product Pages
+V10,Voltage Regulator,10 V,2,validated,Official Product Pages
+D1,Signal Direction,Positive only (+),2,validated,Official Product Pages
+D2,Signal Direction,Symmetrical (+ and -),2,validated,Official Product Pages

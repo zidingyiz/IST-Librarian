@@ -1,0 +1,777 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "source_document": "humidity_text.pdf",
+  "category": "humidity_sensor",
+  "annotation_notes": [
+    "All text fields are normalized in English from the source PDF.",
+    "Model and variant identifiers are linked to humidity_v1.json.",
+    "For scope=model, an empty variant_ids array means that the statement applies to the base model and its applicable variants.",
+    "When variant_ids contains multiple values, the source explicitly applies the same statement to those listed variants; other variants under the same model are excluded.",
+    "Repeated HYT, MK33, P14, and probe descriptions are consolidated so that each chunk retains only the product-specific or retrieval-relevant content.",
+    "The source PDF contains two different sections numbered 25; the HYT 221 and HYT 223 sections are treated as separate source sections.",
+    "For consolidated chunks, page_start and page_end cover the source pages used to form the normalized text; intervening pages may contain other source sections.",
+    "Structured product parameters and orderable product identity remain authoritative in humidity_v1.json; these chunks provide contextual application and product knowledge."
+  ],
+  "chunks": [
+    {
+      "chunk_id": "HUM-TEXT-001",
+      "page_start": 1,
+      "page_end": 4,
+      "section_title": "MK33 300 pF humidity element characteristics",
+      "scope": "variant",
+      "model_ids": [
+        "MH002"
+      ],
+      "variant_ids": [
+        "VH002",
+        "VH003",
+        "VH004"
+      ],
+      "applicability_conditions": [
+        "capacitive_humidity_element",
+        "base_capacitance_300_pf"
+      ],
+      "content_types": [
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The MK33 300 pF capacitive humidity element combines a broad humidity and temperature operating window with high chemical resistance, low drift, condensation resistance, fast recovery, and stability at high humidity. Flexible or rigid connecting wires support integration into detecting probes and demanding measurement assemblies. This statement applies to the listed 300 pF MK33 variants and not to the 200 pF MK33 mini."
+    },
+    {
+      "chunk_id": "HUM-TEXT-002",
+      "page_start": 1,
+      "page_end": 1,
+      "section_title": "P14 humidity element design and application background",
+      "scope": "model",
+      "model_ids": [
+        "MH005"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "capacitive_humidity_element"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "The P14 capacitive humidity element was developed for HVAC, test and measurement equipment, white goods, and industrial applications. Its polymer sensing layer and production process provide a nearly linear response, while several electrical connection options allow the element to be incorporated into customer-specific sensor designs."
+    },
+    {
+      "chunk_id": "HUM-TEXT-003",
+      "page_start": 7,
+      "page_end": 9,
+      "section_title": "P14 Rapid meteorological humidity elements",
+      "scope": "model",
+      "model_ids": [
+        "MH004"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "meteorology",
+        "fast_response",
+        "extreme_environment"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "P14 Rapid humidity elements are intended for radiosondes, weather balloons, and other meteorological systems that require an exceptionally fast, stable, and robust response. They are designed to operate under very low temperatures, elevated radiation, and severe condensation. The family combines fast recovery, chemical resistance, low drift, wide temperature capability, and stable operation across the humidity range."
+    },
+    {
+      "chunk_id": "HUM-TEXT-004",
+      "page_start": 2,
+      "page_end": 2,
+      "section_title": "Handling and packaging of capacitive humidity elements",
+      "scope": "multi_model",
+      "model_ids": [
+        "MH001",
+        "MH002",
+        "MH003",
+        "MH004",
+        "MH005"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "bare_humidity_element"
+      ],
+      "content_types": [
+        "handling",
+        "storage",
+        "installation"
+      ],
+      "text": "Contamination of the active sensor area can impair humidity measurements. Do not touch the active area with bare hands, do not handle elements with metal tweezers, and use suitable gloves when removing sensors from blister packaging. Avoid ultraviolet exposure unless compatibility has been verified for the intended process, and open the blister carefully to prevent mechanical damage."
+    },
+    {
+      "chunk_id": "HUM-TEXT-005",
+      "page_start": 2,
+      "page_end": 4,
+      "section_title": "K5 low-humidity measurement applications",
+      "scope": "variant",
+      "model_ids": [
+        "MH001"
+      ],
+      "variant_ids": [
+        "VH001"
+      ],
+      "applicability_conditions": [
+        "low_humidity",
+        "capacitive_humidity_element"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "measurement_range",
+        "product_identity"
+      ],
+      "text": "K5 is a compact wired capacitive humidity element optimized for accurate measurements in low-humidity environments. It offers high chemical resistance, very low drift, condensation resistance, rapid recovery, and stable behavior at high humidity. The element covers 0 to 100 percent RH, has a nominal capacitance of 200 pF with a tolerance of plus or minus 50 pF at 30 percent RH and 23 degrees Celsius, and operates from -40 to 150 degrees Celsius."
+    },
+    {
+      "chunk_id": "HUM-TEXT-006",
+      "page_start": 4,
+      "page_end": 5,
+      "section_title": "MK33 mini for oil and harsh-environment measurements",
+      "scope": "variant",
+      "model_ids": [
+        "MH002"
+      ],
+      "variant_ids": [
+        "VH005"
+      ],
+      "applicability_conditions": [
+        "oil_measurement",
+        "harsh_environment",
+        "capacitive_humidity_element"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "MK33 mini is a compact capacitive humidity element with SIL wires for high-end measurements in oil and other challenging environments. Its construction supports high chemical resistance, low drift, a broad temperature range, condensation resistance, fast recovery, and consistent readings over long operating periods."
+    },
+    {
+      "chunk_id": "HUM-TEXT-007",
+      "page_start": 5,
+      "page_end": 5,
+      "section_title": "MK33-W for oil measurement applications",
+      "scope": "variant",
+      "model_ids": [
+        "MH002"
+      ],
+      "variant_ids": [
+        "VH003"
+      ],
+      "applicability_conditions": [
+        "oil_measurement",
+        "harsh_environment",
+        "wire_leads"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "MK33-W is a wired capacitive humidity element intended for high-end measurement tasks and extreme environments, including moisture monitoring in oil. Its wide humidity and temperature operating window and strong chemical resistance support integration into demanding probe assemblies. Versions with SIL contacts may also be used where the assembly requires them."
+    },
+    {
+      "chunk_id": "HUM-TEXT-008",
+      "page_start": 5,
+      "page_end": 7,
+      "section_title": "P14 2FW Thermo for dew-point and humidity-generator applications",
+      "scope": "variant",
+      "model_ids": [
+        "MH003"
+      ],
+      "variant_ids": [
+        "VH006"
+      ],
+      "applicability_conditions": [
+        "dew_point",
+        "integrated_heater",
+        "condensation_recovery"
+      ],
+      "content_types": [
+        "principle",
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "P14 2FW Thermo combines a capacitive P14 humidity element and a Pt100 heating and temperature element on one chip. The close thermal coupling supports dew-point equipment and humidity generators by measuring the local temperature and accelerating recovery after condensation. Heating releases absorbed humidity and can purge gases or vapors from the polymer layer, reducing their influence on humidity-signal drift."
+    },
+    {
+      "chunk_id": "HUM-TEXT-009",
+      "page_start": 9,
+      "page_end": 10,
+      "section_title": "P14 humidity all-rounder and connection variants",
+      "scope": "model",
+      "model_ids": [
+        "MH005"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "general_humidity_measurement"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "selection"
+      ],
+      "text": "The P14 family is a general-purpose solution for humidity measurement across a wide variety of applications. Its nearly linear response, broad usable range, chemical resistance, condensation tolerance, low drift, and fast recovery support universal measurement tasks. Available connection and assembly variants let designers select wired, SMD, or other configurations without changing the underlying sensing principle."
+    },
+    {
+      "chunk_id": "HUM-TEXT-010",
+      "page_start": 15,
+      "page_end": 16,
+      "section_title": "HYT 939 platform robustness and pressure-tight construction",
+      "scope": "multi_model",
+      "model_ids": [
+        "MH006",
+        "MH009"
+      ],
+      "variant_ids": [
+        "VH015",
+        "VH018",
+        "VH021",
+        "VH022",
+        "VH029"
+      ],
+      "applicability_conditions": [
+        "hyt_939_platform",
+        "to39_housing",
+        "pressure_resistant"
+      ],
+      "content_types": [
+        "construction",
+        "benefits",
+        "application",
+        "product_identity"
+      ],
+      "text": "The HYT 939 platform uses a mechanically robust TO39-style metal package with glass-to-metal seals and a stainless-steel cap. Suitable configurations can be pressure-tight up to 16 bar and can be installed in flow cells, compact probes, drying systems, compressed-air systems, autoclaves, and industrial process equipment. The sensing area tolerates condensation, while digital compensation and calibration provide interchangeable humidity and temperature measurement."
+    },
+    {
+      "chunk_id": "HUM-TEXT-011",
+      "page_start": 11,
+      "page_end": 13,
+      "section_title": "General characteristics of the HYT humidity-module family",
+      "scope": "multi_model",
+      "model_ids": [
+        "MH006",
+        "MH007",
+        "MH008",
+        "MH009",
+        "MH011"
+      ],
+      "variant_ids": [],
+      "applicability_conditions": [
+        "digital_humidity_module",
+        "hyt_family"
+      ],
+      "content_types": [
+        "principle",
+        "benefits",
+        "integration",
+        "product_overview"
+      ],
+      "text": "HYT modules combine a capacitive polymer humidity element, temperature sensing, ASIC signal processing, and factory calibration. They directly provide relative-humidity and temperature values through an I2C-compatible interface and are interchangeable without application-specific adjustment. The family emphasizes low hysteresis, low drift, stability at high humidity and dew formation, chemical resistance, and straightforward integration through pins, SIL contacts, or assembled probes."
+    },
+    {
+      "chunk_id": "HUM-TEXT-012",
+      "page_start": 13,
+      "page_end": 14,
+      "section_title": "HYT 271 platform characteristics and applications",
+      "scope": "multi_model",
+      "model_ids": [
+        "MH006",
+        "MH011"
+      ],
+      "variant_ids": [
+        "VH013",
+        "VH016",
+        "VH023"
+      ],
+      "applicability_conditions": [
+        "hyt_271_platform",
+        "fast_response"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "integration",
+        "product_identity"
+      ],
+      "text": "HYT 271 is the smallest and fastest member of the HYT family. Its planar form and SIL contacts support favorable positioning and easy integration into handheld instruments, humidity transmitters, HVAC equipment, industrial measurement systems, weather stations, and probe assemblies. The platform is factory calibrated and temperature compensated and is available with standard, low-humidity, and application-specific calibration options."
+    },
+    {
+      "chunk_id": "HUM-TEXT-013",
+      "page_start": 14,
+      "page_end": 15,
+      "section_title": "HYT 221 filtered module for harsh environments",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH014",
+        "VH031"
+      ],
+      "applicability_conditions": [
+        "hyt_221_platform",
+        "membrane_filter",
+        "harsh_environment"
+      ],
+      "content_types": [
+        "construction",
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "HYT 221 uses a round stainless-steel casing that can be inserted into a housing opening and sealed with an O-ring. A hydrophobic and oleophobic PTFE membrane protects the sensor from dust and liquids while retaining a fast dynamic response. The module is suited to agriculture, HVAC, industrial equipment, and outdoor weather monitoring and is available with standard, low-humidity, or customer-specific calibration."
+    },
+    {
+      "chunk_id": "HUM-TEXT-014",
+      "page_start": 16,
+      "page_end": 18,
+      "section_title": "Low-humidity digital RH and temperature modules",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH016",
+        "VH017",
+        "VH031"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "dew_point_monitoring"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_overview"
+      ],
+      "text": "Low-humidity HYT modules are calibrated for accurate relative-humidity and temperature measurement in the approximate range from 0.1 to 10 percent RH. They support dew-point monitoring through digital outputs, simple system integration, and optional application-specific housing or assembly. Their main benefit is stable and accurate behavior under extremely dry conditions where standard humidity calibration may not provide the required performance."
+    },
+    {
+      "chunk_id": "HUM-TEXT-015",
+      "page_start": 16,
+      "page_end": 18,
+      "section_title": "Exposure and recovery guidance for low-humidity modules",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH016",
+        "VH017",
+        "VH031"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "exposure_above_10_percent_rh"
+      ],
+      "content_types": [
+        "handling",
+        "hysteresis",
+        "recovery",
+        "maintenance"
+      ],
+      "text": "Opening the package or exposing a low-humidity module to conditions above 10 percent RH allows its hygroscopic polymer layer to absorb water. When the module returns to very dry conditions, the retained moisture can temporarily create a positive RH offset and a higher calculated dew point. This is a temperature-dependent hysteresis effect rather than permanent damage. Recovery requires sufficient time under the intended low-humidity conditions; unnecessary exposure to ambient humidity should therefore be minimized."
+    },
+    {
+      "chunk_id": "HUM-TEXT-016",
+      "page_start": 18,
+      "page_end": 19,
+      "section_title": "HYT 271 with low-humidity calibration",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH016"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "hyt_271_platform"
+      ],
+      "content_types": [
+        "application",
+        "integration",
+        "product_identity"
+      ],
+      "text": "The low-humidity-calibrated HYT 271 combines the fast response and planar construction of the HYT 271 platform with calibration optimized for dry-gas and dew-point monitoring. Its geometry permits favorable placement in compact assemblies, while the digital humidity and temperature output supports integration into measurement equipment."
+    },
+    {
+      "chunk_id": "HUM-TEXT-017",
+      "page_start": 19,
+      "page_end": 19,
+      "section_title": "HYT 221 with low-humidity calibration",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH031"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "hyt_221_platform",
+        "membrane_filter"
+      ],
+      "content_types": [
+        "application",
+        "construction",
+        "product_identity"
+      ],
+      "text": "The low-humidity-calibrated HYT 221 combines dry-range calibration with a round stainless-steel casing and a protective hydrophobic and oleophobic membrane. It is intended for dry-gas or dew-point applications that also require sealed installation and protection from dust or liquid exposure."
+    },
+    {
+      "chunk_id": "HUM-TEXT-018",
+      "page_start": 19,
+      "page_end": 20,
+      "section_title": "HYT 939 K5 low-humidity module",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH017"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "hyt_939_platform",
+        "pressure_resistant"
+      ],
+      "content_types": [
+        "application",
+        "construction",
+        "product_identity"
+      ],
+      "text": "HYT 939 K5 is a mechanically robust low-humidity module based on the HYT 939 platform. Its TO39-style housing, welded cap, mesh protection, and glass-sealed connections support integration into flow cells and probes, including demanding industrial and pressure-related dew-point applications. The calibration is optimized for dry conditions."
+    },
+    {
+      "chunk_id": "HUM-TEXT-019",
+      "page_start": 20,
+      "page_end": 21,
+      "section_title": "HYT.R411 for meteorological measurements",
+      "scope": "variant",
+      "model_ids": [
+        "MH007"
+      ],
+      "variant_ids": [
+        "VH019"
+      ],
+      "applicability_conditions": [
+        "meteorology",
+        "high_altitude",
+        "low_temperature",
+        "fast_response"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "HYT.R411 is a fast-response digital humidity and temperature module for weather balloons, drones, and other high-altitude meteorological platforms. It is factory calibrated for reproducible measurement at low temperature and high altitude, supports operation down to approximately -80 degrees Celsius, and provides digital RH and temperature values through an I2C interface."
+    },
+    {
+      "chunk_id": "HUM-TEXT-020",
+      "page_start": 23,
+      "page_end": 25,
+      "section_title": "HYT 223 heated humidity and temperature module",
+      "scope": "variant",
+      "model_ids": [
+        "MH008"
+      ],
+      "variant_ids": [
+        "VH020"
+      ],
+      "applicability_conditions": [
+        "integrated_heater",
+        "high_humidity",
+        "voc_exposure"
+      ],
+      "content_types": [
+        "principle",
+        "maintenance",
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "HYT 223 integrates a platinum microheater and a PTFE membrane filter with a calibrated digital humidity and temperature module. On-demand or periodic heating above 120 degrees Celsius reconditions the capacitive sensing element by purging absorbed contaminants. The design supports long-term monitoring in high-humidity or VOC-prone processes such as incubators, greenhouses, swimming pools, food production, and animal facilities."
+    },
+    {
+      "chunk_id": "HUM-TEXT-021",
+      "page_start": 25,
+      "page_end": 26,
+      "section_title": "Ready-to-use humidity probes for continuous monitoring",
+      "scope": "variant",
+      "model_ids": [
+        "MH009"
+      ],
+      "variant_ids": [
+        "VH021",
+        "VH022"
+      ],
+      "applicability_conditions": [
+        "continuous_monitoring",
+        "screw_in_probe",
+        "industrial_environment"
+      ],
+      "content_types": [
+        "application",
+        "installation",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "The standard humidity probes provide continuous, factory-calibrated relative-humidity and temperature measurement in a compact screw-in housing. The housing supports airtight installation with a small insertion depth and stable operation through condensation and temperature changes. Typical uses include industrial drying, gas-filtration and air-supply systems, storage and indoor-climate control, and process monitoring. A PTFE-filtered version is available for extended exposure to particles or VOCs."
+    },
+    {
+      "chunk_id": "HUM-TEXT-022",
+      "page_start": 26,
+      "page_end": 27,
+      "section_title": "HYT 939P module with front PTFE filter",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH018"
+      ],
+      "applicability_conditions": [
+        "hyt_939_platform",
+        "ptfe_filter",
+        "voc_protection"
+      ],
+      "content_types": [
+        "construction",
+        "application",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "This HYT 939P configuration adds a front PTFE membrane for particle and VOC protection without requiring a separate external filter cap. The compact, gas-tight TO39 assembly remains suitable for condensation-safe humidity measurement across HVAC, emissions monitoring, industrial drying, gas analysis, and compact probe designs. It retains the calibrated I2C humidity and temperature output of the HYT 939 platform."
+    },
+    {
+      "chunk_id": "HUM-TEXT-023",
+      "page_start": 27,
+      "page_end": 29,
+      "section_title": "HYT Evaluation Board",
+      "scope": "variant",
+      "model_ids": [
+        "MH010"
+      ],
+      "variant_ids": [
+        "VH025"
+      ],
+      "applicability_conditions": [
+        "evaluation",
+        "hyt_family"
+      ],
+      "content_types": [
+        "evaluation",
+        "integration",
+        "application",
+        "product_identity"
+      ],
+      "text": "The HYT Evaluation Board supports application testing of HYT humidity and temperature modules. It accepts compatible HYT modules, exposes their digital I2C signals, and can convert humidity and temperature readings into proportional analog voltage outputs. A USB connection enables PC readout and logging, and the communication method is compatible with standard Arduino IDE workflows."
+    },
+    {
+      "chunk_id": "HUM-TEXT-024",
+      "page_start": 29,
+      "page_end": 29,
+      "section_title": "Four-channel HYT evaluation kit with Windows interface",
+      "scope": "variant",
+      "model_ids": [
+        "MH010"
+      ],
+      "variant_ids": [
+        "VH026"
+      ],
+      "applicability_conditions": [
+        "evaluation",
+        "multichannel",
+        "windows_interface"
+      ],
+      "content_types": [
+        "evaluation",
+        "integration",
+        "product_identity"
+      ],
+      "text": "The four-channel HYT evaluation kit enables parallel evaluation of up to four standard HYT modules, including HYT 271, HYT 221, HYT 939, and HYT.R411. A directly executable Windows user interface on the supplied USB device supports immediate measurements and logging during application testing."
+    },
+    {
+      "chunk_id": "HUM-TEXT-025",
+      "page_start": 29,
+      "page_end": 30,
+      "section_title": "HYT evaluation board with heater control",
+      "scope": "variant",
+      "model_ids": [
+        "MH010"
+      ],
+      "variant_ids": [
+        "VH027"
+      ],
+      "applicability_conditions": [
+        "evaluation",
+        "heater_control",
+        "multichannel"
+      ],
+      "content_types": [
+        "evaluation",
+        "integration",
+        "product_identity"
+      ],
+      "text": "This break-out and evaluation board provides up to four input sockets for HYT-family RH and temperature modules, excluding HYT.R411. Values can be viewed on a display, read over USB, or obtained as analog outputs. The board can activate the integrated heater of HYT 223, allowing evaluation of in-process sensor reconditioning as well as ordinary humidity and temperature measurement."
+    },
+    {
+      "chunk_id": "HUM-TEXT-026",
+      "page_start": 30,
+      "page_end": 31,
+      "section_title": "HYT Evaluation Box",
+      "scope": "variant",
+      "model_ids": [
+        "MH010"
+      ],
+      "variant_ids": [
+        "VH028"
+      ],
+      "applicability_conditions": [
+        "evaluation",
+        "kit",
+        "usb_interface"
+      ],
+      "content_types": [
+        "evaluation",
+        "integration",
+        "product_identity"
+      ],
+      "text": "The HYT Evaluation Box combines an Arduino-based evaluation board, commonly used HYT 271 and HYT 939 modules, and a USB cable. It allows HYT modules to be tested under application-relevant conditions, read digitally through a PC connection, and, when required, converted from I2C data to analog humidity and temperature signals."
+    },
+    {
+      "chunk_id": "HUM-TEXT-027",
+      "page_start": 31,
+      "page_end": 32,
+      "section_title": "Low-humidity probe for dew-point monitoring",
+      "scope": "variant",
+      "model_ids": [
+        "MH009"
+      ],
+      "variant_ids": [
+        "VH029"
+      ],
+      "applicability_conditions": [
+        "low_humidity_calibration",
+        "dew_point_monitoring",
+        "screw_in_probe"
+      ],
+      "content_types": [
+        "application",
+        "installation",
+        "construction",
+        "product_identity"
+      ],
+      "text": "The low-humidity probe integrates a low-humidity-calibrated HYT 939 module in a stainless-steel screw-in housing with a metric thread and cable. It provides digital humidity and temperature values through I2C and supports dew-point monitoring down to approximately -40 degrees Celsius dew point. The assembly is intended for easy installation where a robust, compact dry-gas probe is required."
+    },
+    {
+      "chunk_id": "HUM-TEXT-028",
+      "page_start": 32,
+      "page_end": 33,
+      "section_title": "Moisture in Oil Evaluation Kit",
+      "scope": "variant",
+      "model_ids": [
+        "MH013"
+      ],
+      "variant_ids": [
+        "VH030"
+      ],
+      "applicability_conditions": [
+        "oil_measurement",
+        "evaluation"
+      ],
+      "content_types": [
+        "evaluation",
+        "integration",
+        "product_identity"
+      ],
+      "text": "The Moisture in Oil Evaluation Kit combines a factory-calibrated HYT271 MK33 probe with a test board for application trials. The probe measures relative humidity, interpreted as water activity in oil, together with temperature. The board provides analog outputs and a digital PC interface over micro USB and supports Arduino-compatible evaluation workflows."
+    },
+    {
+      "chunk_id": "HUM-TEXT-029",
+      "page_start": 33,
+      "page_end": 34,
+      "section_title": "Moisture in Oil Probe",
+      "scope": "variant",
+      "model_ids": [
+        "MH011"
+      ],
+      "variant_ids": [
+        "VH023"
+      ],
+      "applicability_conditions": [
+        "oil_measurement",
+        "screw_in_probe",
+        "harsh_environment"
+      ],
+      "content_types": [
+        "application",
+        "construction",
+        "benefits",
+        "product_identity"
+      ],
+      "text": "The Moisture in Oil Probe integrates a calibrated HYT271 MK33 assembly in a compact stainless-steel screw-in housing with an M14 thread and cable. It continuously measures relative humidity, corresponding to water activity, and temperature in mineral and synthetic oils such as gear, transformer, hydraulic, and lubricant oils. Digital I2C output, chemical robustness, and straightforward interchangeability support industrial installation."
+    },
+    {
+      "chunk_id": "HUM-TEXT-030",
+      "page_start": 34,
+      "page_end": 35,
+      "section_title": "P14 FemtoCap SMD humidity element",
+      "scope": "variant",
+      "model_ids": [
+        "MH012"
+      ],
+      "variant_ids": [
+        "VH024"
+      ],
+      "applicability_conditions": [
+        "capacitive_humidity_element",
+        "surface_mount_package",
+        "automatic_assembly"
+      ],
+      "content_types": [
+        "application",
+        "benefits",
+        "assembly",
+        "product_identity"
+      ],
+      "text": "P14 FemtoCap is a very small capacitive humidity element for automotive, white-goods, and other cost-sensitive applications. Its SMD format supports soldering, bonding, and automated assembly while retaining chemical resistance, condensation tolerance, low drift, and fast recovery. It covers 0 to 100 percent RH, has a nominal capacitance of 180 pF with a tolerance of plus or minus 50 pF, and operates from -50 to 150 degrees Celsius."
+    },
+    {
+      "chunk_id": "HUM-TEXT-031",
+      "page_start": 35,
+      "page_end": 35,
+      "section_title": "HYT271 MK33 module for harsh environmental conditions",
+      "scope": "variant",
+      "model_ids": [
+        "MH006"
+      ],
+      "variant_ids": [
+        "VH032"
+      ],
+      "applicability_conditions": [
+        "hyt_271_platform",
+        "mk33_element",
+        "harsh_environment"
+      ],
+      "content_types": [
+        "application",
+        "integration",
+        "product_identity"
+      ],
+      "text": "HYT271 MK33 combines a digital HYT271 humidity and temperature module with an MK33 capacitive sensing element for air and other media. It provides I2C humidity and temperature outputs and is intended for high-humidity and harsh environmental conditions where a compact module must operate up to approximately 125 degrees Celsius and across the full relative-humidity range."
+    }
+  ]
+}

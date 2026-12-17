@@ -1,0 +1,84 @@
+﻿model_id,model_name,Belongs_to_family,subcategory,measurement_medium
+M001,LFS1K0.1505,F001,Conductivity Sensors
+M002,LFS.1505.2L.20-4,F001,Conductivity Sensors
+M003,LFS1K0.1305,F001,Conductivity Sensors
+M004,LFS1K0.1710,F001,Conductivity Sensors
+M005,LFS.4CO.1614.63A2.CON.P1K0.B,F001,Conductivity Sensors
+M006,LFS.2ID.1212.63A2.4FC.P1K0.B,F001,Conductivity Sensors
+T_M001,150 °C Series,T_F001,RTD: Temperature sensor components
+T_M002,400 °C Series,T_F001,RTD: Temperature sensor components
+T_M003,850 °C Series,T_F001,RTD: Temperature sensor components
+T_M004,Nickel 200 °C Series,T_F001,RTD: Temperature sensor components
+T_M005,PW Series,T_F001,RTD: Temperature sensor components
+T_M006,BondSens,T_F001,RTD: Temperature sensor components
+T_M007,RealProbeTemp,T_F001,RTD: Temperature sensor components
+T_M008,SMD 0805 2ST,T_F001,RTD: Temperature sensor components
+T_M009,FlipChip 0402 3FC,T_F001,RTD: Temperature sensor components
+T_M010,FlipChip 0603 3FC,T_F001,RTD: Temperature sensor components
+T_M011,FlipChip 0805 3FC,T_F001,RTD: Temperature sensor components
+T_M012,FlipChip 0805 FC2,T_F001,RTD: Temperature sensor components
+T_M013,TSic 20x/30x Temperature Sensor IC,T_F001,Calibrated Digital Temperature Sensors Components
+T_M014,TSic 50x Temperature Sensor IC,T_F001,Calibrated Digital Temperature Sensors Components
+T_M015,"P0K1.102.6W.B.010 - Pt100 class F0.3 with Pt_Ni wire, with optimized ESD design",T_F001,RTD: Temperature sensor components
+T_M016,P0K1.161.6W,T_F001,RTD: Temperature sensor components
+T_M017,P0K1.281,T_F001,RTD: Temperature sensor components
+T_M018,P0K1.520.6W,T_F001,RTD: Temperature sensor components
+T_M019,P0K2.420.8W.B.007 - Pt200 class F0.3 up to 850°C with optimized ESD design,T_F001,RTD: Temperature sensor components
+T_M020,P1K0.216,T_F001,RTD: Temperature sensor components
+T_M021,"P1K0.308.7W.A.007 - Pt1000 class F0.15 with Pt wire, with optimized ESD design",T_F001,RTD: Temperature sensor components
+T_M022,SMD 2ST Series,T_F001,RTD: Temperature sensor components
+B_M001,IV4,B_F001,
+B_M002,LV5,B_F001,
+BE_M001,SIX Biosensor Transmitter,BE_F001,
+FOR_M001,KZ-011-0400,FOR_F001,
+FOR_M002,SA-011-1500,FOR_F001,
+T_M023,PC1K0.216.7W.K.007 Cryogenic Temperature Sensor,T_F001,RTD: Temperature sensor components
+T_M024,150 °C Series - Nickel sensor with wires,T_F001,RTD: Temperature sensor components
+T_M025,300 °C Series - Nickel sensor with wires,T_F001,RTD: Temperature sensor components
+T_M026,SMD Series - SMD nickel sensor,T_F001,RTD: Temperature sensor components
+T_M027,1000 °C Series,T_F001,RTD: Temperature sensor components
+T_M028,3-wire sensor up to 200 °C and 400 °C,T_F001,RTD: Temperature sensor components
+T_M029,200 °C Series,T_F001,RTD: Temperature sensor components
+T_M030,300 °C Series - Platinum temperature sensor with wires,T_F001,RTD: Temperature sensor components
+T_M031,600 °C Series,T_F001,RTD: Temperature sensor components
+T_M032,750 °C Series,T_F001,RTD: Temperature sensor components
+T_M033,SMD P_K_.0603.2ST,T_F001,RTD: Temperature sensor components
+T_M034,SMD P_K_.1206.2ST,T_F001,RTD: Temperature sensor components
+T_M035,R-Series,T_F001,RTD: Temperature sensor components
+T_M036,SMD high temperature Series,T_F001,RTD: Temperature sensor components
+T_M037,PG Series,T_F001,RTD: Temperature sensor components
+T_M038,PW Series - 4-wire platinum sensor,T_F001,RTD: Temperature sensor components
+T_M039,TSic 716,T_F001,Calibrated Digital Temperature Sensors Components
+MH001,K5,FH001,"Humidity Sensors, Capacitive Components",gas
+MH002,MK33,FH001,"Humidity Sensors, Capacitive Components"
+MH003,P14 2FW Thermo,FH001,"Humidity Sensors, Capacitive Components",gas
+MH004,P14 Rapid & P14 Rapid-2,FH001,"Humidity Sensors, Capacitive Components"
+MH005,P14,FH001,"Humidity Sensors, Capacitive Components"
+MH006,HYT module,FH001,Humidity Modules
+MH007,HYT.R411,FH001,Humidity Modules
+MH008,HYT 223,FH001,Humidity Modules
+MH009,Humidity Probe,FH001,Humidity Modules
+MH010,HYT Evaluation,FH001,Humidity Evaluation Kits
+MH011,Moisture in Oil Probe,FH001,Humidity Modules
+MH012,P14 FemtoCap,FH001,"Humidity Sensors, Capacitive Components"
+MH013,Moisture in Oil Eval Kit,FH001,Humidity Evaluation Kits
+M007,LFS1K0.1107,F001
+MF001,FS2,FF001,Flow Sensor Components,gas
+MF002,FS7,FF001,Flow Sensor Components,gas
+MF003,FS7.4W,FF001,Flow Sensor Components,gas
+MF004,FS.DS.A,FF001,Flow Sensor Components,gas
+MF005,MFS02,FF001,Flow Sensor Components,gas
+MF006,OOL Module V1.2.1,FF001,Flow Sensor Modules,liquid
+MF007,OOL Evaluation Kit,FF001,Flow Sensor Modules,liquid
+MF008,SFS01 Flow Module,FF001,Flow Sensor Modules,gas
+MF009,Flow Switch Module V1.0,FF001,Flow Sensor Modules,gas
+MF010,SFS01,FF001,Flow Sensor Components,gas
+MF011,SFS01 EvaKit,FF001,Flow Evaluation Kits,gas
+MF012,FS7 EvaKit,FF001,Flow Evaluation Kits,unknown
+MF013,OOL Sensor,FF001,Flow Sensor Components,liquid
+MF014,OOL Sensor Evaluation Kit,FF001,Flow Evaluation Kits,unknown
+MF015,FGF-E1 Flow + Density Module,FF001,Flow Sensor Modules,gas
+MF016,MFM.EVAL.01.DI2C,FF001,Flow Evaluation Kits,gas
+MF017,FS5,FF001,Flow Sensor Components,gas
+MF018,MicroFlowSens Amplifier Module,FF001,Flow Evaluation Kits,gas
+MF019,Real Probe sensors Evalkit,FF001,Flow Evaluation Kits,gas

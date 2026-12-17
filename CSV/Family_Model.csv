@@ -1,0 +1,8 @@
+﻿family_id,Family_name,Category
+F001,Conductivity Sensor,conductivity_sensor
+T_F001,Temperature Sensor,temperature_sensor
+B_F001,Bio Sensor,bio_sensor
+BE_F001,Bio Electronics,bio_electronics
+FOR_F001,Force,force_sensor
+FH001,Humidity Sensor,humidity_sensor
+FF001,Flow Sensor,flow_sensor
