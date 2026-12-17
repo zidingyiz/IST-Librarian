@@ -36,10 +36,14 @@ uv run --locked --no-install-project --with pytest pytest -q \
 
 Internal acceptance evidence and replay inputs are maintained in the private engineering archive. See the [application guide](qwen_product_kb/README.md) for maintenance details.
 
+## Historical Classic 25 report
+
+The [August 26, 2026 Classic 25 report](docs/classic-25-historical-report.md) records the questions, answers, and evaluations from an earlier version. Current runs may give different answers, candidates, and evidence. Use the report to reuse the questions and understand past behavior, and evaluate current results against current conditions and evidence.
+
 ## Optional WeCom deployment
 
 The Web application can run on its own. WeCom deployments use a separately maintained adapter. The adapter is supplied through private engineering handover after the runtime version and its licenses are confirmed. It is unavailable in this repository.
 
 ## Data and licensing
 
-The product tables, retrieval text, and vector indexes are bundled for private validation. Redistribution of these assets requires separate approval. Project code is available under the [MIT License](LICENSE). That license covers project code. The bundled product data and indexes require separate redistribution approval.
+Project code is available under the [MIT License](LICENSE). The license covers the project code. Product data, source documents, and derived indexes are subject to their respective rights and terms.
